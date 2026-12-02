@@ -434,13 +434,13 @@
 
       <div class="scale-row" role="group" aria-label="Select your baldness stage">
         <button type="button" class="scale-item active" aria-pressed="true">
-          <img loading="lazy" src="<?= base_url('assets/images/grade-1.webp') ?>" alt="Stage 1"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-2.webp') ?>" alt="Stage 2"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-3.webp') ?>" alt="Stage 3"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-4.webp') ?>" alt="Stage 4"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-5.webp') ?>" alt="Stage 5"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-6.webp') ?>" alt="Stage 6"></button>
-        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/grade-7.webp') ?>" alt="Stage 7"></button>
+          <img loading="lazy" src="<?= base_url('assets/images/grade-1.webp') ?>" alt="Norwood stage 1" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-2.webp') ?>" alt="Norwood stage 2" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-3.webp') ?>" alt="Norwood stage 3" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-4.webp') ?>" alt="Norwood stage 4" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-5.webp') ?>" alt="Norwood stage 5" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/Grade-6.webp') ?>" alt="Norwood stage 6" width="34" height="34"></button>
+        <button type="button" class="scale-item"><img loading="lazy" src="<?= base_url('assets/images/grade-7.webp') ?>" alt="Norwood stage 7" width="34" height="34"></button>
       </div>
 
       <form class="journey-form journey-form--two" action="#" method="post" novalidate>

@@ -36,8 +36,8 @@ switch ($url) {
         break;
 
     case 'hair-transplant-cost':
-        $metaHtml  = '<title>Hair Transplant Cost in India | Graft Price & Factors Explained – IHT</title>';
-        $metaHtml .= '<meta name="description" content="Know hair transplant cost in India at IHT Clinic. Learn how graft count, technique, hair loss grade, donor area, and medical planning affect the final price after evaluation.">';
+        $metaHtml  = '<title>Hair Transplant Cost in India: Per-Graft Price Guide | IHT</title>';
+        $metaHtml .= '<meta name="description" content="Hair transplant cost in India explained: per-graft pricing, graft count, technique and other factors, and how IHT confirms your cost after a scalp check.">';
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-cost" />';
         break;
 
@@ -518,5 +518,32 @@ switch ($url) {
         break;
 }
 
+// Open Graph and Twitter Card tags, derived from this page's own title,
+// description and canonical so every page gets correct link previews
+// (WhatsApp, Facebook, LinkedIn, X) without a second copy to maintain.
+$ogAttr = static fn (string $s): string => htmlspecialchars(html_entity_decode($s, ENT_QUOTES | ENT_HTML5, 'UTF-8'), ENT_QUOTES, 'UTF-8');
+$ogTitle = preg_match('~<title>(.*?)</title>~s', $metaHtml, $m) ? trim($m[1]) : '';
+$ogDesc  = preg_match('~<meta name="description" content="(.*?)"~s', $metaHtml, $m) ? trim($m[1]) : '';
+$ogUrl   = preg_match('~<link rel="canonical" href="(.*?)"~s', $metaHtml, $m) ? trim($m[1]) : 'https://indiahairtransplant.com/';
+$ogImage = 'https://indiahairtransplant.com/assets/images/og-default.jpg';
+
+$metaHtml .= '<meta property="og:type" content="website">';
+$metaHtml .= '<meta property="og:site_name" content="India Hair Transplant (IHT)">';
+$metaHtml .= '<meta property="og:locale" content="en_IN">';
+$metaHtml .= '<meta property="og:url" content="' . $ogAttr($ogUrl) . '">';
+if ($ogTitle !== '') {
+    $metaHtml .= '<meta property="og:title" content="' . $ogAttr($ogTitle) . '">';
+    $metaHtml .= '<meta name="twitter:title" content="' . $ogAttr($ogTitle) . '">';
+}
+if ($ogDesc !== '') {
+    $metaHtml .= '<meta property="og:description" content="' . $ogAttr($ogDesc) . '">';
+    $metaHtml .= '<meta name="twitter:description" content="' . $ogAttr($ogDesc) . '">';
+}
+$metaHtml .= '<meta property="og:image" content="' . $ogImage . '">';
+$metaHtml .= '<meta property="og:image:width" content="1200">';
+$metaHtml .= '<meta property="og:image:height" content="630">';
+$metaHtml .= '<meta property="og:image:alt" content="India Hair Transplant (IHT) logo">';
+$metaHtml .= '<meta name="twitter:card" content="summary_large_image">';
+$metaHtml .= '<meta name="twitter:image" content="' . $ogImage . '">';
 
 echo $metaHtml;

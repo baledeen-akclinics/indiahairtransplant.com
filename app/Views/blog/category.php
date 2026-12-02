@@ -14,6 +14,10 @@ $base_url = base_url('blog/' . $slug) . '/';
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
+<?php if ($total === 0): ?>
+<!-- Empty category: keep out of the index until it has posts (avoids thin pages competing with service pages) -->
+<meta name="robots" content="noindex, follow">
+<?php endif; ?>
 <link rel="stylesheet" href="<?= base_url('assets/blog.css') ?>">
 <link rel="stylesheet" href="<?= base_url('assets/blog-category.css') ?>">
 <?= $this->endSection() ?>

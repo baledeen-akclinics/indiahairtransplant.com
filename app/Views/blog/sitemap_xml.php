@@ -18,7 +18,11 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
-  <?php foreach ($iht_categories as $slug => $cat): ?>
+  <?php foreach ($iht_categories as $slug => $cat):
+    // Skip empty categories; they are noindex until they have posts
+    $hasPosts = count(array_filter($iht_posts, fn ($p) => ($p['category_slug'] ?? '') === $slug)) > 0;
+    if (! $hasPosts) { continue; }
+  ?>
   <url>
     <loc><?= $base ?>/blog/<?= $slug ?>/</loc>
     <changefreq>weekly</changefreq>
