@@ -236,7 +236,7 @@
             ============================================================ -->
             <section id="intro" data-toc>
               <h2>What Is Shock Loss After a Hair Transplant?</h2>
-              <p>Shock loss, medically known as post-operative telogen effluvium, refers to the temporary shedding of hair that commonly occurs in the weeks following a hair transplant. It may affect the transplanted hairs and, in some cases, the existing hairs around the treated area. This happens because the scalp and hair follicles undergo temporary stress during the procedure, causing some hairs to enter the resting phase of the hair growth cycle earlier than usual.</p>
+              <p>Shock loss, medically known as post-operative <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>, refers to the temporary shedding of hair that commonly occurs in the weeks following a hair transplant. It may affect the transplanted hairs and, in some cases, the existing hairs around the treated area. This happens because the scalp and hair follicles undergo temporary stress during the procedure, causing some hairs to enter the resting phase of the hair growth cycle earlier than usual.</p>
 
              <p>The most important thing to understand is that the hair shaft sheds, not the follicle itself. The follicle remains alive beneath the scalp and, in most cases, begins producing new hair as the growth cycle resumes. For this reason, shock loss is considered a normal part of the recovery process and is not a sign that the transplant has failed.</p>
                 

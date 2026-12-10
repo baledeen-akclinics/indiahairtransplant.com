@@ -355,7 +355,7 @@
           </table>
         </div>
         <p class="cs-text">
-          Some women notice temporary shedding of existing hair around the treated area in the weeks after surgery. This usually recovers, and your surgeon will discuss the risk for your hair type beforehand.
+          Some women notice temporary shedding of existing hair around the treated area in the weeks after surgery, known as <a href="<?= base_url('blog/shock-loss-after-hair-transplant') ?>">shock loss</a>. This usually recovers, and your surgeon will discuss the risk for your hair type beforehand.
         </p>
 
       </div>

@@ -425,7 +425,6 @@
                     <div class="iht-acc-a" hidden="">
                       <p>
                         Planned for patients unhappy with prior results such as poor density, unnatural hairline, or low graft survival. Revision requires careful donor reassessment and realistic planning.
-                        <a class="iht-readmore" href="<?= base_url('revision-hair-transplant') ?>" aria-label="Read more about Revision or Repair Hair Transplant">Read More</a>
                       </p>
                     </div>
                   </div>

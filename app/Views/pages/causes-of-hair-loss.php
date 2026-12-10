@@ -613,27 +613,13 @@
 
     <!-- LLLT Therapy -->
     <figure class="rc-slide">
-      <a href="<?= base_url('lllt-hair-treatment') ?>" class="svc-link">
+      <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
             <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
-          </figcaption>
-        </div>
-      </a>
-    </figure>
-
-    <!-- Exosome Therapy -->
-    <figure class="rc-slide">
-      <a href="<?= base_url('exosome-hair-therapy') ?>" class="svc-link">
-        <div class="svc-card">
-          <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/exosome-hair-therapy.png') ?>" alt="Exosome hair therapy">
-          </span>
-          <figcaption class="svc-title">
-            Exosome<br>Hair Therapy
           </figcaption>
         </div>
       </a>

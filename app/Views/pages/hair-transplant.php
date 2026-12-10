@@ -104,7 +104,7 @@
                 <li>Receding hairline or visible bald patches</li>
                 <li><a href="<?= base_url('androgenetic-alopecia') ?>">Androgenetic alopecia</a> (male or female pattern hair loss)</li>
                 <li><a href="<?= base_url('telogen-effluvium') ?>">Telogen effluvium</a> (in selected, stable cases)</li>
-                <li><a href="<?= base_url('scarring-alopecia') ?>">Scarring alopecia</a> (cicatricial alopecia), after medical evaluation</li>
+                <li><a href="<?= base_url('cicatricial-alopecia') ?>">Scarring alopecia</a> (cicatricial alopecia), after medical evaluation</li>
                 <li><a href="<?= base_url('traction-alopecia') ?>">Traction alopecia</a></li>
                 <li>A stable and adequate donor area</li>
                 <li>Realistic expectations regarding coverage and results</li>

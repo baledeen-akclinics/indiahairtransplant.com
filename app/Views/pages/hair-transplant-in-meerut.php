@@ -421,7 +421,6 @@
                   <div class="iht-acc-a" hidden="">
                     <p>
                       Planned for patients unhappy with prior results such as poor density, unnatural hairline, or low graft survival. Revision requires careful donor reassessment and realistic planning.
-                      <a class="iht-readmore" href="<?= base_url('revision-hair-transplant') ?>" aria-label="Read more about Revision or Repair Hair Transplant">Read More</a>
                     </p>
                   </div>
                 </div>
@@ -543,7 +542,7 @@
             </tr>
             <tr>
               <td>
-                <a href="<?= base_url('hair-transplant-in-mumbai') ?>" title="Hair Transplant in Mumbai">Hair Transplant in Mumbai</a>
+                Hair Transplant in Mumbai
               </td>
               <td>Rs. 90,000 to Rs. 4,50,000+</td>
             </tr>

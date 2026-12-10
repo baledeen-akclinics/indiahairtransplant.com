@@ -13,7 +13,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="<?= base_url() ?>">Home</a>
         <span class="sep">›</span>
-        <a href="<?= base_url('our-doctors') ?>">Our Doctors</a>
+        <a href="<?= base_url('about-us') ?>">About Us</a>
         <span class="sep">›</span>
         <span aria-current="page">Dr. Aman Dua</span>
       </nav>
@@ -61,7 +61,7 @@
               </span>
               WhatsApp Us
             </a>
-            <a href="<?= base_url('contact') ?>" class="docp-link" aria-label="Our clinic locations">
+            <a href="<?= base_url('contact-us') ?>" class="docp-link" aria-label="Our clinic locations">
               <span class="docp-ico" aria-hidden="true">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
               </span>

@@ -89,7 +89,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
     <div class="benefits-grid">
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/permanent-solution-for-baldness.png') ?>" alt="Long-lasting results">
+          <img loading="lazy" src="<?= base_url('assets/images/permanent-solution-for-baldness.png') ?>" alt="Man touching an itchy, flaky scalp caused by dandruff">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Dandruff</span>
           </figcaption>
@@ -97,12 +97,13 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
         <div class="benefit-content">
          <!-- <h3 class="benefit-sub">Sustained improvement</h3> -->
           <p class="benefit-text">Persistent dandruff can irritate the scalp and trigger inflammation. If left untreated, this irritation may weaken hair roots and contribute to increased hair fall over time.</p>
+          <p class="benefit-text">Read the <a href="<?= base_url('dandruff') ?>">dandruff guide</a>.</p>
         </div>
       </article>
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/cost-effective-long-term.jpg') ?>" alt="Cost-effective over time">
+          <img loading="lazy" src="<?= base_url('assets/images/seborrheic-dermatitis-symptoms.png') ?>" alt="Greasy yellowish scalp flakes caused by seborrheic dermatitis">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Seborrheic Dermatitis</span>
           </figcaption>
@@ -110,12 +111,13 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
         <div class="benefit-content">
           <!--  <h3 class="benefit-sub">One-time investment</h3> -->
           <p class="benefit-text">A chronic inflammatory scalp condition causing redness, greasy scales, and itching. Ongoing inflammation can disrupt the hair growth cycle and contribute to gradual hair thinning.</p>
+          <p class="benefit-text">Read the <a href="<?= base_url('seborrheic-dermatitis') ?>">seborrheic dermatitis guide</a>.</p>
         </div>
       </article>
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/minimal-downtime.jpg') ?>" alt="Minimal downtime">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-psoriasis-symptoms.webp') ?>" alt="Scaly plaques of scalp psoriasis along the hairline">
           <figcaption class="benefit-ribbon">
                   <span class="ribbon-title">Scalp Psoriasis</span>
           </figcaption>
@@ -123,12 +125,13 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
         <div class="benefit-content">
            <!-- <h3 class="benefit-sub">Back to routine fast</h3> -->
           <p class="benefit-text">An autoimmune scalp condition that forms thick scaly patches. Inflammation and frequent scratching can stress hair follicles and increase hair shedding.</p>
+          <p class="benefit-text">Read the <a href="<?= base_url('scalp-psoriasis') ?>">scalp psoriasis guide</a>.</p>
         </div>
       </article>
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/natural-looking.jpg') ?>" alt="Natural aesthetics">
+          <img loading="lazy" src="<?= base_url('assets/images/natural-looking.jpg') ?>" alt="Man checking his scalp for irritated hair follicles">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Scalp Folliculitis</span>
           </figcaption>
@@ -136,6 +139,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
         <div class="benefit-content">
          <!--   <h3 class="benefit-sub">Designed to suit you</h3> -->
           <p class="benefit-text">Inflammation or infection of hair follicles that appears as small painful bumps. If untreated, it may damage follicles and lead to hair loss in affected areas.</p>
+          <p class="benefit-text">Read the <a href="<?= base_url('scalp-folliculitis') ?>">scalp folliculitis guide</a>.</p>
         </div>
       </article>
     </div>
@@ -188,6 +192,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Diffuse thinning across the scalp in women</li>
                       <li>Inactive follicles may not regrow hair with medicines alone</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -208,6 +213,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Periods of regrowth followed by renewed thinning</li>
                       <li>Stress and immune triggers often play a role</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('alopecia-areata') ?>">alopecia areata</a>.</p>
                   </div>
                 </div>
 
@@ -229,6 +235,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Hair follicles usually remain healthy</li>
                       <li>Hair regrowth occurs once the trigger is corrected</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>.</p>
                   </div>
                 </div>
 
@@ -254,6 +261,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Hair follicles are usually not permanently damaged</li>
                       <li>Hair regrowth begins once the underlying cause is removed</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('anagen-effluvium') ?>">anagen effluvium</a>.</p>
                   </div>
                 </div>
 
@@ -275,6 +283,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Long-term traction can permanently damage follicles</li>
                       <li>Hair loss may become irreversible if the cause persists</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('traction-alopecia') ?>">traction alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -296,6 +305,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
                       <li>Hair cannot regrow once scarring develops</li>
                       <li>Treatment focuses on preventing further follicle damage</li>
                     </ul>
+                    <p>Read our full guide to <a href="<?= base_url('cicatricial-alopecia') ?>">scarring (cicatricial) alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -528,7 +538,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
         </p>
 
         <p class="cs-text">
-         At India Hair Transplant (IHT), hair loss treatment is guided by clinical outcomes, long-term results, and real patient success stories. Led by some of the best dermatologists in India with extensive experience in hair loss management, our team has helped thousands of patients achieve visible improvement in hair density, hair quality, and scalp health. We offer advanced hair restoration therapies such as PRP therapy, GFC therapy, Hair transplant and other customised medical hair loss treatments, supported by modern diagnostic tools and internationally recognised protocols.
+         At India Hair Transplant (IHT), hair loss treatment is guided by clinical outcomes, long-term results, and real patient success stories. Led by some of the best dermatologists in India with extensive experience in hair loss management, our team has helped thousands of patients achieve visible improvement in hair density, hair quality, and scalp health. We offer advanced hair restoration therapies such as <a href="<?= base_url('prp-hair-treatment') ?>">PRP therapy</a>, <a href="<?= base_url('gfc-hair-treatment') ?>">GFC therapy</a>, <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> and other customised medical hair loss treatments, supported by modern diagnostic tools and internationally recognised protocols.
 
         </p>
 

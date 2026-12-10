@@ -284,7 +284,7 @@
 
         <ul class="feature-list">
           <li>Are experiencing early hair thinning or increased hair fall</li>
-          <li>Have androgenetic alopecia, also known as pattern hair loss</li>
+          <li>Have <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a>, also known as pattern hair loss</li>
           <li>Notice a receding hairline or thinning at the crown</li>
           <li>Have diffuse thinning across the scalp</li>
           <li>Are seeking a non-surgical hair loss treatment</li>

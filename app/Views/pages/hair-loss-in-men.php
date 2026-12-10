@@ -138,6 +138,7 @@
                     <p>
                       Male pattern baldness is the most common type of hair loss in men. It is genetically influenced and occurs when hair follicles become sensitive to the hormone DHT. Over time, follicles shrink and produce thinner hair, usually affecting the temples and crown.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -150,6 +151,7 @@
                     <p>
                       Alopecia areata is an autoimmune condition where the immune system mistakenly attacks healthy hair follicles. This often results in sudden hair loss in small round patches on the scalp or beard area.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('alopecia-areata') ?>">alopecia areata</a>.</p>
                   </div>
                 </div>
 
@@ -162,6 +164,7 @@
                     <p>
                       Telogen effluvium is a temporary form of hair loss that occurs when a large number of hair follicles enter the resting phase of the hair cycle. It is commonly triggered by stress, illness, surgery, or nutritional deficiencies.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>.</p>
                   </div>
                 </div>
 
@@ -179,6 +182,7 @@
                     <p>
                       Anagen effluvium occurs when hair growth is interrupted during the active growth phase. It is often associated with medical treatments such as chemotherapy or exposure to substances that affect rapidly growing cells.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('anagen-effluvium') ?>">anagen effluvium</a>.</p>
                   </div>
                 </div>
 
@@ -191,6 +195,7 @@
                     <p>
                       Traction alopecia develops when hair follicles are repeatedly pulled or stressed due to tight hairstyles, grooming habits, or prolonged tension on the hair roots.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('traction-alopecia') ?>">traction alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -203,6 +208,7 @@
                     <p>
                       Scarring alopecia refers to inflammatory conditions that permanently damage hair follicles and replace them with scar tissue. Once follicles are destroyed, hair cannot regrow in the affected areas.
                     </p>
+                    <p>Read our full guide to <a href="<?= base_url('cicatricial-alopecia') ?>">scarring (cicatricial) alopecia</a>.</p>
                   </div>
                 </div>
 
@@ -429,27 +435,13 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
 
     <!-- LLLT Therapy -->
     <figure class="rc-slide">
-      <a href="<?= base_url('lllt-hair-treatment') ?>" class="svc-link">
+      <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
             <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
-          </figcaption>
-        </div>
-      </a>
-    </figure>
-
-    <!-- Exosome Therapy -->
-    <figure class="rc-slide">
-      <a href="<?= base_url('exosome-hair-therapy') ?>" class="svc-link">
-        <div class="svc-card">
-          <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/exosome-hair-therapy.png') ?>" alt="Exosome hair therapy">
-          </span>
-          <figcaption class="svc-title">
-            Exosome<br>Hair Therapy
           </figcaption>
         </div>
       </a>

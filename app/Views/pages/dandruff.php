@@ -15,7 +15,7 @@
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="<?= base_url() ?>">Home</a>
       <span class="sep">›</span>
-      <a href="<?= base_url('hair-loss/') ?>">Hair Loss</a>
+      <a href="<?= base_url('hair-loss') ?>">Hair Loss</a>
       <span class="sep">›</span>
       <a href="#">Hair &amp; Scalp Conditions</a>
       <span class="sep">›</span>

@@ -13,7 +13,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="<?= base_url() ?>">Home</a>
         <span class="sep">›</span>
-        <a href="<?= base_url('hair-loss-types/') ?>">Hair Loss Types</a>
+        <a href="<?= base_url('hair-loss') ?>">Hair Loss</a>
         <span class="sep">›</span>
         <span aria-current="page">Androgenetic Alopecia</span>
       </nav>
@@ -351,11 +351,11 @@
           </p>
 
           <ul class="feature-list">
-            <li>Alopecia Areata</li>
-            <li>Telogen Effluvium</li>
-            <li>Anagen Effluvium</li>
-            <li>Traction Alopecia</li>
-            <li>Scarring (Cicatricial) Alopecia</li>
+            <li><a href="<?= base_url('alopecia-areata') ?>">Alopecia Areata</a></li>
+            <li><a href="<?= base_url('telogen-effluvium') ?>">Telogen Effluvium</a></li>
+            <li><a href="<?= base_url('anagen-effluvium') ?>">Anagen Effluvium</a></li>
+            <li><a href="<?= base_url('traction-alopecia') ?>">Traction Alopecia</a></li>
+            <li><a href="<?= base_url('cicatricial-alopecia') ?>">Scarring (Cicatricial) Alopecia</a></li>
           </ul>
 
           <p class="cs-text">

@@ -134,6 +134,7 @@
                       <p>
                         Female pattern hair loss is a gradual, progressive form of thinning usually seen over the central scalp or part line. Unlike men, women often retain the frontal hairline while overall hair density slowly reduces.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('androgenetic-alopecia') ?>">female pattern hair loss</a>.</p>
                     </div>
                   </div>
 
@@ -146,6 +147,7 @@
                       <p>
                         Telogen effluvium is a temporary form of diffuse hair shedding that may occur after stress, illness, childbirth, crash dieting, or nutritional deficiency. It usually affects overall hair volume rather than specific bald patches.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>.</p>
                     </div>
                   </div>
 
@@ -158,6 +160,7 @@
                       <p>
                         Alopecia areata is an autoimmune condition that causes sudden patchy hair loss. It may affect the scalp, eyebrows, or other hair-bearing areas and often appears as small round bald patches.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('alopecia-areata') ?>">alopecia areata</a>.</p>
                     </div>
                   </div>
 
@@ -175,6 +178,7 @@
                       <p>
                         Traction alopecia develops due to repeated tension on hair roots from tight hairstyles such as ponytails, buns, braids, or extensions. It often affects the frontal and temporal areas.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('traction-alopecia') ?>">traction alopecia</a>.</p>
                     </div>
                   </div>
 
@@ -187,6 +191,7 @@
                       <p>
                         Anagen effluvium occurs when the active growth phase of hair is interrupted, often due to chemotherapy or medications that affect rapidly dividing cells. It usually results in sudden and significant hair loss.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('anagen-effluvium') ?>">anagen effluvium</a>.</p>
                     </div>
                   </div>
 
@@ -199,6 +204,7 @@
                       <p>
                         Scarring alopecia refers to inflammatory conditions that permanently damage hair follicles and replace them with scar tissue. Early diagnosis is important because lost follicles cannot regrow once destroyed.
                       </p>
+                    <p>Read our full guide to <a href="<?= base_url('cicatricial-alopecia') ?>">scarring (cicatricial) alopecia</a>.</p>
                     </div>
                   </div>
 
@@ -523,26 +529,13 @@
           </figure>
 
           <figure class="rc-slide">
-            <a href="<?= base_url('lllt-hair-treatment') ?>" class="svc-link">
+            <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
               <div class="svc-card">
                 <span class="svc-ico">
                   <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy for women">
                 </span>
                 <figcaption class="svc-title">
                   LLLT Hair<br>Therapy
-                </figcaption>
-              </div>
-            </a>
-          </figure>
-
-          <figure class="rc-slide">
-            <a href="<?= base_url('exosome-hair-therapy') ?>" class="svc-link">
-              <div class="svc-card">
-                <span class="svc-ico">
-                  <img loading="lazy" src="<?= base_url('assets/images/exosome-hair-therapy.png') ?>" alt="Exosome hair therapy for women">
-                </span>
-                <figcaption class="svc-title">
-                  Exosome<br>Hair Therapy
                 </figcaption>
               </div>
             </a>

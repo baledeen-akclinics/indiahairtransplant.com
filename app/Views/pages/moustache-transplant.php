@@ -387,7 +387,7 @@
           <li>Technique used (FUE or Bio-FUE)</li>
           <li>Single-hair graft placement requirement</li>
           <li>Donor hair availability</li>
-          <li>Whether moustache restoration is combined with beard transplantation</li>
+          <li>Whether moustache restoration is combined with <a href="<?= base_url('beard-transplant') ?>">beard transplantation</a></li>
         </ul>
 
       </div>
