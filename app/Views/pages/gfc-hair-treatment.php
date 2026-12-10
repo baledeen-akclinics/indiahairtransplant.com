@@ -19,7 +19,7 @@
       </nav>
 
       <h1 class="page-title">GFC Hair Treatment in India</h1>
-      <p class="page-sub">For early to mid-stage hair thinning, GFC therapy uses growth factor concentrate prepared from your own blood to support weakening follicles and slow hair loss, without surgery.</p>
+      <p class="page-sub">Growth factor therapy from your own blood for early to mid-stage hair thinning, without surgery.</p>
       <?= $this->include('partials/hero-consult-cta') ?>
     </div>
   </section>

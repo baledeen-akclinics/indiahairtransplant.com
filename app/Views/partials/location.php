@@ -1,10 +1,26 @@
 <?php
-// "Know More" goes to the matching treatment city page on the PRP / GFC
-// main pages; everywhere else it goes to the hair transplant city page.
+// "Know More" on each clinic card points to the matching city page for the
+// type of page it sits on:
+//   PRP / GFC pages            -> the same treatment's city page
+//   hair loss and scalp pages  -> the PRP city page (non-surgical hair loss care)
+//   everything else            -> the hair transplant city page
 $clinicPage = trim(uri_string(), '/');
-$clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treatment'], true)
-    ? $clinicPage . '-in-'
-    : 'hair-transplant-in-';
+$hairLossPages = [
+    'hair-loss', 'causes-of-hair-loss', 'hair-loss-in-men', 'hair-loss-in-women', 'hair-loss-assessment',
+    'androgenetic-alopecia', 'alopecia-areata', 'anagen-effluvium', 'telogen-effluvium', 'cicatricial-alopecia',
+    'traction-alopecia', 'dandruff', 'seborrheic-dermatitis', 'scalp-psoriasis', 'scalp-folliculitis',
+    'low-level-laser-therapy', 'minoxidil-for-hair-loss',
+];
+if (in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treatment'], true)) {
+    $clinicLinkPrefix = $clinicPage . '-in-';
+    $clinicLinkLabel  = $clinicPage === 'gfc-hair-treatment' ? 'GFC therapy' : 'PRP treatment';
+} elseif (in_array($clinicPage, $hairLossPages, true)) {
+    $clinicLinkPrefix = 'prp-hair-treatment-in-';
+    $clinicLinkLabel  = 'hair loss treatment';
+} else {
+    $clinicLinkPrefix = 'hair-transplant-in-';
+    $clinicLinkLabel  = 'hair transplant';
+}
 ?>
 <section class="results-section clinics clinics--white" aria-labelledby="clinicsHeading">
   <div class="container">
@@ -33,7 +49,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
             </div>
             <footer class="clinic-foot">
-              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'delhi') ?>">Know More</a>
+              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'delhi') ?>" aria-label="<?= esc(ucfirst($clinicLinkLabel)) ?> in Delhi">Know More</a>
               <a class="btn btn--outline btn--sm" target="_blank" href="https://www.google.com/maps/dir//AK+Clinics+-+Hair+Transplant+Delhi+-+Best+Hair+Transplant+Clinic+In+Delhi+NCR+M+20,+Hansraj+Gupta+Rd,+near+M+Block+Market,+Greater+Kailash-1,+M+Block,+Greater+Kailash+I,+Greater+Kailash+New+Delhi,+Delhi+110048/@28.5493619,77.2347296,14z/data=!4m5!4m4!1m0!1m2!1m1!1s0x391a83c5cd3f06e9:0x86a558e406078cfd">Get Direction</a>
             </footer>
           </article>
@@ -55,7 +71,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
             </div>
             <footer class="clinic-foot">
-              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'ludhiana') ?>">Know More</a>
+              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'ludhiana') ?>" aria-label="<?= esc(ucfirst($clinicLinkLabel)) ?> in Ludhiana">Know More</a>
               <a class="btn btn--outline btn--sm" target="_blank" href="https://maps.app.goo.gl/YVDA7hQoYqQEeLEt7">Get Direction</a>
             </footer>
           </article>
@@ -77,7 +93,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
             </div>
             <footer class="clinic-foot">
-              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'ludhiana') ?>">Know More</a>
+              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'ludhiana') ?>" aria-label="<?= esc(ucfirst($clinicLinkLabel)) ?> in Ludhiana">Know More</a>
               <a class="btn btn--outline btn--sm" target="_blank" href="https://maps.app.goo.gl/dm1sDLoYsLvfBfKB8">Get Direction</a>
             </footer>
           </article>
@@ -99,7 +115,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
             </div>
             <footer class="clinic-foot">
-              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'bangalore') ?>">Know More</a>
+              <a class="btn btn--ghost btn--sm" href="<?= base_url($clinicLinkPrefix . 'bangalore') ?>" aria-label="<?= esc(ucfirst($clinicLinkLabel)) ?> in Bangalore">Know More</a>
               <a class="btn btn--outline btn--sm" target="_blank" href="https://maps.app.goo.gl/qgX83P9UfZ3YUXfo9">Get Direction</a>
             </footer>
           </article>

@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Female Hair Transplant in India</h1>
-    <p class="page-sub">Surgeon-led hair restoration for women with stable, localised thinning, planned around donor safety, existing hair and realistic density goals.</p>
+    <p class="page-sub">Surgeon-led hair restoration for women with stable thinning, planned around donor safety.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -262,34 +262,16 @@
         <p class="cs-text">
           Technique is chosen after assessment, based on the pattern of thinning, hair length preferences and donor quality.
         </p>
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-            <div class="iht-acc-cols">
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">1. Bio-FUE™ hair transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Bio-FUE is IHT's trademarked approach, which combines follicular unit extraction (FUE) with additional growth factor support (Bio-therapy) intended to help grafts settle and blend with native hair. It is planned for women where precise placement among existing hair is needed.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">2. Unshaven FUE</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Follicles are extracted and implanted without shaving the head, or with only small, hidden areas trimmed. It suits women who want a discreet procedure and a normal appearance during early recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>Bio-FUE™ hair transplant</h3>
+            <p>Bio-FUE is IHT's trademarked approach, which combines follicular unit extraction (FUE) with additional growth factor support (Bio-therapy) intended to help grafts settle and blend with native hair. It is planned for women where precise placement among existing hair is needed.</p>
+          </li>
+          <li>
+            <h3>Unshaven FUE</h3>
+            <p>Follicles are extracted and implanted without shaving the head, or with only small, hidden areas trimmed. It suits women who want a discreet procedure and a normal appearance during early recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
+          </li>
+        </ul>
 
       </div>
     </div>
@@ -318,52 +300,24 @@
         <p class="cs-text">
           A female hair transplant is carried out under local anaesthesia as a day procedure, in clearly defined stages.
         </p>
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-            <div class="iht-acc-cols">
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">1. Pre-operative preparation</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>The surgeon confirms the treatment plan, graft target and design. Patients receive written instructions, which typically include pausing topical minoxidil for a period before surgery, avoiding alcohol and smoking, washing the hair the day before and eating a normal meal on the day.</p>
-                  </div>
-                </div>
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">2. On the day of surgery</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>The final design is reviewed with the patient and consent is confirmed. A numbing cream is applied before local anaesthesia to improve comfort. The donor and recipient areas are often left unshaven, depending on technique.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">3. Extraction and implantation</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Grafts are extracted from the donor area and micro-slits are created between existing hairs with precise control of angle, depth and spacing. Grafts are then implanted to follow the natural direction of the surrounding hair.</p>
-                  </div>
-                </div>
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">4. Aftercare and follow-up</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Patients avoid strenuous activity for about a week and use prescribed sprays to keep grafts hydrated. The first head wash is usually done at the clinic around day 7, followed by scheduled reviews to track growth.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <ol class="iht-steps">
+          <li>
+            <h3>Pre-operative preparation</h3>
+            <p>The surgeon confirms the treatment plan, graft target and design. Patients receive written instructions, which typically include pausing topical minoxidil for a period before surgery, avoiding alcohol and smoking, washing the hair the day before and eating a normal meal on the day.</p>
+          </li>
+          <li>
+            <h3>On the day of surgery</h3>
+            <p>The final design is reviewed with the patient and consent is confirmed. A numbing cream is applied before local anaesthesia to improve comfort. The donor and recipient areas are often left unshaven, depending on technique.</p>
+          </li>
+          <li>
+            <h3>Extraction and implantation</h3>
+            <p>Grafts are extracted from the donor area and micro-slits are created between existing hairs with precise control of angle, depth and spacing. Grafts are then implanted to follow the natural direction of the surrounding hair.</p>
+          </li>
+          <li>
+            <h3>Aftercare and follow-up</h3>
+            <p>Patients avoid strenuous activity for about a week and use prescribed sprays to keep grafts hydrated. The first head wash is usually done at the clinic around day 7, followed by scheduled reviews to track growth.</p>
+          </li>
+        </ol>
 
       </div>
     </div>

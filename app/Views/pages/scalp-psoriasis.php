@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -10,7 +10,7 @@
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-<section class="page-hero" role="banner" aria-label="Scalp Psoriasis: Symptoms, Hair Loss and Treatment banner">
+<section class="page-hero" role="banner" aria-label="Scalp Psoriasis: Symptoms and Treatment banner">
   <div class="container wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="<?= base_url() ?>">Home</a>
@@ -20,8 +20,8 @@
       <span aria-current="page">Scalp Psoriasis</span>
     </nav>
 
-    <h1 class="page-title">Scalp Psoriasis: Symptoms, Hair Loss and Treatment</h1>
-    <p class="page-sub">Scalp psoriasis can range from fine scaling to thick, itchy plaques. With the right treatment plan it is usually controllable, and hair that falls out tends to grow back.</p>
+    <h1 class="page-title">Scalp Psoriasis: Symptoms and Treatment</h1>
+    <p class="page-sub">Thick, itchy scalp plaques can usually be controlled, and hair that falls out tends to grow back.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>

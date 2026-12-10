@@ -19,7 +19,7 @@
       </nav>
 
       <h1 class="page-title">PRP Hair Treatment in India</h1>
-      <p class="page-sub">A non-surgical, doctor-supervised treatment for early hair thinning and increased hair fall, using platelets from your own blood to support existing follicles.</p>
+      <p class="page-sub">Doctor-supervised treatment for early thinning and hair fall, using platelets from your own blood.</p>
       <?= $this->include('partials/hero-consult-cta') ?>
     </div>
   </section>

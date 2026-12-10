@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Beard Hair Transplant in India</h1>
-    <p class="page-sub">A permanent option for patchy, uneven or absent beard growth, planned around your face shape, natural hair direction and donor supply.</p>
+    <p class="page-sub">A permanent option for patchy or absent beard growth, designed around your face and hair direction.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -150,52 +150,24 @@
         <p class="cs-text">
           The procedure is carried out under local anaesthesia, usually as a single-day procedure.
         </p>
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-            <div class="iht-acc-cols">
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">1. Preparation and design</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Topical minoxidil on the beard area is stopped beforehand, as advised by the surgeon. An initial design is drawn at consultation, and the final outline is marked and agreed with you on the day of surgery. Any existing beard is trimmed short, typically to about 3 to 5 mm, so the spaces for grafts are visible.</p>
-                  </div>
-                </div>
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">2. Donor selection and extraction</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>The main donor source is the back and sides of the scalp, which usually has plenty of suitable follicles. Hair from under the jawline can be used when fewer grafts are needed, but this supply is limited. Follicles are extracted individually using FUE.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">3. Recipient site creation</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Tiny recipient sites are made in the beard area, sized to the grafts and angled as flat to the skin as possible so the new hairs follow the direction of the surrounding beard.</p>
-                  </div>
-                </div>
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">4. Graft implantation</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Grafts, commonly single-hair grafts in the beard, are placed one by one to match existing growth, giving a soft texture and natural blending.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <ol class="iht-steps">
+          <li>
+            <h3>Preparation and design</h3>
+            <p>Topical minoxidil on the beard area is stopped beforehand, as advised by the surgeon. An initial design is drawn at consultation, and the final outline is marked and agreed with you on the day of surgery. Any existing beard is trimmed short, typically to about 3 to 5 mm, so the spaces for grafts are visible.</p>
+          </li>
+          <li>
+            <h3>Donor selection and extraction</h3>
+            <p>The main donor source is the back and sides of the scalp, which usually has plenty of suitable follicles. Hair from under the jawline can be used when fewer grafts are needed, but this supply is limited. Follicles are extracted individually using FUE.</p>
+          </li>
+          <li>
+            <h3>Recipient site creation</h3>
+            <p>Tiny recipient sites are made in the beard area, sized to the grafts and angled as flat to the skin as possible so the new hairs follow the direction of the surrounding beard.</p>
+          </li>
+          <li>
+            <h3>Graft implantation</h3>
+            <p>Grafts, commonly single-hair grafts in the beard, are placed one by one to match existing growth, giving a soft texture and natural blending.</p>
+          </li>
+        </ol>
 
       </div>
     </div>
@@ -220,34 +192,16 @@
         <p class="cs-text">
           Beard transplantation demands precision because the face is highly visible and facial hair direction changes constantly. Technique choice is made after assessing your donor area and the amount of work needed.
         </p>
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-            <div class="iht-acc-cols">
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">1. Follicular Unit Extraction (FUE)</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>FUE is the standard technique for beard transplants. Individual follicles are removed one at a time and implanted into the beard, leaving tiny scattered marks in the donor area rather than a line. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="iht-acc-col">
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">2. Bio-FUE™</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>Bio-FUE is IHT's trademarked technique, combining FUE with additional growth factor support intended to protect graft quality and help grafts settle. It is planned case by case.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>Follicular Unit Extraction (FUE)</h3>
+            <p>FUE is the standard technique for beard transplants. Individual follicles are removed one at a time and implanted into the beard, leaving tiny scattered marks in the donor area rather than a line. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+          </li>
+          <li>
+            <h3>Bio-FUE™</h3>
+            <p>Bio-FUE is IHT's trademarked technique, combining FUE with additional growth factor support intended to protect graft quality and help grafts settle. It is planned case by case.</p>
+          </li>
+        </ul>
 
       </div>
     </div>
