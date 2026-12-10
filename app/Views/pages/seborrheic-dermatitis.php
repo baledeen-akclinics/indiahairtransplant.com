@@ -56,7 +56,7 @@
           Seborrheic dermatitis (also spelt seborrhoeic dermatitis) is a long-term inflammatory skin condition that develops where sebaceous (oil) glands are most active. The scalp is almost always involved. The face, chest, upper back, armpits and groin can also be affected.
         </p>
         <p class="cs-text">
-          It usually appears in otherwise healthy people and tends to follow a pattern of flare-ups and calmer periods. It has two common age peaks: infancy, where it is known as cradle cap and usually settles without treatment, and adolescence to early adulthood, when rising sebum production after puberty makes the skin more reactive. In adults it is more common in men and often flares in cold, dry weather and during periods of stress.
+          It usually appears in people who are in good general health and tends to follow a pattern of flare-ups and calmer periods. It has two common age peaks: infancy, where it is known as cradle cap and usually settles without treatment, and adolescence to early adulthood, when rising sebum production after puberty makes the skin more reactive. In adults it is more common in men and often flares in cold, dry weather and during periods of stress.
         </p>
         <p class="cs-text">
           The condition is not an infection, cannot be passed from person to person, and is not a sign of poor hygiene. Because it is chronic, the aim of treatment is control: clearing a flare quickly and then keeping the scalp calm with a simple maintenance routine.

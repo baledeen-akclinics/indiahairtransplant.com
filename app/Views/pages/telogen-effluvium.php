@@ -235,7 +235,7 @@
           <table class="iht-cost-table">
             <thead><tr><th>Stage</th><th>Typical timing</th><th>What is happening</th></tr></thead>
             <tbody>
-                <tr><td>Trigger</td><td>Day 0</td><td>Illness, surgery, childbirth, stress or another shock to the body</td></tr>
+                <tr><td>Trigger</td><td>Day 0</td><td>Illness, surgery, childbirth, stress or any other form of shock to the body</td></tr>
                 <tr><td>Shedding begins</td><td>About 6 weeks to 3 months later</td><td>Hairs pushed into the resting phase start to fall out</td></tr>
                 <tr><td>Shedding continues</td><td>For 2 to 3 months after the trigger has passed</td><td>Hairs that had already switched to resting finish shedding</td></tr>
                 <tr><td>Shedding settles</td><td>Within about 6 months in acute cases</td><td>Most acute cases resolve once the cause is removed</td></tr>

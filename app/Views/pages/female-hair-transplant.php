@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> A female hair transplant moves healthy follicles, usually from the back of the scalp, into thinning areas. It suits women with a stable, predictable pattern of loss and a strong donor area, such as stable female pattern hair loss, traction alopecia or scars. Diffuse thinning that also affects the donor area is usually managed without surgery. Final results are typically assessed at 9 to 12 months.
+          <strong>Quick answer:</strong> A female hair transplant redistributes healthy follicles, usually from the back of the scalp, into thinning areas. It suits women with a stable, predictable pattern of loss and a strong donor area, such as stable female pattern hair loss, traction alopecia or scars. Diffuse thinning that also affects the donor area is usually managed without surgery. Final results are typically assessed at 9 to 12 months.
         </p>
       </div>
     </div>
@@ -379,7 +379,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A female hair transplant improves visible density but cannot recreate the full density of untouched, original hair. Understanding these limits before surgery is essential for realistic expectations.
+          A female hair transplant improves visible density but cannot recreate the full density of naturally healthy hair. Understanding these limits before surgery is essential for realistic expectations.
         </p>
         <ul class="feature-list">
           <li>Over-harvesting can thin the donor area, which is why donor use is kept conservative</li>

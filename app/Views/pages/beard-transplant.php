@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> A beard hair transplant moves individual follicles, usually from the back and sides of the scalp, into areas of the beard with weak, patchy or no growth. Grafts are placed one by one at a flat angle to match natural facial hair. Transplanted hairs shed in the first weeks and regrow from about 3 to 4 months, after which the beard can be trimmed and shaved normally.
+          <strong>Quick answer:</strong> A beard hair transplant redistributes individual follicles, usually from the back and sides of the scalp, into areas of the beard with weak, patchy or no growth. Grafts are placed one by one at a flat angle to match natural facial hair. Transplanted hairs shed in the first weeks and regrow from about 3 to 4 months, after which the beard can be trimmed and shaved normally.
         </p>
       </div>
     </div>
@@ -59,7 +59,7 @@
           A beard hair transplant addresses this by placing healthy follicles into the areas that lack growth. Because the grafts are living follicles, they continue to produce hair that can be trimmed, shaped and shaved like the rest of the beard.
         </p>
         <p class="cs-text">
-          At India Hair Transplant (IHT), beard transplants are planned individually, with attention to beard design, natural hair direction and long-term donor management. Interest in facial hair restoration has grown steadily: data from the International Society of Hair Restoration Surgery (ISHRS) shows facial hair procedures worldwide more than doubled between 2014 and 2019.
+          At India Hair Transplant (IHT), beard transplants are planned individually, with attention to beard design, natural hair direction and long-term donor management. Beard restoration is an established part of hair restoration surgery: according to the <a href="https://ishrs.org/worldwide-demand-for-effective-hair-restoration-procedures-continues-to-increase/" target="_blank" rel="noopener">ISHRS 2020 Practice Census</a>, beards and moustaches accounted for 5% of hair restoration procedures performed on men worldwide in 2019.
         </p>
 
       </div>
