@@ -19,7 +19,7 @@
       </nav>
 
       <h1 class="page-title">PRP Hair Treatment in India</h1>
-      <p class="page-sub">Best non-surgical treatment recommended by doctors for early hair thinning and noticeable hair loss, designed to strengthen follicles and support natural regrowth.</p>
+      <p class="page-sub">A non-surgical, doctor-supervised treatment for early hair thinning and increased hair fall, using platelets from your own blood to support existing follicles.</p>
       <?= $this->include('partials/hero-consult-cta') ?>
     </div>
   </section>
@@ -200,7 +200,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          When advised for the right candidates and performed under proper clinical protocols, PRP therapy offers a safe, minimally invasive option with no major downtime and predictable outcomes. PRP works by delivering a concentrated dose of growth factors directly to weakened hair follicles, helping improve scalp health and strengthen existing hair over time.
+          When advised for the right candidates and performed under proper clinical protocols, PRP therapy is a minimally invasive option with little downtime, although results vary from person to person. PRP works by delivering a concentrated dose of growth factors directly to weakened hair follicles, helping improve scalp health and strengthen existing hair over time.
         </p>
 
         <p class="cs-text">
@@ -246,6 +246,7 @@
           <li>Early-stage <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a></li>
           <li>Patients seeking a non-surgical treatment option</li>
           <li>Supportive care after a hair transplant</li>
+          <li>Prolonged telogen effluvium, alongside treatment of the underlying cause</li>
         </ul>
 <br/>
         <p class="cs-text">
@@ -625,9 +626,9 @@
       <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr. Aman Dua">
       <div class="fa-meta">
         <p class="fa-row"><strong>Authored by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
-        <p class="fa-row">MBBS, MD Dermatology - Chief Dermatologist</p>
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> November 26, 2026</p>
+        <p class="fa-row">Chief Dermatologist, Past President AHRS India</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 10, 2026</p>
       </div>
     </aside>
   
@@ -641,6 +642,7 @@
   "@graph": [
     {
       "@type": "MedicalWebPage",
+      "dateModified": "2026-12-10",
       "url": "https://indiahairtransplant.com/prp-hair-treatment",
       "name": "PRP Hair Treatment in India",
       "isPartOf": {

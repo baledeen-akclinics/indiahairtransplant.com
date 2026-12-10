@@ -1,76 +1,47 @@
 <?= $this->extend('layouts/app') ?>
+
+<?= $this->section('styles') ?>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}</style>
+<?= $this->endSection() ?>
+
 <?= $this->section('content') ?>
 
-<!-- ===== ABOUT US PAGE ===== -->
-
-<!-- Header File Include -->
-<!-- Page scope wrapper (needed for .iht-about CSS) -->
 <div class="iht-about">
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-<!-- ============ BANNER ============ -->
-<section class="page-hero" role="banner" aria-label="Seborrheic Dermatitis Banner">
+<section class="page-hero" role="banner" aria-label="Seborrheic Dermatitis: Causes, Symptoms, Hair Loss and Treatment banner">
   <div class="container wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="<?= base_url() ?>">Home</a>
       <span class="sep">›</span>
-      <a href="<?= base_url('hair-loss/') ?>">Hair Loss</a>
-      <span class="sep">›</span>
-      <a href="#">Hair &amp; Scalp Conditions</a>
+      <a href="<?= base_url('hair-loss') ?>">Hair Loss</a>
       <span class="sep">›</span>
       <span aria-current="page">Seborrheic Dermatitis</span>
     </nav>
 
-    <h1 class="page-title">Seborrheic Dermatitis: Causes, Symptoms and Treatment</h1>
-    <p class="page-sub">Seborrheic dermatitis is an inflammatory scalp condition that causes greasy flakes, redness, and itching. Persistent scalp irritation may affect scalp health and should be evaluated by specialists at India Hair Transplant (IHT).</p>
+    <h1 class="page-title">Seborrheic Dermatitis: Causes, Symptoms, Hair Loss and Treatment</h1>
+    <p class="page-sub">A common, long-term scalp condition that can be controlled well once it is recognised. Learn what drives flare-ups, when it affects hair, and how dermatologists treat it.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
 
-  <!-- ============ MEDIA INTRO (image + text) ============ -->
-
+<section class="internal-grey">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text">
+          <strong>Quick answer:</strong> Seborrheic dermatitis is a chronic, relapsing inflammatory skin condition that causes greasy white or yellowish flakes, redness and itching on oil-rich areas such as the scalp, eyebrows, sides of the nose and behind the ears. It is linked to skin oil (sebum) and a yeast called Malassezia. It rarely causes permanent hair loss, although heavy scratching and severe inflammation can lead to temporary shedding.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Understanding Seborrheic Dermatitis</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-        
-        <p class="cs-text">
-        <strong>Seborrheic dermatitis</strong> is a common, chronic inflammatory skin condition that primarily affects areas rich in sebaceous (oil) glands, such as the scalp, face, ears, chest, and upper back. It typically presents as red, itchy skin with greasy or flaky scales.
-        </p>
-
-        <p class="cs-text">
-        Many people initially confuse seborrheic dermatitis with regular dandruff because both conditions involve visible scalp flaking. However, seborrheic dermatitis is usually more persistent and may also cause redness, irritation, and yellowish oily scales on the skin.
-        </p>
-
-        <p class="cs-text">
-        The condition occurs when the scalp reacts to specific biological factors, including excess oil production and a naturally occurring yeast called <strong>Malassezia</strong>. This reaction can trigger inflammation and increase the shedding of skin cells.
-        </p>
-
-        <p class="cs-text">
-        Seborrheic dermatitis does not permanently damage hair follicles. However, persistent scalp irritation and inflammation may disrupt the scalp environment and lead to temporary hair shedding in some individuals.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">What Exactly Is Seborrheic Dermatitis?</h2>
+    <h2 class="results-title">What Is Seborrheic Dermatitis?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -82,23 +53,13 @@
       <div class="cs-content">
 
         <p class="cs-text">
-        Seborrheic dermatitis is a <strong>long-term inflammatory skin condition</strong> that affects areas of the skin where oil-producing glands are active. It commonly develops on the scalp and certain facial regions, where it appears as persistent flaking, redness, and mild itching.
+          Seborrheic dermatitis (also spelt seborrhoeic dermatitis) is a long-term inflammatory skin condition that develops where sebaceous (oil) glands are most active. The scalp is almost always involved. The face, chest, upper back, armpits and groin can also be affected.
         </p>
-
         <p class="cs-text">
-        Unlike simple dandruff, seborrheic dermatitis involves <strong>visible skin inflammation along with scaling</strong>. The flakes may appear white, yellowish, or greasy, and the affected skin may look slightly irritated or sensitive.
+          It usually appears in otherwise healthy people and tends to follow a pattern of flare-ups and calmer periods. It has two common age peaks: infancy, where it is known as cradle cap and usually settles without treatment, and adolescence to early adulthood, when rising sebum production after puberty makes the skin more reactive. In adults it is more common in men and often flares in cold, dry weather and during periods of stress.
         </p>
-
         <p class="cs-text">
-        The condition develops due to an interaction between natural skin oils and a yeast that normally lives on the skin surface. In some individuals, this interaction triggers inflammation and accelerates skin cell turnover.
-        </p>
-
-        <p class="cs-text">
-        Seborrheic dermatitis often follows a <strong>recurrent pattern</strong>, meaning symptoms may improve with treatment but can return periodically.
-        </p>
-
-        <p class="cs-text">
-        Although it is not contagious, the condition may flare up due to stress, weather changes, or hormonal fluctuations.
+          The condition is not an infection, cannot be passed from person to person, and is not a sign of poor hygiene. Because it is chronic, the aim of treatment is control: clearing a flare quickly and then keeping the scalp calm with a simple maintenance routine.
         </p>
 
       </div>
@@ -107,10 +68,10 @@
   </div>
 </section>
 
-<section class="celeb-story-white">
+<section class="celeb-story">
   <div class="container">
 
-    <h2 class="results-title">Common Symptoms of Seborrheic Dermatitis</h2>
+    <h2 class="results-title">Symptoms of Seborrheic Dermatitis on the Scalp</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -119,140 +80,114 @@
     </div>
 
     <div class="cs-wrap">
-
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/seborrheic-dermatitis-symptoms.png') ?>" alt="Common symptoms of seborrheic dermatitis including greasy flakes and scalp redness">
+        <img loading="lazy" src="<?= base_url('assets/images/seborrheic-dermatitis-symptoms.png') ?>" alt="Greasy yellowish scalp flakes and redness caused by seborrheic dermatitis">
       </div>
 
       <div class="cs-content">
 
         <p class="cs-text">
-          The symptoms of seborrheic dermatitis may vary from mild scalp flaking to more noticeable inflammation.
+          In adults and teenagers the condition shows up as flaky, greasy patches with varying degrees of redness and itch. Symptoms can range from fine dandruff-like flaking to thicker, adherent scale.
         </p>
-
         <p class="cs-text"><strong>Common signs include:</strong></p>
-
         <ul class="feature-list">
-          <li>Greasy or yellowish flakes on the scalp</li>
-          <li>Red or inflamed patches of skin</li>
-          <li>Persistent itching of the scalp</li>
-          <li>Thick scaling on the scalp</li>
-          <li>Flaking around the eyebrows or ears</li>
-          <li>Irritated or sensitive scalp skin</li>
+          <li>Greasy white or yellowish flakes that cling to the scalp or fall onto clothing</li>
+          <li>Red or pink patches, which can look darker or less obviously red on brown skin</li>
+          <li>Itching that is often worse when the scalp is oily or after sweating</li>
+          <li>Flaking of the eyebrows, the creases beside the nose and the skin behind the ears</li>
+          <li>Thick, crusted scale in more severe flares, sometimes with soreness</li>
         </ul>
-
         <p class="cs-text">
-          In some individuals, symptoms may worsen during periods of stress, fatigue, hormonal changes, or seasonal weather transitions.
+          Small pus-filled bumps centred on individual hairs point more towards <a href="<?= base_url('scalp-folliculitis') ?>">scalp folliculitis</a>, which is managed differently, so new or painful bumps are worth showing to a doctor.
         </p>
 
       </div>
-
     </div>
 
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">What Causes Seborrheic Dermatitis?</h2>
+
     <div class="results-divider" aria-hidden="true">
-      <span class="line"></span><span class="cross">✚</span><span class="line"></span>
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
     </div>
 
     <div class="cs-wrap">
       <div class="cs-content">
 
         <p class="cs-text">
-          Seborrheic dermatitis develops due to a combination of biological, environmental, and immune-related factors that disturb the natural balance of the scalp and skin. The condition is strongly associated with increased activity of sebaceous (oil) glands and the presence of a naturally occurring yeast called <strong>Malassezia</strong>, which lives on the surface of the skin.
+          There is no single cause. Seborrheic dermatitis develops when several factors combine on a scalp that is already prone to react. The two most consistent factors are sebum and Malassezia, a yeast that lives harmlessly on most people's skin.
         </p>
-
         <p class="cs-text">
-          In most people, this yeast exists without causing problems. However, in certain individuals, the scalp reacts to it with inflammation. This inflammatory response can accelerate the natural skin cell turnover process, causing dead skin cells to shed more rapidly and appear as visible flakes.
+          Malassezia breaks down skin oils and produces fatty by-products. In susceptible people, these irritate the outer layer of the skin, triggering inflammation, faster skin cell turnover and visible scale. This is why antifungal shampoos, which reduce the yeast load, are the mainstay of scalp treatment.
         </p>
-        
-        <p class="cs-text">
-          Excess oil production on the scalp can create an environment where this yeast grows more actively, which may further trigger irritation and scaling. Seborrheic dermatitis does not develop from a single cause alone. Several internal and external factors can influence how the condition appears and how often symptoms flare up, including immune system sensitivity, hormonal changes, emotional stress, fatigue, seasonal weather variations, and individual skin characteristics.
-        </p>
-        
-        <p class="cs-text">
-          Because these factors interact with each other, seborrheic dermatitis often follows a recurring pattern in which symptoms improve for some time and then return when certain triggers are present. Understanding these underlying causes helps in identifying the right treatment approach and managing the condition more effectively over the long term.
-        </p>
-
-        <!-- Accordion -->
         <div class="iht-acc" data-accordion="multi">
           <div class="iht-acc-shell">
-
             <div class="iht-acc-cols">
-
               <div class="iht-acc-col">
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">1. Malassezia Yeast and Scalp Inflammation</span>
+                    <span class="iht-acc-title">1. Malassezia yeast</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      A yeast called <strong>Malassezia</strong> naturally exists on most people's scalp. In some individuals, the scalp reacts to this yeast with inflammation, leading to excessive skin shedding and visible scaling.
-                    </p>
+                    <p>The yeast is present on almost everyone. The difference in people with seborrheic dermatitis is the skin's inflammatory response to it, rather than an infection in the usual sense.</p>
                   </div>
                 </div>
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">2. Immune System Response</span>
+                    <span class="iht-acc-title">2. Sebum (scalp oil)</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      Some individuals may have a stronger inflammatory response to scalp irritation or yeast activity, which can contribute to persistent redness, scaling, and discomfort.
-                    </p>
+                    <p>The condition favours oil-rich areas and becomes more common once sebum production rises after puberty.</p>
                   </div>
                 </div>
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">3. Stress and Fatigue</span>
+                    <span class="iht-acc-title">3. Immune factors</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      Physical or emotional stress may worsen seborrheic dermatitis symptoms and trigger flare-ups in people who are already prone to the condition.
-                    </p>
+                    <p>It is considerably more common in people whose immune system is weakened, including people living with HIV.</p>
                   </div>
                 </div>
-
               </div>
-
               <div class="iht-acc-col">
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">4. Excess Sebum (Scalp Oil Production)</span>
+                    <span class="iht-acc-title">4. Neurological conditions</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      Oil-producing glands on the scalp can create an environment that allows yeast to grow more easily, which may increase irritation, redness, and scaling.
-                    </p>
+                    <p>Higher rates are seen in people with Parkinson disease and after a stroke.</p>
                   </div>
                 </div>
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">5. Weather and Seasonal Changes</span>
+                    <span class="iht-acc-title">5. Climate</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      Cold weather, dry climates, or seasonal transitions may worsen seborrheic dermatitis symptoms and make flare-ups more noticeable.
-                    </p>
+                    <p>Cold, dry weather is a well-recognised trigger for flares, and many patients notice a seasonal pattern.</p>
                   </div>
                 </div>
-
+                <div class="iht-acc-item">
+                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                    <span class="iht-acc-title">6. Stress and fatigue</span>
+                    <span class="iht-acc-ico" aria-hidden="true"></span>
+                  </button>
+                  <div class="iht-acc-a" hidden="">
+                    <p>Emotional stress and lack of sleep commonly precede flare-ups in people who already have the condition.</p>
+                  </div>
+                </div>
               </div>
-
             </div>
           </div>
         </div>
@@ -263,10 +198,10 @@
   </div>
 </section>
 
-<section class="celeb-story-white"> 
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Who Is More Likely to Develop Seborrheic Dermatitis?</h2>
+    <h2 class="results-title">Who Is More Likely to Develop It?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -275,45 +210,33 @@
     </div>
 
     <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/who-is-more-likely-to-develop-seborrheic-dermatitis.png') ?>" alt="People more likely to develop seborrheic dermatitis such as those with oily skin and high stress">
-      </div>
-
       <div class="cs-content">
 
         <p class="cs-text">
-          Seborrheic dermatitis can affect people of all ages, but some individuals may be more susceptible to developing it. Those who experience this condition more often usually have certain biological, skin-related, or lifestyle factors that increase scalp irritation and inflammation.
+          Seborrheic dermatitis can affect anyone, but it is more likely in certain groups:
         </p>
-
-        <p class="cs-text">
-          <strong>People who may be more likely to develop seborrheic dermatitis include those with:</strong>
-        </p>
-
         <ul class="feature-list">
-          <li>Oily scalp or skin</li>
-          <li>Hormonal fluctuations</li>
-          <li>High stress levels</li>
-          <li>Compromised immune system</li>
-          <li>Certain neurological conditions</li>
-          <li>Family history of skin conditions</li>
+          <li>Babies in the first year of life (cradle cap)</li>
+          <li>Teenagers and young adults, as sebum production increases</li>
+          <li>Men, in whom adult seborrheic dermatitis is more common</li>
+          <li>People with a weakened immune system</li>
+          <li>People with neurological conditions such as Parkinson disease</li>
+          <li>Anyone whose flares are set off by stress or cold, dry weather</li>
         </ul>
-
         <p class="cs-text">
-          The condition often appears intermittently and may worsen during stressful periods, fatigue, weather changes, or other environmental triggers.
+          Population studies estimate that about 1% to 3% of adults have seborrheic dermatitis at any one time, with much higher rates in people with weakened immunity. Milder flaking that never becomes inflamed is far more common still.
         </p>
 
       </div>
-
     </div>
 
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Seborrheic Dermatitis vs Dandruff</h2>
+    <h2 class="results-title">Seborrheic Dermatitis vs Dandruff vs Scalp Psoriasis</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -325,61 +248,17 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Seborrheic dermatitis is often confused with dandruff because both conditions involve visible scalp flakes. However, seborrheic dermatitis is usually more persistent and involves inflammation of the skin, while dandruff is typically milder and limited mainly to flaking.
+          All three cause scalp flaking, which is why they are often confused. <a href="<?= base_url('dandruff') ?>">Dandruff</a> is generally regarded as the mildest form of seborrheic dermatitis, limited to flaking without visible inflammation. Scalp psoriasis is a different disease with its own treatment pathway.
         </p>
-
-        <p class="cs-text">
-          Understanding the differences between these two conditions can help identify when medical evaluation may be needed.
-        </p>
-
-        <div class="iht-table-wrap" role="region" aria-label="Seborrheic dermatitis vs dandruff comparison table" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Seborrheic dermatitis, dandruff and scalp psoriasis compared" tabindex="0">
           <table class="iht-cost-table">
-            <thead>
-              <tr>
-                <th>Feature</th>
-                <th>Seborrheic Dermatitis</th>
-                <th>Dandruff</th>
-              </tr>
-            </thead>
-
+            <thead><tr><th>Feature</th><th>Seborrheic dermatitis</th><th>Dandruff</th><th>Scalp psoriasis</th></tr></thead>
             <tbody>
-
-              <tr>
-                <td>Severity</td>
-                <td>More persistent inflammatory scalp condition</td>
-                <td>Usually mild scalp flaking</td>
-              </tr>
-
-              <tr>
-                <td>Flake Type</td>
-                <td>Greasy, yellowish scales</td>
-                <td>White or dry flakes</td>
-              </tr>
-
-              <tr>
-                <td>Skin Appearance</td>
-                <td>Red, irritated skin patches</td>
-                <td>Usually no redness or inflammation</td>
-              </tr>
-
-              <tr>
-                <td>Affected Areas</td>
-                <td>Scalp, eyebrows, sides of nose, ears</td>
-                <td>Mostly limited to the scalp</td>
-              </tr>
-
-              <tr>
-                <td>Itching</td>
-                <td>Moderate to severe itching</td>
-                <td>Mild to moderate itching</td>
-              </tr>
-
-              <tr>
-                <td>Treatment</td>
-                <td>May require medicated treatments and anti-inflammatory therapy</td>
-                <td>Often improves with anti-dandruff shampoos</td>
-              </tr>
-
+                <tr><td>Scale</td><td>Greasy, white or yellowish</td><td>Fine, white, dry-looking flakes</td><td>Thick, powdery or silvery scale on raised plaques</td></tr>
+                <tr><td>Redness</td><td>Present, often patchy</td><td>Little or none</td><td>Well-defined red, purple or brown plaques</td></tr>
+                <tr><td>Edges</td><td>Poorly defined</td><td>Not applicable</td><td>Sharp, clearly marked borders</td></tr>
+                <tr><td>Beyond the scalp</td><td>Eyebrows, sides of nose, behind ears, chest</td><td>Scalp only</td><td>Often extends past the hairline, onto the forehead, neck and around the ears</td></tr>
+                <tr><td>Usual first treatment</td><td>Antifungal medicated shampoo</td><td>Over-the-counter anti-dandruff shampoo</td><td>Topical corticosteroids and scale softeners</td></tr>
             </tbody>
           </table>
         </div>
@@ -390,7 +269,7 @@
   </div>
 </section>
 
-<section class="celeb-story-white">
+<section class="celeb-story">
   <div class="container">
 
     <h2 class="results-title">Can Seborrheic Dermatitis Cause Hair Loss?</h2>
@@ -402,29 +281,29 @@
     </div>
 
     <div class="cs-wrap">
-
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/seborrheic-dermatitis-hair-loss.png') ?>" alt="Seborrheic dermatitis causing scalp inflammation and temporary hair shedding">
+        <img loading="lazy" src="<?= base_url('assets/images/seborrheic-dermatitis-hair-loss.png') ?>" alt="Temporary hair shedding linked to scalp inflammation in seborrheic dermatitis">
       </div>
 
       <div class="cs-content">
 
         <p class="cs-text">
-          Seborrheic dermatitis does not directly damage hair follicles or cause permanent hair loss. However, ongoing scalp inflammation can lead to temporary hair shedding in some individuals. Frequent scratching due to itching may further irritate the scalp and weaken hair strands, which can result in noticeable hair fall during washing or brushing.
+          Not usually. Seborrheic dermatitis inflames the skin around the hair follicles rather than the follicles themselves, so it is not a classic cause of permanent hair loss. When hair loss does happen, it is usually temporary and comes from two sources: hair breakage and loosening from repeated, vigorous scratching, and, less often, shedding during a severe, prolonged flare. Scarring of the follicles is rare.
         </p>
-
         <p class="cs-text">
-          Individuals already experiencing genetic hair loss, male pattern baldness, female hair loss, or other causes of hair thinning may notice increased shedding if scalp inflammation is left untreated. Addressing scalp conditions early helps create a healthier environment for hair growth and supports long-term hair restoration.
+          Once the inflammation is controlled and scratching stops, shed hair is expected to grow back. Ongoing scalp inflammation can, however, make other types of hair loss more noticeable, so it is worth treating even when hair fall seems minor.
+        </p>
+        <p class="cs-text">
+          If hair loss is significant, another cause is more likely. Thinning at the temples or crown suggests androgenetic alopecia, while sudden all-over shedding two to three months after an illness, surgery or major stress suggests <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>. The two conditions can sit alongside seborrheic dermatitis, which is why a proper scalp assessment matters.
         </p>
 
       </div>
-
     </div>
 
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Is Seborrheic Dermatitis Diagnosed?</h2>
@@ -439,15 +318,10 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Seborrheic dermatitis is usually diagnosed through a clinical examination of the scalp and affected skin areas. Doctors assess the appearance of the skin, the type of flakes or scales present, the distribution of redness or irritation, and whether symptoms extend beyond the scalp to other oily areas such as the eyebrows, ears, or sides of the nose.
+          Diagnosis is usually clinical. A dermatologist looks at the type of scale, where it appears on the scalp and face, and how the condition has behaved over time. No blood test is needed in typical cases.
         </p>
-
         <p class="cs-text">
-          During the evaluation, doctors typically consider the severity of itching, inflammation, and scaling. They may also rule out other scalp or skin conditions that can appear similar, such as scalp psoriasis, fungal infections, allergic reactions, or severe dandruff.
-        </p>
-
-        <p class="cs-text">
-          An accurate diagnosis is important because the treatment approach may differ depending on the underlying condition. Proper clinical assessment helps ensure that the scalp problem is identified correctly and managed with the most suitable treatment plan.
+          The doctor will also rule out conditions that can look similar, including <a href="<?= base_url('scalp-psoriasis') ?>">scalp psoriasis</a>, fungal infection of the scalp (tinea capitis), atopic dermatitis and allergic contact dermatitis from hair products. Magnified examination of the scalp (trichoscopy) helps separate these, and a small skin biopsy is reserved for cases where the diagnosis remains uncertain.
         </p>
 
       </div>
@@ -456,50 +330,79 @@
   </div>
 </section>
 
-<section class="internal-white"> 
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Loss and Scalp Treatments at India Hair Transplant (IHT)</h2>
+    <h2 class="results-title">Treatment Options for Seborrheic Dermatitis</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
       <span class="cross">✚</span>
+      <span class="line"></span>
     </div>
 
     <div class="cs-wrap">
       <div class="cs-content">
 
         <p class="cs-text">
-          Managing scalp inflammation is an important part of maintaining overall hair health. When conditions like seborrheic dermatitis are properly managed, the scalp environment becomes more suitable for healthy hair growth and improved scalp comfort.
+          Treatment controls symptoms and reduces relapses; it does not permanently cure the tendency. Most people need a short treatment phase to settle a flare, followed by lighter maintenance.
         </p>
-
+        <div class="iht-table-wrap" role="region" aria-label="Seborrheic dermatitis treatment options" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Treatment</th><th>How it helps</th><th>Points to know</th></tr></thead>
+            <tbody>
+                <tr><td>Medicated shampoos (selenium sulfide, zinc pyrithione, coal tar)</td><td>Reduce yeast, scale and itch in mild cases</td><td>Leave the lather on the scalp for about five minutes before rinsing</td></tr>
+                <tr><td>Antifungal shampoos (ketoconazole 2%, ciclopirox 1%)</td><td>The most studied scalp treatments; reduce redness, scale and itch</td><td>Used more often during a flare, then reduced to a maintenance schedule set by your doctor</td></tr>
+                <tr><td>Topical corticosteroid lotions or shampoos</td><td>Calm inflammation and itch quickly during a flare</td><td>For short courses only, under medical supervision, because long-term use has side effects</td></tr>
+                <tr><td>Maintenance routine</td><td>Weekly use of a medicated shampoo can help prevent relapse</td><td>Usually continued after the scalp has cleared</td></tr>
+                <tr><td>Specialist treatment</td><td>For stubborn cases that do not respond</td><td>May involve prescription-only or oral medicines chosen by a dermatologist</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="cs-text">
-          At India Hair Transplant (IHT), treatment plans are recommended after assessing the scalp condition, the stage of hair loss, and the individual’s medical history. Based on the diagnosis, doctors may suggest medical treatments, regenerative therapies, or advanced hair restoration procedures to support scalp health and reduce ongoing hair shedding.
-        </p>
-
-        <p class="cs-text">
-          Some commonly recommended hair and scalp treatments include:
-        </p>
-
-        <ul class="feature-list">
-          <li>Hair Loss Medications</li>
-          <li>PRP Hair Treatment</li>
-          <li>GFC Hair Therapy</li>
-          <li>Exosome Hair Therapy</li>
-          <li>Low Level Laser Therapy (LLLT)</li>
-        </ul>
-
-        <p class="cs-text">
-          These treatments may help enhance scalp health, support hair follicle function, and reduce ongoing hair shedding in suitable candidates.
-        </p>
-
-        <p class="cs-text">
-          Patients seeking professional scalp evaluation and hair restoration advice can consult specialists at India Hair Transplant clinics located in <strong>Delhi, Ludhiana, and Bangalore</strong>, where personalised treatment plans are tailored to individual scalp conditions.
+          Avoid using steroid creams bought without a prescription for long periods, and do not pick at or forcibly remove scale. If a flare is not improving after a few weeks of correct shampoo use, a dermatologist can adjust the plan.
         </p>
 
       </div>
     </div>
 
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Seborrheic Dermatitis and Hair Restoration at IHT</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Many people who come to India Hair Transplant (IHT) for hair fall also have an inflamed, flaky scalp. In these cases the first step is to separate the two problems: controlling the seborrheic dermatitis and identifying what is driving the hair loss.
+        </p>
+        <p class="cs-text">
+          Scalp inflammation is treated with the dermatological approach described above. If an assessment also confirms pattern hair thinning, doctors may discuss options aimed at the hair itself, such as <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a>, GFC therapy, low-level laser therapy or medical treatment. These are hair loss treatments, not treatments for seborrheic dermatitis, and active scalp inflammation is usually brought under control before any procedure is planned.
+        </p>
+        <p class="cs-text">
+          Scalp and hair assessments are available at IHT clinics in Delhi, Ludhiana and Bangalore.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="iht-cta-strip">
+  <div class="container iht-cta-wrap">
+    <p class="iht-cta-text">Flakes, itching or hair fall that will not settle? Book a scalp assessment with the IHT team to find out what is causing it.</p>
+    <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
   </div>
 </section>
 
@@ -518,23 +421,17 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          While mild scalp flaking may improve with regular scalp care, seborrheic dermatitis may require medical attention if symptoms persist or become more severe over time.
+          Mild flaking often settles with an over-the-counter medicated shampoo. Seek medical advice if:
         </p>
-
-        <p class="cs-text">
-          <strong>Consult a doctor if you notice:</strong>
-        </p>
-
         <ul class="feature-list">
-          <li>Flaking and itching that continue despite using medicated shampoos</li>
-          <li>Red or inflamed scalp patches</li>
-          <li>Severe itching or irritation</li>
-          <li>Flakes spreading to eyebrows or facial areas</li>
-          <li>Noticeable increase in hair shedding</li>
+          <li>Flaking and itching continue after several weeks of regular medicated shampoo use</li>
+          <li>The scalp becomes crusted, weeps, bleeds or is painful</li>
+          <li>The rash spreads to the face, ears or chest</li>
+          <li>You notice increased hair fall or thinning patches</li>
+          <li>Cradle cap in a baby is spreading or looks inflamed</li>
         </ul>
-
         <p class="cs-text">
-          A dermatologist can examine the scalp and skin to confirm the diagnosis and recommend appropriate treatments, which may include <strong>medicated shampoos, topical antifungal treatments, or anti-inflammatory creams</strong> to help control the condition and reduce flare-ups.
+          A <a href="<?= base_url('hair-loss-assessment') ?>">hair and scalp assessment</a> helps confirm whether the problem is seborrheic dermatitis, another scalp condition or a separate type of hair loss.
         </p>
 
       </div>
@@ -542,12 +439,11 @@
 
   </div>
 </section>
-
 
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Preventing Seborrheic Dermatitis Flare-Ups</h2>
+    <h2 class="results-title">Keeping Flare-Ups Under Control</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -559,80 +455,24 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Although seborrheic dermatitis can recur, certain scalp care habits may help reduce flare-ups and maintain better scalp health over time. Preventive care focuses on controlling excess oil, reducing irritation, and maintaining a balanced scalp environment.
+          Because seborrheic dermatitis returns, a few consistent habits make a real difference:
         </p>
-
-        <p class="cs-text"><strong>Helpful preventive measures include:</strong></p>
-
         <ul class="feature-list">
-          <li>Washing hair regularly with suitable shampoos</li>
-          <li>Managing stress levels</li>
-          <li>Maintaining a balanced and nutritious diet</li>
-          <li>Avoiding harsh hair styling products</li>
-          <li>Keeping the scalp clean and healthy</li>
+          <li>Continue the maintenance shampoo your doctor recommends, even when the scalp looks clear</li>
+          <li>Let medicated shampoo sit on the scalp for a few minutes rather than rinsing straight away</li>
+          <li>Wash more often during oily, humid or sweaty periods</li>
+          <li>Avoid scratching and picking; keep nails short if itch is strong</li>
+          <li>During a flare, pause heavy oils, styling waxes and products that sting</li>
+          <li>Expect more flares in winter or under stress, and restart treatment early</li>
         </ul>
-
-        <p class="cs-text">
-          Consistent scalp care plays an important role in controlling symptoms and preventing repeated flare-ups of seborrheic dermatitis.
-        </p>
 
       </div>
     </div>
 
   </div>
 </section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Related Hair and Scalp Conditions</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Several scalp conditions may appear similar to seborrheic dermatitis but involve different underlying causes and treatment approaches. Proper diagnosis is important to ensure that the correct condition is identified and managed appropriately.
-        </p>
-
-        <p class="cs-text"><strong>Related scalp conditions include:</strong></p>
-
-        <ul class="feature-list">
-          <li><a href="<?= base_url('dandruff') ?>">Dandruff</a></li>
-          <li><a href="<?= base_url('scalp-psoriasis') ?>">Scalp Psoriasis</a></li>
-          <li><a href="<?= base_url('scalp-folliculitis') ?>">Scalp Folliculitis</a></li>
-        </ul>
-
-        <p class="cs-text">
-          Understanding these conditions helps doctors determine whether the symptoms are related to scalp inflammation, fungal imbalance, or other underlying scalp disorders.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="iht-cta-strip">
-  <div class="container iht-cta-wrap">
-    <p class="iht-cta-text">
-      👉 Struggling with dandruff, itching, or falling flakes? Speak with our scalp specialists for a professional evaluation and personalised scalp care guidance.
-    </p>
-    <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
-  </div>
-</section>
-    
-
-
-
 
 <?= $this->include('partials/location') ?>
-
 
 <section class="results-section faq-sec faq--light">
   <div class="container">
@@ -645,11 +485,21 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>What causes seborrheic dermatitis?</span>
+          <span>Can seborrheic dermatitis be cured permanently?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Seborrheic dermatitis is commonly linked to an inflammatory reaction of the skin to a yeast called <strong>Malassezia</strong>. Excess scalp oil, stress, hormonal changes, and immune responses may also contribute to the condition.
+          Seborrheic dermatitis is a chronic condition, so it tends to come back. It can, however, be controlled well. Most people clear a flare with medicated or antifungal shampoos and then keep it quiet with regular maintenance use.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Does seborrheic dermatitis cause hair loss?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          It does not usually cause permanent hair loss. Temporary shedding can occur from heavy scratching or a severe flare, and hair is expected to regrow once the inflammation is controlled. Significant hair loss usually has another cause that should be assessed.
         </div>
       </article>
 
@@ -659,17 +509,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Seborrheic dermatitis is often considered a more severe form of dandruff. While both conditions cause flaking, seborrheic dermatitis usually involves redness, greasy scales, and skin inflammation.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can seborrheic dermatitis cause hair loss?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Seborrheic dermatitis does not directly cause permanent hair loss, but prolonged scalp inflammation and excessive scratching may increase temporary hair shedding.
+          Dandruff is generally regarded as the mildest form of seborrheic dermatitis. Seborrheic dermatitis adds visible redness, greasy scale and inflammation, and it can affect the face and chest as well as the scalp.
         </div>
       </article>
 
@@ -679,23 +519,67 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          No, seborrheic dermatitis is not contagious and cannot spread from one person to another.
+          No. It is an inflammatory skin reaction, not an infection, and it cannot spread from one person to another.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How often should I use an antifungal shampoo?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Follow the schedule your doctor gives you. Antifungal shampoos such as ketoconazole are usually used more often while a flare is being treated and then less often, for example once a week, to help prevent relapse.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I have a hair transplant if I have seborrheic dermatitis?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Having seborrheic dermatitis does not by itself rule out a hair transplant. Suitability depends on the type of hair loss and the donor area. Active scalp inflammation is usually treated and settled first, and the doctor will advise on timing after examining the scalp.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Which doctor should I see for seborrheic dermatitis?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          A dermatologist is the right specialist. If you also have hair loss, a clinic that assesses both scalp health and hair loss can address the two together.
         </div>
       </article>
 
     </div>
   </div>
 </section>
+
+<section class="internal-white">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text"><strong>Medical references</strong></p>
+        <ul class="feature-list">
+          <li><a href="https://www.aafp.org/pubs/afp/issues/2015/0201/p185.html" target="_blank" rel="noopener">Clark GW et al. Diagnosis and Treatment of Seborrheic Dermatitis. American Family Physician, 2015</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/39310465/" target="_blank" rel="noopener">Ketoconazole Shampoo for Seborrheic Dermatitis of the Scalp: A Narrative Review. Cureus, 2024</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4445675" target="_blank" rel="noopener">Seborrhoeic dermatitis of the scalp: evidence review of topical treatments (PubMed Central)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> March 17, 2026</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 10, 2026</p>
       </div>
     </aside>
-  
 </section>
 
 </div>
@@ -705,22 +589,84 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/seborrheic-dermatitis#webpage",
       "url": "https://indiahairtransplant.com/seborrheic-dermatitis",
+      "name": "Seborrheic Dermatitis: Scalp Flakes, Hair Loss & Treatment",
+      "description": "Seborrheic dermatitis causes greasy, itchy scalp flakes. Learn its triggers, whether it causes hair loss, how it differs from dandruff, and treatment.",
+      "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
+        "url": "https://indiahairtransplant.com/",
+        "name": "India Hair Transplant (IHT)"
+      },
+      "dateModified": "2026-12-10",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Kapil Dua",
+        "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Seborrheic dermatitis",
+        "alternateName": "Seborrhoeic dermatitis",
+        "signOrSymptom": [
+          {
+            "@type": "MedicalSignOrSymptom",
+            "name": "Greasy scalp scale"
+          },
+          {
+            "@type": "MedicalSignOrSymptom",
+            "name": "Scalp redness"
+          },
+          {
+            "@type": "MedicalSignOrSymptom",
+            "name": "Itching"
+          }
+        ]
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss",
+          "item": "https://indiahairtransplant.com/hair-loss"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Seborrheic Dermatitis",
+          "item": "https://indiahairtransplant.com/seborrheic-dermatitis"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What causes seborrheic dermatitis?",
+          "name": "Can seborrheic dermatitis be cured permanently?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Seborrheic dermatitis is commonly linked to an inflammatory reaction of the skin to a yeast called Malassezia . Excess scalp oil, stress, hormonal changes, and immune responses may also contribute to the condition."
+            "text": "Seborrheic dermatitis is a chronic condition, so it tends to come back. It can, however, be controlled well. Most people clear a flare with medicated or antifungal shampoos and then keep it quiet with regular maintenance use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does seborrheic dermatitis cause hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It does not usually cause permanent hair loss. Temporary shedding can occur from heavy scratching or a severe flare, and hair is expected to regrow once the inflammation is controlled. Significant hair loss usually has another cause that should be assessed."
           }
         },
         {
@@ -728,15 +674,7 @@
           "name": "Is seborrheic dermatitis the same as dandruff?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Seborrheic dermatitis is often considered a more severe form of dandruff. While both conditions cause flaking, seborrheic dermatitis usually involves redness, greasy scales, and skin inflammation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can seborrheic dermatitis cause hair loss?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Seborrheic dermatitis does not directly cause permanent hair loss, but prolonged scalp inflammation and excessive scratching may increase temporary hair shedding."
+            "text": "Dandruff is generally regarded as the mildest form of seborrheic dermatitis. Seborrheic dermatitis adds visible redness, greasy scale and inflammation, and it can affect the face and chest as well as the scalp."
           }
         },
         {
@@ -744,7 +682,31 @@
           "name": "Is seborrheic dermatitis contagious?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, seborrheic dermatitis is not contagious and cannot spread from one person to another."
+            "text": "No. It is an inflammatory skin reaction, not an infection, and it cannot spread from one person to another."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should I use an antifungal shampoo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Follow the schedule your doctor gives you. Antifungal shampoos such as ketoconazole are usually used more often while a flare is being treated and then less often, for example once a week, to help prevent relapse."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have a hair transplant if I have seborrheic dermatitis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Having seborrheic dermatitis does not by itself rule out a hair transplant. Suitability depends on the type of hair loss and the donor area. Active scalp inflammation is usually treated and settled first, and the doctor will advise on timing after examining the scalp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which doctor should I see for seborrheic dermatitis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dermatologist is the right specialist. If you also have hair loss, a clinic that assesses both scalp health and hair loss can address the two together."
           }
         }
       ]
@@ -752,7 +714,5 @@
   ]
 }
 </script>
-
-<!-- Footer File Include -->
 
 <?= $this->endSection() ?>

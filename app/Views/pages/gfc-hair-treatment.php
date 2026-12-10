@@ -19,7 +19,7 @@
       </nav>
 
       <h1 class="page-title">GFC Hair Treatment in India</h1>
-      <p class="page-sub">Designed for early hair thinning, GFC Therapy for Hair Loss uses Growth Factor Concentrate to nourish follicles, slow hair loss progression, and support natural regrowth as a safe, non-surgical solution.</p>
+      <p class="page-sub">For early to mid-stage hair thinning, GFC therapy uses growth factor concentrate prepared from your own blood to support weakening follicles and slow hair loss, without surgery.</p>
       <?= $this->include('partials/hero-consult-cta') ?>
     </div>
   </section>
@@ -621,7 +621,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          When looking for the best GFC therapy clinic near you, it’s important to focus on medical expertise rather than proximity alone. A reliable clinic will involve a qualified doctor or surgeon in the evaluation, assess the stage of hair loss and follicular viability before recommending GFC, and follow a standardised protocol for growth factor processing and injection. Clinics that also offer medical hair loss treatment and hair transplant surgery are better equipped to suggest the right option.
+          When looking for the best GFC therapy clinic near you, it is important to focus on medical expertise rather than proximity alone. A reliable clinic will involve a qualified doctor or surgeon in the evaluation, assess the stage of hair loss and follicular viability before recommending GFC, and follow a standardised protocol for growth factor processing and injection. Clinics that also offer medical hair loss treatment and hair transplant surgery are better equipped to suggest the right option.
         </div>
       </article>
 
@@ -706,9 +706,9 @@
       <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr. Aman Dua">
       <div class="fa-meta">
         <p class="fa-row"><strong>Authored by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
-        <p class="fa-row">MBBS, MD Dermatology - Chief Dermatologist</p>
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> November 26, 2026</p>
+        <p class="fa-row">Chief Dermatologist, Past President AHRS India</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 10, 2026</p>
       </div>
     </aside>
   
@@ -722,6 +722,7 @@
   "@graph": [
     {
       "@type": "MedicalWebPage",
+      "dateModified": "2026-12-10",
       "url": "https://indiahairtransplant.com/gfc-hair-treatment",
       "name": "GFC Therapy for Hair Loss in India",
       "isPartOf": {
@@ -753,7 +754,7 @@
           "name": "How can I find the best GFC therapy near me?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When looking for the best GFC therapy clinic near you, it’s important to focus on medical expertise rather than proximity alone. A reliable clinic will involve a qualified doctor or surgeon in the evaluation, assess the stage of hair loss and follicular viability before recommending GFC, and follow a standardised protocol for growth factor processing and injection. Clinics that also offer medical hair loss treatment and hair transplant surgery are better equipped to suggest the right option."
+            "text": "When looking for the best GFC therapy clinic near you, it is important to focus on medical expertise rather than proximity alone. A reliable clinic will involve a qualified doctor or surgeon in the evaluation, assess the stage of hair loss and follicular viability before recommending GFC, and follow a standardised protocol for growth factor processing and injection. Clinics that also offer medical hair loss treatment and hair transplant surgery are better equipped to suggest the right option."
           }
         },
         {

@@ -1,39 +1,49 @@
 <?= $this->extend('layouts/app') ?>
+
+<?= $this->section('styles') ?>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff;text-decoration:underline;text-underline-offset:2px}</style>
+<?= $this->endSection() ?>
+
 <?= $this->section('content') ?>
 
-<!-- ===== ABOUT US PAGE ===== -->
-
-<!-- Header File Include -->
-<!-- Page scope wrapper (needed for .iht-about CSS) -->
 <div class="iht-about">
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-  <!-- ============ BANNER ============ -->
-  <section class="page-hero" role="banner" aria-label="About Us Banner">
-    <div class="container wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="<?= base_url() ?>">Home</a>
-        <span class="sep">›</span>
-        <span aria-current="page">Female Hair Transplant</span>
-      </nav>
+<section class="page-hero" role="banner" aria-label="Female Hair Transplant in India banner">
+  <div class="container wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="<?= base_url() ?>">Home</a>
+      <span class="sep">›</span>
+      <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
+      <span class="sep">›</span>
+      <span aria-current="page">Female Hair Transplant</span>
+    </nav>
 
-      <h1 class="page-title">Female Hair Transplant in India</h1>
-      <p class="page-sub">
-    Expert-led hair transplant, offering advanced, precision-driven hair restoration solutions that address female hair loss with care, accuracy, and naturally balanced outcomes.
-      </p>
-      <?= $this->include('partials/hero-consult-cta') ?>
+    <h1 class="page-title">Female Hair Transplant in India</h1>
+    <p class="page-sub">Surgeon-led hair restoration for women with stable, localised thinning, planned around donor safety, existing hair and realistic density goals.</p>
+    <?= $this->include('partials/hero-consult-cta') ?>
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text">
+          <strong>Quick answer:</strong> A female hair transplant moves healthy follicles, usually from the back of the scalp, into thinning areas. It suits women with a stable, predictable pattern of loss and a strong donor area, such as stable female pattern hair loss, traction alopecia or scars. Diffuse thinning that also affects the donor area is usually managed without surgery. Final results are typically assessed at 9 to 12 months.
+        </p>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ MEDIA INTRO (image + text) ============ -->
 <section class="internal-white">
-  <!-- change to internal-grey if needed -->
   <div class="container">
 
-    <h2 class="results-title">Female Hair Transplant in India: A Clinical Overview</h2>
+    <h2 class="results-title">Female Hair Transplant: A Clinical Overview</h2>
 
-<div class="results-divider" aria-hidden="true">
+    <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
       <span class="cross">✚</span>
       <span class="line"></span>
@@ -41,134 +51,27 @@
 
     <div class="cs-wrap">
       <div class="cs-content">
-        
-         <p class="cs-text"><a href="<?= base_url('hair-loss-in-women') ?>">Hair loss in women</a> often presents differently than in men and can be emotionally challenging due to its impact on overall appearance and hair volume rather than isolated bald patches. Thinning along the crown, widening of the central part, or diffuse hair loss can be difficult to conceal and may progress gradually over time, affecting daily confidence and social comfort. </p>
-         <p class="cs-text">As female hair loss advances, surgical hair restoration requires a careful and medically guided approach. Unlike male hair loss, many women retain a preserved frontal hairline but experience diffuse thinning, making donor area assessment, graft selection, and density planning especially important. Hair transplant planning in women therefore focuses not only on restoring visible thinning but also on identifying the underlying cause of hair loss, assessing scalp health, and evaluating the risk of future progression.</p>
-         <p class="cs-text">Women considering hair transplantation should undergo detailed clinical evaluation to determine whether surgery is appropriate. Factors such as hormonal influences, nutritional deficiencies, stress-related shedding, and medical conditions must be assessed before recommending surgical intervention. Inappropriate case selection can lead to suboptimal outcomes, which is why medical oversight is critical.</p>
-         <p class="cs-text"><a href="<?= base_url() ?>">At India Hair Transplant (IHT)</a>, female hair transplant procedures are planned through surgeon-led clinical assessment and ethical treatment planning. Each case is evaluated individually, with attention to donor area quality, hair calibre, pattern of thinning, and long-term hair health, ensuring that restoration remains natural, balanced, and sustainable over time.</p>
+
+        <p class="cs-text">
+          Hair loss in women usually looks different from hair loss in men. Rather than a receding hairline or a bald crown, most women notice a widening parting, reduced volume over the top of the scalp or general thinning that is hard to style around. Because many women keep their frontal hairline, the goal of surgery is usually to add density within existing hair rather than to rebuild a hairline.
+        </p>
+        <p class="cs-text">
+          This makes careful selection essential. In female pattern hair loss, the hair at the back and sides of the scalp, which is the usual donor area, can also be thinning. Moving follicles from an unstable donor area does not give a lasting result, and over-harvesting can leave visible thinning at the back. Specialist bodies note that only a minority of women with thinning hair are good surgical candidates.
+        </p>
+        <p class="cs-text">
+          At India Hair Transplant (IHT), female hair transplant is planned after a surgeon-led clinical assessment. Each case is evaluated for the cause and pattern of thinning, donor quality, hair calibre and the likelihood of future loss before surgery is recommended. Where surgery is not the right answer, the consultation focuses on medical and non-surgical care instead.
+        </p>
 
       </div>
     </div>
 
   </div>
 </section>
-
 
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Understanding Female Hair Loss Pattern</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-                 <p class="cs-text">Female pattern hair loss, also known as androgenetic alopecia, is the <a href="<?= base_url('causes-of-hair-loss') ?>">most common cause of hair thinning in women</a>. It is influenced by a combination of genetic factors, hormonal changes, ageing, and lifestyle influences, leading to a progressive reduction in overall hair density.</p>
-      
-              <p class="cs-text">Female hair loss often begins with:</p>
-              <ul class="feature-list">
-                  <li>Gradual thinning over the crown</li>
-                  <li>Widening of the central hair part</li>
-                  <li>Reduced hair density while styling</li>
-                  <li>Increased hair fall during washing or combing</li>
-                </ul>
-            </div>
-            <br/>
-             <div class="cs-content"><p class="cs-text">An early diagnosis of female hair loss plays a crucial role in deciding whether medical management or advanced options, such as hair transplant, are appropriate for long-term hair restoration or not.</p>
-      
-    </div>
-
-</section>
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What is a Female Hair Transplant?</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">A female hair transplant involves careful extraction of healthy hair follicles from the donor area, usually the back of the scalp, and implanting them into thinning regions, with a strong emphasis on preserving existing hair and maintaining natural scalp coverage.</p>
-
-      </div>
-            <div class="cs-content">
-
-        <p class="cs-text">For women with established, stable hair loss, a hair transplant is considered the most effective long-term treatment, especially when non-surgical therapies are unable to provide adequate density improvement.</p>
-
-      </div>
-            <div class="cs-content">
-
-        <p class="cs-text"><i>As per Dr Kapil Dua (India’s best hair transplant surgeon with extensive experience in hair restoration) Planning a female hair transplant requires a deeper level of clinical judgement because both the donor and recipient areas often contain active, growing hair. Each case must be evaluated individually, taking into account hair density, follicle strength, scalp condition, and the likelihood of future thinning. The focus is not only on improving visible density, but also on maintaining long-term scalp health and predictable outcomes.</i></p>
- <p class="cs-text">The success of a female hair transplant lies in individualised planning, precision execution, and a long-term approach to hair health.</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<section class="celeb-story">
-  <div class="container">
-
-    <h2 class="results-title">Who Is an Ideal Candidate for Female Hair Transplant?</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/ideal-candidate-female-treansplant.png') ?>" alt="Celebrity hair transplant result at AK Clinics">
-      </div>
-
-      <div class="cs-content">
-        <p class="cs-text">
-        A hair transplant in women is generally recommended for those within the 25–50 age group, where hair loss patterns, donor stability, and long-term progression can be assessed more reliably.</p>
-        <p class="cs-text">You will be considered a suitable candidate for a hair transplant if you have:</p>
-
-        <ul class="feature-list">
-            <li>Female Pattern Hair Loss (Androgenetic Alopecia)</li>
-            <li>Telogen Effluvium</li>
-            <li>Traction Alopecia (caused by prolonged tension from tight hairstyles)</li>
-            <li>Alopecia Areata</li>
-            <li>Hormonal Hair Loss (e.g. thyroid disorders, PCOS, menopause)</li>
-            <li>Scarring Alopecia (Cicatricial Alopecia)</li>
-            <li>Nutritional & Metabolic Causes</li>
-        </ul>
-        <div class="cs-content">
-        <p class="cs-text"> Additional factors considered during suitability assessment include:-</p>
-        <ul class="feature-list">
-          <li>Adequate safe donor area</li>
-        <li>Realistic expectations about the density and coverage</li>
-         </ul>
-        <p class="cs-text">In addition to scalp hair restoration, some women also opt for facial hair restoration procedures, such as eyebrow and eyelash transplantation, to enhance density or volume for cosmetic reasons.</p>
-        </div>
-        
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Difference Between Male & Female Hair Transplant</h2>
+    <h2 class="results-title">Understanding Female Hair Loss Patterns</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -180,62 +83,141 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          While both procedures aim to restore hair density, male vs female hair transplants differ significantly in planning and execution, mainly due to variations in hair loss patterns and existing hair coverage.
+          Female pattern hair loss (female androgenetic alopecia) is the most common cause of gradual thinning in women. It is influenced by genetics, hormonal changes and ageing, and it typically shows as:
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Male vs Female Hair Transplant comparison table" tabindex="0">
+        <ul class="feature-list">
+          <li>Gradual thinning over the crown and top of the scalp</li>
+          <li>A widening central parting</li>
+          <li>Reduced volume when styling, with the frontal hairline often preserved</li>
+          <li>Increased hair fall during washing or combing</li>
+        </ul>
+        <p class="cs-text">
+          Other causes can look similar, including hormonal conditions such as thyroid disorders and PCOS, nutritional deficiencies and stress-related shedding. These need to be identified and treated first, which is why <a href="<?= base_url('hair-loss-in-women') ?>">hair loss in women</a> is always investigated medically before surgery is considered.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Who Is a Suitable Candidate?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Suitability depends on the pattern and stability of hair loss, not on age alone. The general picture is:
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Female hair transplant suitability by type of hair loss" tabindex="0">
           <table class="iht-cost-table">
-            <thead>
-              <tr>
-                <th>Aspect</th>
-                <th>Male Hair Transplant</th>
-                <th>Female Hair Transplant</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Usually suitable after assessment</th><th>Usually not suitable for surgery</th></tr></thead>
             <tbody>
-              <tr>
-                <td>Hair loss pattern</td>
-                <td>Defined recession or bald areas</td>
-                <td>Diffuse thinning with existing hair</td>
-              </tr>
-              <tr>
-                <td>Approach</td>
-                <td>Coverage of bald zones</td>
-                <td>Density enhancement within existing hair</td>
-              </tr>
-              <tr>
-                <td>Graft placement</td>
-                <td>The recipient area is usually bald, allowing flexibility in slit making and graft placement</td>
-                <td>Selective placement among existing hair, requiring high-level surgical care</td>
-              </tr>
-              <tr>
-                <td>Donor area approach</td>
-                <td>In men, the donor area can be trimmed for better visibility</td>
-                <td>In women, donor hair is usually left unshaven above and between hair-bearing zones to avoid visible scalp exposure</td>
-              </tr>
-              <tr>
-                <td>Planning approach</td>
-                <td>Area-based planning</td>
-                <td>Medically guided, conservative planning</td>
-              </tr>
-              <tr>
-                <td>Long-term consideration</td>
-                <td>Scalp coverage</td>
-                <td>Existing hair preservation and density enhancement</td>
-              </tr>
+                <tr><td>Female pattern hair loss with a predictable pattern and a stable donor area</td><td>Diffuse thinning that also affects the back and sides of the scalp</td></tr>
+                <tr><td>Traction alopecia, once the tension from tight hairstyles has stopped</td><td>Active <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>, which is temporary</td></tr>
+                <tr><td>Scarring alopecia that a dermatologist has confirmed is inactive</td><td>Active scarring alopecia or active alopecia areata</td></tr>
+                <tr><td>Scars from injury, burns or previous surgery</td><td>Hair loss from an untreated thyroid, hormonal or nutritional cause</td></tr>
             </tbody>
           </table>
         </div>
+        <p class="cs-text"><strong>Additional requirements include:</strong></p>
+        <ul class="feature-list">
+          <li>An adequate, healthy donor area that can spare grafts without visible thinning</li>
+          <li>Underlying medical conditions identified and stabilised</li>
+          <li>Realistic expectations about density and coverage</li>
+          <li>Willingness to continue medical treatment for non-transplanted hair where advised</li>
+        </ul>
+
       </div>
     </div>
 
   </div>
 </section>
 
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Assessment Before Surgery</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A female hair transplant should begin with a full medical work-up rather than a graft estimate. The assessment typically includes:
+        </p>
+        <ul class="feature-list">
+          <li>A detailed medical and hair loss history, including hormonal and menstrual history</li>
+          <li>Scalp examination and magnified assessment (trichoscopy) of both the thinning and donor areas</li>
+          <li>Blood tests where indicated, to look for treatable causes</li>
+          <li>A scalp biopsy in selected cases where the diagnosis is uncertain</li>
+          <li>Evaluation of donor density and follicle quality</li>
+        </ul>
+        <p class="cs-text">
+          This step can also show that a non-surgical approach is more appropriate. A <a href="<?= base_url('hair-loss-assessment') ?>">hair loss assessment</a> at IHT is designed to answer that question before any surgery is planned.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Difference Between Male and Female Hair Transplant</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Both procedures move follicles from a donor area to thinning areas, but planning and execution differ because of how hair loss presents.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Male and female hair transplant compared" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Aspect</th><th>Male hair transplant</th><th>Female hair transplant</th></tr></thead>
+            <tbody>
+                <tr><td>Hair loss pattern</td><td>Defined recession or bald areas</td><td>Diffuse thinning within existing hair</td></tr>
+                <tr><td>Main goal</td><td>Coverage of bald zones</td><td>Density within existing hair</td></tr>
+                <tr><td>Graft placement</td><td>Often into bald skin, allowing flexibility</td><td>Between existing hairs, requiring careful control of angle and depth</td></tr>
+                <tr><td>Donor area</td><td>Usually trimmed for extraction</td><td>Often left unshaven or partly trimmed to keep the procedure discreet</td></tr>
+                <tr><td>Planning</td><td>Area-based</td><td>Conservative, medically guided</td></tr>
+                <tr><td>Long-term focus</td><td>Scalp coverage</td><td>Preserving existing hair alongside new density</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
 
 <section class="celeb-story">
   <div class="container">
 
-    <h2 class="results-title">Hairline Design & Donor Area Planning in Women</h2>
+    <h2 class="results-title">Hairline Design and Donor Area Planning in Women</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -244,217 +226,155 @@
     </div>
 
     <div class="cs-wrap">
-
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/hairline-design-female.png') ?>" alt="Celebrity hair transplant result at AK Clinics">
+        <img loading="lazy" src="<?= base_url('assets/images/hairline-design-female.png') ?>" alt="Surgeon marking a hairline design on the forehead before a female hair transplant">
       </div>
 
       <div class="cs-content">
-        <p class="cs-text">In women, hairline design is planned with the primary aim of preserving the natural frontal hairline, as frontal recession is uncommon. Instead of reshaping the hairline, planning focuses on improving density behind the hairline and within thinning zones, such as the central parting or crown, while maintaining the direction and flow of existing hair. The objective is not to alter facial framing, but to achieve the expected density that continues to look natural over time.</p>
 
-        <p class="cs-text">Equally important is donor area planning. In women, the donor area often contains visible, actively growing hair, making assessment and extraction more sensitive. Surgeons carefully identify a stable donor zone and use grafts conservatively to avoid visible thinning, over-harvesting, and imbalance. In many cases, donor extraction is planned using unshaven or partially trimmed areas to maintain discretion.</p>
+        <p class="cs-text">
+          Because frontal recession is uncommon in women, planning usually focuses on adding density behind the hairline, along the parting and over the crown, while following the direction and flow of existing hair. Where a hairline does need work, for example after traction alopecia, the design aims to frame the face softly rather than create a sharp line.
+        </p>
+        <p class="cs-text">
+          Donor planning is just as important. In women, the donor area carries visible, actively growing hair, so surgeons identify the most stable zone and use grafts conservatively to avoid over-harvesting. In many cases extraction is planned through unshaven or partly trimmed areas so that the donor site stays hidden under longer hair.
+        </p>
+
       </div>
-
     </div>
 
   </div>
 </section>
 
-
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Techniques Used for Female Hair Restoration</h2>
+    <h2 class="results-title">Techniques Used for Female Hair Restoration at IHT</h2>
+
     <div class="results-divider" aria-hidden="true">
-      <span class="line"></span><span class="cross">✚</span><span class="line"></span>
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
     </div>
 
     <div class="cs-wrap">
       <div class="cs-content">
 
         <p class="cs-text">
-         Female hair transplant techniques are chosen based on individual hair loss patterns and hair assessment by experienced surgeons only, with an emphasis on precision and controlled implantation.
+          Technique is chosen after assessment, based on the pattern of thinning, hair length preferences and donor quality.
         </p>
-
-        <!-- Accordion -->
         <div class="iht-acc" data-accordion="multi">
           <div class="iht-acc-shell">
-
             <div class="iht-acc-cols">
-
-              <!-- LEFT COLUMN (3 items) -->
               <div class="iht-acc-col">
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Bio-FUE<sup>TM</sup> Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden>
-                    <p>
-                   Bio-FUE is a customised procedure of the IHT Clinic, in which we combine the routine FUE technique with additional growth factors known as Bio-therapy to support more predictable growth, better blending with native hair, and long-term stability, making it well-suited for complex female hair transplant cases.
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- RIGHT COLUMN (3 items) -->
-              <div class="iht-acc-col">
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Non-Shaven Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden>
-                    <p>
-                 This technique involves extracting and implanting individual hair follicles without shaving the donor or recipient areas. It is selectively planned for women who prefer a discreet procedure, allowing precise treatment while maintaining a normal appearance during the early recovery phase.
-
-                    </p>
-                  </div>
-                </div>
-
-              </div>
-
-            </div><!-- /.iht-acc-cols -->
-          </div><!-- /.iht-acc-shell -->
-        </div><!-- /.iht-acc -->
-        <!-- /Accordion -->
-
-      </div>
-    </div>
-</div>
-</section>
-
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Step-by-Step Hair Transplant Procedure for Women</h2>
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span><span class="cross">✚</span><span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Hair transplant in women is carried out through a clearly defined, step-by-step surgical process, beginning with clinical evaluation and planning and progressing through precise graft extraction and implantation under medical supervision.
-        </p>
-
-        <!-- Accordion -->
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-
-            <div class="iht-acc-cols">
-
-              <!-- LEFT COLUMN -->
-              <div class="iht-acc-col">
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Pre-Operative Evaluation and Preparation</span>
+                    <span class="iht-acc-title">1. Bio-FUE™ hair transplant</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      Before surgery, a detailed clinical evaluation is conducted to assess the hair loss pattern, donor area strength, scalp condition, and overall graft requirement. During this stage, the surgeon designs the hairline after considering facial proportions, age, existing hair density, and the likelihood of future hair loss progression.
-                    </p>
-                    <p>Patients are advised to follow specific pre-operative instructions, which typically include:</p>
-                    <ul class="iht-acc-list">
-                      <li>Discontinuing minoxidil at least 10 days before surgery</li>
-                      <li>Avoiding alcohol, smoking, and caffeine before the procedure</li>
-                      <li>Washing the hair one day before surgery</li>
-                      <li>Having a healthy meal on the day of surgery</li>
-                    </ul>
+                    <p>Bio-FUE is IHT's trademarked approach, which combines follicular unit extraction (FUE) with additional growth factor support (Bio-therapy) intended to help grafts settle and blend with native hair. It is planned for women where precise placement among existing hair is needed.</p>
                   </div>
                 </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Post-Operative Care and Follow-Up</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      After surgery, patients are provided with detailed post-operative care instructions to support healing and graft survival.
-                    </p>
-                    <ul class="iht-acc-list">
-                      <li>Avoiding strenuous physical activity for at least one week</li>
-                      <li>Regular application of prescribed sprays or solutions to keep grafts hydrated</li>
-                      <li>First head wash performed at the clinic, usually on the 7th day</li>
-                      <li>Strict adherence to aftercare instructions to support healing and graft survival</li>
-                    </ul>
-                    <p>
-                      Follow-up visits are scheduled to monitor recovery and hair growth progression over time.
-                    </p>
-                  </div>
-                </div>
-
               </div>
-
-              <!-- RIGHT COLUMN -->
               <div class="iht-acc-col">
-
                 <div class="iht-acc-item">
                   <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">On the Day of Surgery</span>
+                    <span class="iht-acc-title">2. Unshaven FUE</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button>
                   <div class="iht-acc-a" hidden="">
-                    <p>
-                      In women, the donor and recipient areas are often left unshaven, depending on the planned technique. A topical anaesthetic cream is applied before local anaesthesia to enhance comfort during the procedure.
-                    </p>
-                    <p>
-                      Before surgery begins, the final hairline design is reviewed in detail with the patient based on pre-operative planning. The procedure proceeds only after the patient’s understanding and informed consent are confirmed.
-                    </p>
-                    <p>The surgical steps typically include:</p>
-                    <ul class="iht-acc-list">
-                      <li>Administration of local anaesthesia to ensure patient comfort</li>
-                      <li>Creation of micro-slits within areas of existing hair, requiring precise control of angle, depth, and spacing</li>
-                      <li>Careful extraction of grafts from the donor area</li>
-                      <li>Implantation of grafts with attention to natural direction and seamless blending with surrounding hair</li>
-                    </ul>
-                    <p>
-                      As grafts are placed among active hair follicles, surgical precision is essential to avoid follicle damage and achieve even density distribution.
-                    </p>
+                    <p>Follicles are extracted and implanted without shaving the head, or with only small, hidden areas trimmed. It suits women who want a discreet procedure and a normal appearance during early recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
                   </div>
                 </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Recovery and Hair Growth Timeline</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Recovery after hair transplant in women is usually gradual, as the procedure is performed within areas of existing hair. Mild redness, sensitivity, or tightness may be noticed initially and typically settles within a few days when post-operative instructions are followed.
-                    </p>
-                    <p>
-                      In the first few weeks, transplanted hair shafts commonly shed, which is a normal phase of the hair growth cycle and does not affect follicle survival. New hair growth generally begins around 3–4 months after the procedure.
-                    </p>
-                    <p>
-                      Visible improvement in hair density develops progressively over 6–9 months, with final outcomes usually assessed between 9 and 12 months. Results vary based on donor quality, surgical planning, individual healing response, and adherence to post-operative care.
-                    </p>
-                  </div>
-                </div>
-
               </div>
-
             </div>
           </div>
-        </div><!-- /.iht-acc -->
-        <!-- /Accordion -->
+        </div>
 
       </div>
     </div>
 
   </div>
 </section>
+
+<section class="celeb-story">
+  <div class="container">
+
+    <h2 class="results-title">The Procedure, Step by Step</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/ideal-candidate-female-treansplant.png') ?>" alt="Freshly implanted grafts along a hairline after a female hair transplant">
+      </div>
+
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A female hair transplant is carried out under local anaesthesia as a day procedure, in clearly defined stages.
+        </p>
+        <div class="iht-acc" data-accordion="multi">
+          <div class="iht-acc-shell">
+            <div class="iht-acc-cols">
+              <div class="iht-acc-col">
+                <div class="iht-acc-item">
+                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                    <span class="iht-acc-title">1. Pre-operative preparation</span>
+                    <span class="iht-acc-ico" aria-hidden="true"></span>
+                  </button>
+                  <div class="iht-acc-a" hidden="">
+                    <p>The surgeon confirms the treatment plan, graft target and design. Patients receive written instructions, which typically include pausing topical minoxidil for a period before surgery, avoiding alcohol and smoking, washing the hair the day before and eating a normal meal on the day.</p>
+                  </div>
+                </div>
+                <div class="iht-acc-item">
+                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                    <span class="iht-acc-title">2. On the day of surgery</span>
+                    <span class="iht-acc-ico" aria-hidden="true"></span>
+                  </button>
+                  <div class="iht-acc-a" hidden="">
+                    <p>The final design is reviewed with the patient and consent is confirmed. A numbing cream is applied before local anaesthesia to improve comfort. The donor and recipient areas are often left unshaven, depending on technique.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="iht-acc-col">
+                <div class="iht-acc-item">
+                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                    <span class="iht-acc-title">3. Extraction and implantation</span>
+                    <span class="iht-acc-ico" aria-hidden="true"></span>
+                  </button>
+                  <div class="iht-acc-a" hidden="">
+                    <p>Grafts are extracted from the donor area and micro-slits are created between existing hairs with precise control of angle, depth and spacing. Grafts are then implanted to follow the natural direction of the surrounding hair.</p>
+                  </div>
+                </div>
+                <div class="iht-acc-item">
+                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                    <span class="iht-acc-title">4. Aftercare and follow-up</span>
+                    <span class="iht-acc-ico" aria-hidden="true"></span>
+                  </button>
+                  <div class="iht-acc-a" hidden="">
+                    <p>Patients avoid strenuous activity for about a week and use prescribed sprays to keep grafts hydrated. The first head wash is usually done at the clinic around day 7, followed by scheduled reviews to track growth.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Risks, Limitations & Long-Term Hair Planning</h2>
+    <h2 class="results-title">Recovery and Growth Timeline</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -466,9 +386,24 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Beyond the physical aspects, female hair transplant involves important emotional, psychological, and identity-related considerations, as hair plays a significant role in self-image and confidence. Surgeons must clearly explain that while visible density can be improved, transplanted hair cannot fully replicate the density of original, unaffected hair. Setting realistic expectations is essential to ensure permanent satisfaction, even when the procedure is technically successful. 
-
+          Recovery is usually comfortable because grafts sit within existing hair, which also helps to disguise the treated area.
         </p>
+        <div class="iht-table-wrap" role="region" aria-label="Female hair transplant recovery and growth timeline" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
+            <tbody>
+                <tr><td>First week</td><td>Mild redness, tightness or sensitivity; first clinic wash around day 7</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hair shafts commonly shed; this is expected and does not mean the follicles have failed</td></tr>
+                <tr><td>Months 3 to 4</td><td>New hair growth usually begins</td></tr>
+                <tr><td>Months 6 to 9</td><td>Visible improvement in density as new hairs thicken and lengthen</td></tr>
+                <tr><td>Months 9 to 12</td><td>Final result usually assessed; the crown can take up to 12 months</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Some women notice temporary shedding of existing hair around the treated area in the weeks after surgery. This usually recovers, and your surgeon will discuss the risk for your hair type beforehand.
+        </p>
+
       </div>
     </div>
 
@@ -476,6 +411,39 @@
 </section>
 
 <section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Risks, Limitations and Long-Term Planning</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A female hair transplant improves visible density but cannot recreate the full density of untouched, original hair. Understanding these limits before surgery is essential for realistic expectations.
+        </p>
+        <ul class="feature-list">
+          <li>Over-harvesting can thin the donor area, which is why donor use is kept conservative</li>
+          <li>A sparse parting may need a second, planned session to reach the desired density</li>
+          <li>Existing, non-transplanted hair may continue to thin and usually needs ongoing medical treatment</li>
+          <li>As with any procedure, there is a small risk of infection, swelling or slow healing, reduced by following aftercare closely</li>
+        </ul>
+        <p class="cs-text">
+          For women whose thinning is not suitable for surgery, or who want to strengthen existing hair alongside a transplant, non-surgical options such as <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a>, GFC therapy, low-level laser therapy and doctor-prescribed topical treatments may be recommended.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Cost of Female Hair Transplant in India</h2>
@@ -490,71 +458,19 @@
       <div class="cs-content">
 
         <p class="cs-text">
-        The cost of female hair transplant varies across clinics because the procedure is customised, not standardised, and requires greater surgical time and precision, which can influence overall cost. A detailed clinical evaluation is essential to determine the most appropriate treatment approach and provide a transparent, personalised cost estimate.</p>
-
-        <p class="cs-text">An <a href="<?= base_url('hair-transplant-cost') ?>">average cost of a female hair transplant in India</a> typically ranges between Rs. 40,000 to Rs. 4,50,000, depending on the complexity of the case.</p>
-
-        <p class="cs-text">
-        The table below provides a graft-wise overview of hair transplant costs in India, offering a general reference to help patients understand how pricing typically varies across different treatment requirements.
+          Hair transplant at IHT starts from ₹50,000 onwards. The final cost of a female hair transplant depends on the number of grafts required, the technique and your density goals, and is confirmed only after a consultation and scalp assessment.
         </p>
-          <h3> Factors That Influence Cost</h3>
-            <ul class="feature-list">
-                      <li>Number of grafts required for balanced density</li>
-                      <li>Area to be transplanted (scalp, eyebrow, eyelashes)</li>
-                      <li>Availability of the donor area</li>
-                      <li>Technique used (Bio-FUE, long hair FUE)</li>
-                    </ul>
-
-      </div>
-      <br/>
-       <div class="cs-content">
-        <p class="cs-text">In addition to graft count, female hair transplant costing may also be influenced by surgeon involvement and precision in cases of:</p>   
-          <ul class="feature-list">
-          <li>Diffuse thinning requiring controlled density placement</li>
-          <li>Unshaven FUE may involve additional surgical time</li>
-          <li>Slit creation within existing hair, requiring higher surgical precision</li>
-          <li>Conservative donor usage, sometimes planned across multiple sittings</li>
+        <p class="cs-text"><strong>Factors that influence cost include:</strong></p>
+        <ul class="feature-list">
+          <li>Number of grafts needed for balanced density</li>
+          <li>Size of the area to be treated, such as the parting, crown or hairline</li>
+          <li>Donor availability and whether treatment is planned across more than one sitting</li>
+          <li>Technique, including Bio-FUE or unshaven FUE, which can take longer to perform</li>
+          <li>Placement within existing hair, which requires additional surgical time and precision</li>
         </ul>
-            </div>
-    </div>
-
-  </div>
-</section>
-
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Female Hair Transplant at IHT</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
         <p class="cs-text">
-          At India Hair Transplant (IHT), female hair transplant is approached as a safe, surgeon-planned medical procedure rather than a cosmetic solution. Hair transplantation in women often involves working within areas of existing hair, making graft placement, density planning, and preservation of surrounding hair significantly more demanding.
+          For a broader explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
         </p>
-
-        <p class="cs-text">
-          Each treatment plan is developed after detailed clinical evaluation and focuses on achieving natural density while maintaining long-term hair health. Surgical planning is tailored to the individual hair loss pattern, donor area quality, and future hair loss considerations.
-        </p>
-
-        <ul class="iht-acc-list">
-          <li>Detailed pre-surgical evaluation</li>
-          <li>Conservative density planning</li>
-          <li>Preservation of existing hair</li>
-          <li>Use of advanced techniques such as Bio-FUE</li>
-        </ul>
-
-        <p class="cs-text">
-          Consultations at IHT are designed to determine whether hair transplantation is the most suitable option or if non-surgical treatments may offer better outcomes. This ensures ethical, patient-first care with realistic expectations and medically guided decision-making.
-        </p>
-
 
       </div>
     </div>
@@ -563,24 +479,17 @@
 </section>
 
 <section class="iht-cta-strip">
-      <div class="container iht-cta-wrap">
-        <p class="iht-cta-text">
-          👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
-        </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
-      </div>
-    </section>
-    
-    
-
-
-
+  <div class="container iht-cta-wrap">
+    <p class="iht-cta-text">Want to know whether a hair transplant is right for your hair loss? Book a consultation with the IHT team for a full scalp and donor assessment.</p>
+    <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+  </div>
+</section>
 
 <?= $this->include('partials/location') ?>
 
 <section class="results-section faq-sec faq--light">
   <div class="container">
-    <h2 class="results-title">Frequently Asked Questions – Hair Transplant in Women</h2>
+    <h2 class="results-title">Frequently Asked Questions: Hair Transplant in Women</h2>
     <div class="results-divider">
       <span class="line"></span><span class="cross">+</span><span class="line"></span>
     </div>
@@ -593,7 +502,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant can be an effective option for women with stable hair loss when proper clinical evaluation and surgical planning are carried out. Outcomes depend on the pattern of hair loss, donor hair quality, surgical technique, and realistic expectations. In appropriately selected cases, graft survival rates are generally high when procedures are performed by experienced surgeons.
+          It can be effective for women with stable, patterned hair loss and a strong donor area when it follows a proper clinical evaluation. Outcomes depend on the cause and pattern of hair loss, donor quality, technique and realistic expectations. Many women with diffuse thinning are better served by medical treatment.
         </div>
       </article>
 
@@ -603,7 +512,17 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Transplanted hair is taken from genetically stable donor areas and is generally long-lasting. However, non-transplanted existing hair may continue to thin over time, which is why long-term hair management and follow-up are important.
+          Transplanted hair comes from a donor area that is selected for stability, so it is generally long-lasting. Non-transplanted existing hair can continue to thin, which is why long-term medical management and follow-up are important.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can a hair transplant treat telogen effluvium or hormonal hair loss?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          No. Telogen effluvium is temporary shedding, and hair loss from thyroid, hormonal or nutritional causes needs the underlying cause treated first. Surgery is only considered if a permanent, stable pattern of hair loss remains afterwards.
         </div>
       </article>
 
@@ -613,27 +532,17 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          When planned and performed correctly, surgeons create micro-slits within existing hair using controlled techniques to minimise the risk of damage to surrounding follicles.
+          When planned and performed carefully, micro-slits are made between existing hairs with controlled angle and depth to protect surrounding follicles. Some temporary shedding of existing hair around the treated area can occur and usually recovers.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Can women undergo hair transplant without shaving their head?</span>
+          <span>Can women have a hair transplant without shaving their head?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. Unshaven or long hair FUE can be considered for women, allowing the procedure to be performed without visible shaving or noticeable change in appearance, depending on clinical suitability.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What non-surgical treatments are available for hair loss in women?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          In women, non-surgical treatments are often prioritised before surgery. Options may include <a href="<?= base_url('prp-hair-treatment') ?>">PRP therapy</a>, <a href="<?= base_url('gfc-hair-treatment') ?>">GFC treatment</a>, <a href="<?= base_url('low-level-laser-therapy') ?>">low-level laser therapy (LLLT)</a>, and doctor-prescribed topical solutions. These are selected based on the cause and stage of hair loss to help stabilise thinning.
+          Yes. Unshaven FUE can often be used for women, so the procedure can be carried out without visible shaving, depending on clinical suitability.
         </div>
       </article>
 
@@ -643,50 +552,79 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant improves visible hair density but cannot fully restore the original natural density. This is explained clearly during consultation to ensure realistic expectations.
+          A hair transplant improves visible density but cannot fully restore original natural density. Your surgeon should explain the expected improvement clearly during consultation.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is more than one sitting required for female hair transplant?</span>
+          <span>Is more than one sitting needed?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Most female hair transplant procedures are completed in a single sitting. In cases of widespread thinning or when donor preservation is a priority, treatment may be planned across two sittings.
+          Many female hair transplants are completed in a single sitting. Where thinning is widespread or the donor area needs to be protected, treatment may be planned across two sittings.
         </div>
       </article>
 
     </div>
   </div>
 </section>
-<section>
 
+<section class="internal-white">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text"><strong>Medical references</strong></p>
+        <ul class="feature-list">
+          <li><a href="https://ishrs.org/hair-transplantation-in-women/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. A Guide to Hair Transplant for Women</a></li>
+          <li><a href="https://jddonline.com/articles/hair-transplantation-in-women-S1545961625P8988X/" target="_blank" rel="noopener">Hair Transplantation in Women. Journal of Drugs in Dermatology</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> March 27, 2026</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 10, 2026</p>
       </div>
     </aside>
-  
 </section>
+
+</div>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebSite",
-      "url": "https://indiahairtransplant.com/",
-      "name": "IHT India Hair Transplant"
-    },
-    {
-      "@type": "Organization",
-      "name": "IHT India Hair Transplant",
-      "url": "https://indiahairtransplant.com/",
-      "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
-      "telephone": "+91-8699003797"
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/female-hair-transplant#webpage",
+      "url": "https://indiahairtransplant.com/female-hair-transplant",
+      "name": "Female Hair Transplant in India: Suitability & Results | IHT",
+      "description": "Not every woman with thinning hair suits surgery. Learn who can have a female hair transplant, how IHT plans it, recovery and realistic results.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://indiahairtransplant.com/",
+        "name": "India Hair Transplant (IHT)"
+      },
+      "dateModified": "2026-12-10",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Kapil Dua",
+        "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Female hair transplant",
+        "procedureType": "https://schema.org/SurgicalProcedure",
+        "bodyLocation": "Scalp"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -700,35 +638,16 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Hair Transplant",
+          "item": "https://indiahairtransplant.com/hair-transplant"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "Female Hair Transplant",
           "item": "https://indiahairtransplant.com/female-hair-transplant"
         }
       ]
-    },
-    {
-      "@type": "WebPage",
-      "url": "https://indiahairtransplant.com/female-hair-transplant",
-      "name": "Female Hair Transplant in India",
-      "description": "Female Hair Transplant in India at IHT is a surgeon-led hair restoration procedure focused on female pattern hair loss, donor area planning, density preservation, recovery, cost, and long-term scalp health.",
-      "isPartOf": {
-        "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
-      }
-    },
-    {
-      "@type": "MedicalProcedure",
-      "name": "Female Hair Transplant",
-      "url": "https://indiahairtransplant.com/female-hair-transplant",
-      "description": "Female hair transplant is a surgical hair restoration procedure in which healthy follicles are extracted from the donor area and implanted into thinning regions with careful planning to preserve existing hair and improve visible density.",
-      "bodyLocation": "Scalp",
-      "howPerformed": "Healthy follicles are extracted from the donor area and implanted into thinning areas with attention to density, graft handling, direction, and blending with existing hair.",
-      "preparation": "Clinical evaluation, donor area assessment, scalp analysis, graft planning, and hairline or density planning before surgery.",
-      "followup": "Post-operative care, healing support, recovery guidance, head wash protocol, and structured follow-up for hair growth progression."
-    },
-    {
-      "@type": "Person",
-      "name": "Dr. Kapil Dua",
-      "jobTitle": "Chairman & Chief Hair Transplant Surgeon"
     },
     {
       "@type": "FAQPage",
@@ -738,7 +657,7 @@
           "name": "Is hair transplant effective for women?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant can be an effective option for women with stable hair loss when proper clinical evaluation and surgical planning are carried out. Outcomes depend on the pattern of hair loss, donor hair quality, surgical technique, and realistic expectations."
+            "text": "It can be effective for women with stable, patterned hair loss and a strong donor area when it follows a proper clinical evaluation. Outcomes depend on the cause and pattern of hair loss, donor quality, technique and realistic expectations. Many women with diffuse thinning are better served by medical treatment."
           }
         },
         {
@@ -746,7 +665,15 @@
           "name": "Is female hair transplant permanent?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Transplanted hair is taken from genetically stable donor areas and is generally long-lasting. However, non-transplanted existing hair may continue to thin over time, which is why long-term hair management and follow-up are important."
+            "text": "Transplanted hair comes from a donor area that is selected for stability, so it is generally long-lasting. Non-transplanted existing hair can continue to thin, which is why long-term medical management and follow-up are important."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a hair transplant treat telogen effluvium or hormonal hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Telogen effluvium is temporary shedding, and hair loss from thyroid, hormonal or nutritional causes needs the underlying cause treated first. Surgery is only considered if a permanent, stable pattern of hair loss remains afterwards."
           }
         },
         {
@@ -754,23 +681,15 @@
           "name": "Will my existing hair be damaged during the procedure?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When planned and performed correctly, surgeons create micro-slits within existing hair using controlled techniques to minimise the risk of damage to surrounding follicles."
+            "text": "When planned and performed carefully, micro-slits are made between existing hairs with controlled angle and depth to protect surrounding follicles. Some temporary shedding of existing hair around the treated area can occur and usually recovers."
           }
         },
         {
           "@type": "Question",
-          "name": "Can women undergo hair transplant without shaving their head?",
+          "name": "Can women have a hair transplant without shaving their head?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Unshaven or long hair FUE can be considered for women, allowing the procedure to be performed without visible shaving or noticeable change in appearance, depending on clinical suitability."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What non-surgical treatments are available for hair loss in women?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In women, non-surgical treatments are often prioritised before surgery. Options may include PRP therapy, GFC treatment, low-level laser therapy, and doctor-prescribed topical solutions. These are selected based on the cause and stage of hair loss to help stabilise thinning."
+            "text": "Yes. Unshaven FUE can often be used for women, so the procedure can be carried out without visible shaving, depending on clinical suitability."
           }
         },
         {
@@ -778,15 +697,15 @@
           "name": "Will transplanted hair look as dense as my original hair?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant improves visible hair density but cannot fully restore the original natural density. This is explained clearly during consultation to ensure realistic expectations."
+            "text": "A hair transplant improves visible density but cannot fully restore original natural density. Your surgeon should explain the expected improvement clearly during consultation."
           }
         },
         {
           "@type": "Question",
-          "name": "Is more than one sitting required for female hair transplant?",
+          "name": "Is more than one sitting needed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most female hair transplant procedures are completed in a single sitting. In cases of widespread thinning or when donor preservation is a priority, treatment may be planned across two sittings."
+            "text": "Many female hair transplants are completed in a single sitting. Where thinning is widespread or the donor area needs to be protected, treatment may be planned across two sittings."
           }
         }
       ]
@@ -794,9 +713,5 @@
   ]
 }
 </script>
-
-</div>
-
-<!-- Footer File Include -->
 
 <?= $this->endSection() ?>
