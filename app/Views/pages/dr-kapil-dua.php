@@ -177,95 +177,91 @@
   <!-- ============================================================
        GLOBAL LEADERSHIP
   ============================================================ -->
-  <section class="internal-white">
+  <style>
+    .ldr-sec .ldr-intro{max-width:880px;margin:0 auto 28px;text-align:center}
+    .ldr-sec .ldr-h3{font:700 18px/1.3 Inter,sans-serif;color:#0F1831;margin:32px 0 16px;display:flex;align-items:center;gap:12px}
+    .ldr-sec .ldr-h3::after{content:"";flex:1;height:1px;background:#e5e9f0}
+    .ldr-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .ldr-card{background:#fff;border:1px solid #e7edf4;border-radius:16px;padding:20px;box-shadow:0 6px 20px rgba(15,24,49,.06);border-top:4px solid var(--cta,#f39c12);display:flex;flex-direction:column}
+    .ldr-card-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+    .ldr-logo{width:48px;height:58px;flex:0 0 48px;display:flex;align-items:center;justify-content:center}
+    .ldr-logo img{width:100%;height:100%;object-fit:contain;display:block}
+    .ldr-org{font:700 15px/1.2 Inter,sans-serif;color:#0F1831}
+    .ldr-year{margin-left:auto;font:600 11.5px/1 Inter,sans-serif;color:#9a5b00;background:#fff4e2;border-radius:999px;padding:6px 10px;white-space:nowrap}
+    .ldr-role{font:700 16px/1.35 Inter,sans-serif;color:#0F1831;margin:0 0 8px}
+    .ldr-desc{font:400 14px/1.6 Inter,sans-serif;color:#4b5563;margin:0}
+    .ldr-board{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .ldr-board li{display:flex;align-items:center;gap:14px;background:#f8fafc;border:1px solid #eef2f8;border-radius:12px;padding:12px 16px;font:500 14.5px/1.5 Inter,sans-serif;color:#1f2937}
+    .ldr-pill{flex:0 0 auto;min-width:104px;text-align:center;font:700 12px/1 Inter,sans-serif;color:#fff;background:#0F1831;border-radius:999px;padding:7px 10px}
+    .ldr-conf{background:#0F1831;border-radius:18px;padding:26px 28px;color:#e5e7eb}
+    .ldr-conf p{margin:14px 0 0;font:400 15px/1.7 Inter,sans-serif;color:#d1d5db}
+    .ldr-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+    .ldr-chips li{font:600 13px/1 Inter,sans-serif;color:#0F1831;background:#fff;border-radius:999px;padding:9px 14px}
+    @media (max-width:1100px){.ldr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media (max-width:700px){.ldr-grid,.ldr-board{grid-template-columns:1fr}.ldr-conf{padding:22px 18px}.ldr-sec .ldr-intro{text-align:left}}
+  </style>
+  <section class="internal-white ldr-sec">
     <div class="container">
       <h2 class="results-title">Global Leadership in Hair Restoration</h2>
       <div class="results-divider" aria-hidden="true">
         <span class="line"></span><span class="cross">✚</span><span class="line"></span>
       </div>
-      <div class="cs-wrap">
-        <div class="cs-content">
-          <p class="cs-text">
-           Dr. Kapil Dua is among the few Indian hair transplant surgeons to have held leadership roles across national, Asian, and international hair restoration organisations. These organisations play an important role in advancing hair restoration by developing educational programmes, promoting research, encouraging scientific collaboration, and supporting high standards of patient care worldwide.
-          </p>
 
-          <h3 style="color:#0F1831; font:700 16px/1.4 Inter,sans-serif; margin:18px 0 10px;">Presidential Roles</h3>
-          <ul class="docp-list" style="margin-bottom:20px;">
-            <li><strong>Past President, ISHRS (International Society of Hair Restoration Surgery), USA - 2022 to 2023.</strong> The first Indian surgeon in history elected to this position. ISHRS is the world's leading professional body for hair restoration surgeons.</li>
-            <li><strong>President, Asian Association of Hair Restoration Surgeons (AAHRS) - 2024.</strong> Announced at the 8th AAHRS Annual Scientific Meeting held in China. Focused on expanding educational standards and surgical collaboration across Asia.</li>
-            <li><strong>Past President and Founding Member, Association of Hair Restoration Surgeons of India (AHRS India) - 2016 to 2017.</strong> Played a key role in founding and building India's national hair restoration body.</li>
-          </ul>
+      <p class="cs-text ldr-intro">Dr. Kapil Dua is among the few Indian hair transplant surgeons to have held leadership roles across national, Asian, and international hair restoration organisations. These organisations play an important role in advancing hair restoration by developing educational programmes, promoting research, encouraging scientific collaboration, and supporting high standards of patient care worldwide.</p>
 
-          <h3 style="color:#0F1831; font:700 16px/1.4 Inter,sans-serif; margin:18px 0 10px;">Board and Committee Roles</h3>
-          <ul class="docp-list" style="margin-bottom:20px;">
-            <li>Board of Governors, ISHRS (USA) - 2017 to 2019</li>
-            <li>Board of Governors, AAHRS (Asia) - since 2014</li>
-            <li>Member, FUE Advancement Committee, ISHRS - since 2014</li>
-            <li>Member, Membership Committee, ISHRS - since 2016</li>
-            <li>Program Director, first ISHRS Regional Workshop held in India</li>
-          </ul>
-
-          <h3 style="color:#0F1831; font:700 16px/1.4 Inter,sans-serif; margin:18px 0 10px;">International Conference Participation</h3>
-          <p class="cs-text">
-            Dr. Kapil Dua has delivered lectures, conducted live surgery demonstrations, and served as faculty at international conferences in China, Thailand, Dubai, the United Kingdom, Panama, and across India. He has participated as a speaker and faculty member at multiple consecutive ISHRS Annual Scientific Meetings and contributed to the scientific development of FUE surgical technique standards through peer-reviewed publications and collaborative research.
-          </p>
-        </div>
+      <h3 class="ldr-h3">Presidential Roles and Board Certification</h3>
+      <div class="ldr-grid">
+          <article class="ldr-card">
+            <div class="ldr-card-top">
+              <span class="ldr-logo"><img src="<?= base_url('assets/images/ISHRS.webp') ?>" alt="ISHRS logo" width="48" height="58" loading="lazy"></span>
+              <span class="ldr-org">ISHRS</span>
+              <span class="ldr-year">2022 to 2023</span>
+            </div>
+            <h4 class="ldr-role">Past President</h4>
+            <p class="ldr-desc">International Society of Hair Restoration Surgery (ISHRS), USA. The first Indian surgeon in history elected to this position. ISHRS is the world's leading professional body for hair restoration surgeons.</p>
+          </article>
+          <article class="ldr-card">
+            <div class="ldr-card-top">
+              <span class="ldr-logo"><img src="<?= base_url('assets/images/AAHRS.webp') ?>" alt="AAHRS logo" width="48" height="58" loading="lazy"></span>
+              <span class="ldr-org">AAHRS</span>
+              <span class="ldr-year">2024</span>
+            </div>
+            <h4 class="ldr-role">President</h4>
+            <p class="ldr-desc">Asian Association of Hair Restoration Surgeons. Announced at the 8th AAHRS Annual Scientific Meeting held in China, with a focus on expanding educational standards and surgical collaboration across Asia.</p>
+          </article>
+          <article class="ldr-card">
+            <div class="ldr-card-top">
+              <span class="ldr-logo"><img src="<?= base_url('assets/images/AHRS.webp') ?>" alt="AHRS India logo" width="48" height="58" loading="lazy"></span>
+              <span class="ldr-org">AHRS India</span>
+              <span class="ldr-year">2016 to 2017</span>
+            </div>
+            <h4 class="ldr-role">Past President and Founding Member</h4>
+            <p class="ldr-desc">Association of Hair Restoration Surgeons of India. Played a key role in founding and building India's national hair restoration body.</p>
+          </article>
+          <article class="ldr-card">
+            <div class="ldr-card-top">
+              <span class="ldr-logo"><img src="<?= base_url('assets/images/ABHRS.webp') ?>" alt="ABHRS logo" width="48" height="58" loading="lazy"></span>
+              <span class="ldr-org">ABHRS</span>
+              <span class="ldr-year">Certification</span>
+            </div>
+            <h4 class="ldr-role">Diplomate</h4>
+            <p class="ldr-desc">American Board of Hair Restoration Surgery, the certifying board for hair restoration surgeons.</p>
+          </article>
       </div>
-    </div>
-  </section>
 
-  <!-- ============================================================
-       ASSOCIATION LOGOS STRIP
-  ============================================================ -->
-  <section style="background:#f9fafb; border-top:1px solid #eef2f8; border-bottom:1px solid #eef2f8; padding:36px 0;">
-    <div class="container">
-      <p style="text-align:center; font:700 12px/1.3 Inter,sans-serif; letter-spacing:.08em; color:#9ca3af; text-transform:uppercase; margin:0 0 28px;">Professional Memberships &amp; Affiliations</p>
-      <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:center; gap:24px 40px;">
+      <h3 class="ldr-h3">Board and Committee Roles</h3>
+      <ul class="ldr-board">
+          <li><span class="ldr-pill">2017 to 2019</span><span>Board of Governors, ISHRS (USA)</span></li>
+          <li><span class="ldr-pill">Since 2014</span><span>Board of Governors, AAHRS (Asia)</span></li>
+          <li><span class="ldr-pill">Since 2014</span><span>Member, FUE Advancement Committee, ISHRS</span></li>
+          <li><span class="ldr-pill">Since 2016</span><span>Member, Membership Committee, ISHRS</span></li>
+          <li><span class="ldr-pill">Workshop</span><span>Program Director, first ISHRS Regional Workshop held in India</span></li>
+      </ul>
 
-        <!-- ISHRS -->
-        <div style="display:flex; flex-direction:column; align-items:center; gap:10px;">
-          <div style="width:90px; height:110px; border-radius:14px; background:#fff; border:1px solid #e7edf4; box-shadow:0 4px 18px rgba(0,0,0,.07); overflow:hidden; display:flex; align-items:center; justify-content:center; padding:10px;">
-            <img src="<?= base_url('assets/images/ISHRS.webp') ?>" alt="ISHRS - International Society of Hair Restoration Surgery" width="70" height="86" loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="text-align:center;">
-            <span style="display:block; font:700 12px/1.3 Inter,sans-serif; color:#121a2c;">ISHRS</span>
-            <span style="display:block; font:400 11px/1.4 Inter,sans-serif; color:#9ca3af; margin-top:2px;">Fellow &amp; Past President</span>
-          </div>
-        </div>
-
-        <!-- AAHRS -->
-        <div style="display:flex; flex-direction:column; align-items:center; gap:10px;">
-          <div style="width:90px; height:110px; border-radius:14px; background:#fff; border:1px solid #e7edf4; box-shadow:0 4px 18px rgba(0,0,0,.07); overflow:hidden; display:flex; align-items:center; justify-content:center; padding:10px;">
-            <img src="<?= base_url('assets/images/AAHRS.webp') ?>" alt="AAHRS - Asian Association of Hair Restoration Surgeons" width="70" height="86" loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="text-align:center;">
-            <span style="display:block; font:700 12px/1.3 Inter,sans-serif; color:#121a2c;">AAHRS</span>
-            <span style="display:block; font:400 11px/1.4 Inter,sans-serif; color:#9ca3af; margin-top:2px;">President 2024</span>
-          </div>
-        </div>
-
-        <!-- ABHRS -->
-        <div style="display:flex; flex-direction:column; align-items:center; gap:10px;">
-          <div style="width:90px; height:110px; border-radius:14px; background:#fff; border:1px solid #e7edf4; box-shadow:0 4px 18px rgba(0,0,0,.07); overflow:hidden; display:flex; align-items:center; justify-content:center; padding:10px;">
-            <img src="<?= base_url('assets/images/ABHRS.webp') ?>" alt="ABHRS - American Board of Hair Restoration Surgery" width="70" height="86" loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="text-align:center;">
-            <span style="display:block; font:700 12px/1.3 Inter,sans-serif; color:#121a2c;">ABHRS</span>
-            <span style="display:block; font:400 11px/1.4 Inter,sans-serif; color:#9ca3af; margin-top:2px;">Diplomate</span>
-          </div>
-        </div>
-
-        <!-- AHRS India -->
-        <div style="display:flex; flex-direction:column; align-items:center; gap:10px;">
-          <div style="width:90px; height:110px; border-radius:14px; background:#fff; border:1px solid #e7edf4; box-shadow:0 4px 18px rgba(0,0,0,.07); overflow:hidden; display:flex; align-items:center; justify-content:center; padding:10px;">
-            <img src="<?= base_url('assets/images/AHRS.webp') ?>" alt="AHRS India - Association of Hair Restoration Surgeons of India" width="70" height="86" loading="lazy" style="width:100%; height:100%; object-fit:contain; display:block;">
-          </div>
-          <div style="text-align:center;">
-            <span style="display:block; font:700 12px/1.3 Inter,sans-serif; color:#121a2c;">AHRS India</span>
-            <span style="display:block; font:400 11px/1.4 Inter,sans-serif; color:#9ca3af; margin-top:2px;">Founder &amp; Past President</span>
-          </div>
-        </div>
-
+      <h3 class="ldr-h3">International Conference Participation</h3>
+      <div class="ldr-conf">
+        <ul class="ldr-chips" aria-label="Countries where Dr. Kapil Dua has taught or presented"><li>China</li><li>Thailand</li><li>Dubai</li><li>United Kingdom</li><li>Panama</li><li>India</li></ul>
+        <p>Dr. Kapil Dua has delivered lectures, conducted live surgery demonstrations, and served as faculty at international conferences in China, Thailand, Dubai, the United Kingdom, Panama, and across India. He has participated as a speaker and faculty member at multiple consecutive ISHRS Annual Scientific Meetings and contributed to the scientific development of FUE surgical technique standards through peer-reviewed publications and collaborative research.</p>
       </div>
     </div>
   </section>
