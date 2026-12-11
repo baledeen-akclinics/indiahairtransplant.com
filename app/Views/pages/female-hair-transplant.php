@@ -567,7 +567,7 @@
         <p class="iht-cta-text">
           👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
     
@@ -686,7 +686,7 @@
       "name": "IHT India Hair Transplant",
       "url": "https://indiahairtransplant.com/",
       "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
-      "telephone": "+91-8699003797"
+      "telephone": "+91-9780983427"
     },
     {
       "@type": "BreadcrumbList",

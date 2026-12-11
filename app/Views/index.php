@@ -153,7 +153,7 @@
           <li>Clear communication with realistic expectations and outcomes</li>
         </ul>
 
-        <a href="tel:+918699003797" class="btn-cta">Call +91 86990 03797</a>
+        <a href="tel:+919780983427" class="btn-cta">Call +91 97809 83427</a>
       </div>
 
     </div>
@@ -284,7 +284,7 @@
           <li>Trusted by patients, professionals, and public figures</li>
         </ul>
 
-        <a href="tel:+918699003797" class="btn-cta">Call +91 86990 03797</a>
+        <a href="tel:+919780983427" class="btn-cta">Call +91 97809 83427</a>
 
       </div>
 
@@ -504,7 +504,7 @@
 
         <!-- <div class="htw-cta-box">
           <p class="htw-cta-text">Still have doubts and queries?</p>
-          <a class="htw-cta-btn" href="tel:+918699003797">Call +91 86990 03797</a>-->
+          <a class="htw-cta-btn" href="tel:+919780983427">Call +91 97809 83427</a>-->
       </div>
     </div>
   </div>
@@ -577,7 +577,7 @@
 
     <div class="htw-cta-box">
       <p class="htw-cta-text">Explore If Hair Transplant Is Right for You</p>
-      <a class="htw-cta-btn" href="tel:+918699003797">Call +91 86990 03797</a>
+      <a class="htw-cta-btn" href="tel:+919780983427">Call +91 97809 83427</a>
     </div>
   </div>
 </section>
@@ -731,7 +731,7 @@
         "name": "IHT Clinic",
         "url": "https://indiahairtransplant.com/",
         "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
-        "telephone": "+91-8699003797",
+        "telephone": "+91-9780983427",
 
         "address": {
           "@type": "PostalAddress",
@@ -764,7 +764,7 @@
             "@type": "MedicalClinic",
             "name": "IHT Clinic, Delhi",
             "url": "https://indiahairtransplant.com/hair-transplant-in-delhi",
-            "telephone": "+91-8699003797",
+            "telephone": "+91-9780983427",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "M-20, GK-I, Near M Block Market",
@@ -779,7 +779,7 @@
             "@type": "MedicalClinic",
             "name": "IHT Clinic, Ludhiana (Kips Market)",
             "url": "https://indiahairtransplant.com/hair-transplant-in-ludhiana",
-            "telephone": "+91-8699003797",
+            "telephone": "+91-9780983427",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "51-E, Sarabha Nagar, Opp Kipps Market",
@@ -793,7 +793,7 @@
             "@type": "MedicalClinic",
             "name": "IHT Clinic, Ludhiana (South City)",
             "url": "https://indiahairtransplant.com/hair-transplant-in-ludhiana",
-            "telephone": "+91-8699003797",
+            "telephone": "+91-9780983427",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "60, Canal Road, South End, Aggar Nagar",
@@ -807,7 +807,7 @@
             "@type": "MedicalClinic",
             "name": "IHT Clinic, Bangalore",
             "url": "https://indiahairtransplant.com/hair-transplant-in-bangalore",
-            "telephone": "+91-8699003797",
+            "telephone": "+91-9780983427",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": "149, 10th Cross Road, Indira Nagar",

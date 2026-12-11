@@ -180,7 +180,7 @@
 
         <article class="faq-item">
           <button class="faq-q"><span>How can I book consultation?</span></button>
-          <div class="faq-a">You can call or WhatsApp +91-86990-03797 to schedule a detailed consultation.</div>
+          <div class="faq-a">You can call <a href="tel:+919780983427">+91 97809 83427</a> or message us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a> to schedule a detailed consultation.</div>
         </article>
 
       </div>

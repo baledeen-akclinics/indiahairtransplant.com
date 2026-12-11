@@ -10,7 +10,7 @@
     "url": "https://indiahairtransplant.com/hair-transplant-in-ludhiana",
     "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
     "image": "https://indiahairtransplant.com/assets/images/right-hair-transplant-clinic.webp",
-    "telephone": "+918699003797",
+    "telephone": "+91-9780983427",
     "priceRange": "₹₹",
     "currenciesAccepted": "INR",
     "medicalSpecialty": "Hair Transplant Surgery",
@@ -47,7 +47,7 @@
     "@type": "MedicalBusiness",
     "name": "IHT Clinic Ludhiana (South City) | India Hair Transplant",
     "url": "https://indiahairtransplant.com/hair-transplant-in-ludhiana",
-    "telephone": "+918699003797",
+    "telephone": "+91-9780983427",
     "medicalSpecialty": "Hair Transplant Surgery",
     "address": {
       "@type": "PostalAddress",
@@ -167,7 +167,7 @@
         "name": "How do I book a consultation for a hair transplant in Ludhiana?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "You can book a consultation by calling or WhatsApping +91-86990-03797 to discuss your hair loss concern and available treatment options with our medical team at IHT Ludhiana."
+          "text": "You can book a consultation by calling +91 97809 83427 or messaging us on WhatsApp to discuss your hair loss concern and available treatment options with our medical team at IHT Ludhiana."
         }
       },
       {
@@ -578,7 +578,7 @@
           <p class="iht-cta-text">
             👉 Considering a hair transplant in Ludhiana? Book a detailed consultation with our experienced surgical team.
           </p>
-          <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+          <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
         </div>
       </section>
 
@@ -1016,7 +1016,7 @@
       <p class="iht-cta-text">
         👉 Schedule a detailed hair transplant consultation in Ludhiana and get a personalised scalp and donor assessment.
       </p>
-      <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 
@@ -1162,7 +1162,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            You can book a consultation by calling or WhatsApping <strong>+91-86990-03797</strong> to discuss your hair loss concern and available treatment options with our medical team at IHT Ludhiana.
+            You can book a consultation by calling <strong><a href="tel:+919780983427">+91 97809 83427</a></strong> or messaging us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a> to discuss your hair loss concern and available treatment options with our medical team at IHT Ludhiana.
           </div>
         </article>
 

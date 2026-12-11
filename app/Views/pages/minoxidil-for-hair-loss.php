@@ -386,7 +386,7 @@
     <p class="iht-cta-text">
       👉 Not sure if minoxidil is right for you? Get a personalised scalp evaluation and treatment plan from our hair restoration specialists.
     </p>
-    <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
     

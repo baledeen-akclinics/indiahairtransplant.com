@@ -571,7 +571,7 @@
         <p class="iht-cta-text">
           Want an exact cost for your case? Book a consultation at IHT for a scalp and donor area assessment with our hair transplant team.
         </p>
-        <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
 
