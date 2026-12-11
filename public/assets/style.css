@@ -1879,3 +1879,13 @@ p a{
 @media (max-width:900px){.lp-cards,.lp-cards--3,.lp-locs,.lp-links{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:700px){.lp-steps{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.lp-facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Mobile: decorative blob extended 80px past its box and caused sideways scroll up to ~1100px (cost, hair transplant, about pages) */
+@media (max-width: 1100px) {
+  .iht-about .media-blob { inset: -40px 0; }
+}
+/* Accordion questions wrapped in headings for document structure; no visual change */
+.iht-acc-h { margin: 0; padding: 0; font: inherit; color: inherit; line-height: inherit; }
+/* Header menu overflowed (Blog / Contact Us past the edge) between ~821px and ~1240px:
+   tighten gaps on small laptops and use the hamburger drawer on tablets */
+@media (max-width: 1240px) { .navbar { gap: 18px; } }
+@media (max-width: 1100px) { .head-nav { display: none; } .hamburger { display: inline-flex; } }

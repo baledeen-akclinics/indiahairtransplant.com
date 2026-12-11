@@ -45,7 +45,7 @@
          <p class="cs-text"> For patients planning to undergo a hair transplant in India, one of the first questions is how much the procedure costs. Many want to understand how pricing is calculated, what the treatment cost includes, and why hair transplant prices can vary across clinics. </p>
          <p class="cs-text"> In India, hair transplant cost depends on several factors such as the extent of hair loss, the number of grafts required, the technique used, and the level of medical expertise involved in planning and performing the procedure. </p>
          <p class="cs-text"> The average cost of a <strong>hair transplant in India generally ranges from Rs. 60,000 to Rs. 4,50,000 or more</strong>, depending on case complexity and treatment approach. Compared to many Western countries, where hair transplant procedures are significantly more expensive due to higher healthcare and operational costs, India offers access to modern techniques and experienced medical care at a comparatively lower cost. </p>
-         <p class="cs-text"> At India Hair Transplant (IHT), hair transplant procedures are managed by experienced surgeons, with costs planned to balance medical quality and affordability. Each treatment is carefully planned based on individual hair loss patterns and graft requirements, using advanced techniques to deliver natural-looking results, making hair transplant in India accessible at an affordable cost without compromising safety or outcomes. </p>
+         <p class="cs-text"> At India Hair Transplant (IHT), <a href="<?= base_url('hair-transplant') ?>">hair transplant procedures</a> are managed by experienced surgeons, with costs planned to balance medical quality and affordability. Each treatment is carefully planned based on individual hair loss patterns and graft requirements, using advanced techniques to deliver natural-looking results, making hair transplant in India accessible at an affordable cost without compromising safety or outcomes. </p>
 
 
       </div>
@@ -70,7 +70,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-       In India, hair transplant pricing is commonly calculated based on the total number of grafts required. At a reputed clinic, the per-graft hair transplant cost in India typically ranges between Rs. 40 and Rs. 150, depending on medical assessment and the technique used. The table below provides an indicative graft-wise cost range to help patients understand approximate hair transplant pricing in India.
+       In India, hair transplant pricing is commonly calculated based on the total number of grafts required. At a reputed clinic, the per-graft hair transplant cost in India typically ranges between Rs. 40 and Rs. 150, depending on medical assessment and the technique used. The table below provides an indicative graft-wise cost range to help patients understand approximate hair transplant pricing in India. For a quick estimate based on your stage of hair loss, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
 
         </p>
 		        <!-- table wrapper for mobile scroll -->
@@ -132,13 +132,15 @@
               
               <br>
            </div>
+        </div>
+      </div>
     </div>
 
 </section>
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Average Cost of Hair Transplant Based on Graft Requirement</h2>
+    <h2 class="results-title">Hair Transplant Cost by City in India</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -166,7 +168,7 @@
     </thead>
     <tbody>
       <tr>
-        <td>Delhi</td>
+        <td><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a></td>
         <td>Rs. 80,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
@@ -176,7 +178,7 @@
         <td>Rs. 4,50,000+</td>
       </tr>
       <tr>
-        <td>Bangalore</td>
+        <td><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a></td>
         <td>Rs. 80,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
@@ -186,7 +188,7 @@
         <td>Rs. 3,50,000+</td>
       </tr>
       <tr>
-        <td>Ludhiana</td>
+        <td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></td>
         <td>Rs. 60,000</td>
         <td>Rs. 3,00,000+</td>
       </tr>
@@ -231,7 +233,7 @@
                   </button>
                   <div class="iht-acc-a" hidden>
                     <p>
-                      The grade and pattern of hair loss determine how many grafts are required. Early-stage thinning usually needs fewer grafts, while advanced hair loss involves larger coverage areas and higher graft planning. Donor hair quality and scalp condition also influence how efficiently grafts can be harvested, affecting overall cost.
+                      The grade and pattern of hair loss determine how many grafts are required. Early-stage thinning usually needs fewer grafts, while advanced hair loss involves larger coverage areas and higher graft planning. Donor hair quality and scalp condition also influence how efficiently grafts can be harvested, affecting overall cost. Our <a href="<?= base_url('hair-loss-assessment') ?>">hair loss assessment</a> helps you estimate your stage before a consultation.
                     </p>
                   </div>
                 </div>
@@ -284,7 +286,7 @@
                   </button>
                   <div class="iht-acc-a" hidden>
                     <p>
-                      The overall cost of a hair transplant can also vary based on additional services that may be included as part of the treatment plan. In some cases, supportive therapies such as PRP (Platelet-Rich Plasma) or GFC (Growth Factor Concentrate) may be recommended alongside the transplant to support graft survival, improve scalp health, or strengthen existing hair.
+                      The overall cost of a hair transplant can also vary based on additional services that may be included as part of the treatment plan. In some cases, supportive therapies such as <a href="<?= base_url('prp-hair-treatment') ?>">PRP (Platelet-Rich Plasma)</a> or GFC (Growth Factor Concentrate) may be recommended alongside the transplant to support graft survival, improve scalp health, or strengthen existing hair.
                     </p>
                   </div>
                 </div>
@@ -314,7 +316,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.
+         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning before treatment begins.
         </p>
         </div>
 </div>
@@ -432,10 +434,10 @@
               <div class="iht-acc-col">
 
                 <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                  <h3 class="iht-acc-h"><button class="iht-acc-q" type="button" aria-expanded="false">
                     <span class="iht-acc-title">FUT Hair Transplant Cost</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
+                  </button></h3>
                   <div class="iht-acc-a" hidden>
                     <p><strong>Recommended for:</strong> Patients requiring a higher number of grafts with a suitable donor strip area and who are comfortable with a linear donor scar.</p>
                     <p><strong>Indicative cost range:</strong> Rs. 30–60 per graft</p>
@@ -449,12 +451,12 @@
                 </div>
 
                 <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                  <h3 class="iht-acc-h"><button class="iht-acc-q" type="button" aria-expanded="false">
                     <span class="iht-acc-title">FUE Hair Transplant Cost</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
+                  </button></h3>
                   <div class="iht-acc-a" hidden>
-                    <p><strong>Recommended for:</strong> Patients who want minimal visible scarring and quicker recovery without undergoing strip surgery.</p>
+                    <p><strong>Recommended for:</strong> Patients who want minimal visible scarring and quicker recovery without undergoing strip surgery. Learn more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
                     <p><strong>Indicative cost range:</strong> Rs. 40–70 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Each graft is extracted individually, increasing procedure time</li>
@@ -471,12 +473,12 @@
               <div class="iht-acc-col">
 
                 <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                  <h3 class="iht-acc-h"><button class="iht-acc-q" type="button" aria-expanded="false">
                     <span class="iht-acc-title">Bio-FUE™ Hair Transplant Cost</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
+                  </button></h3>
                   <div class="iht-acc-a" hidden>
-                    <p><strong>Recommended for:</strong> Patients prioritising graft quality, improved healing, and more predictable long-term outcomes through biologically supported protocols.</p>
+                    <p><strong>Recommended for:</strong> Patients prioritising graft quality and healing support through biologically supported protocols.</p>
                     <p><strong>Indicative cost range:</strong> Rs. 40–90 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Uses advanced biological graft preservation solutions</li>
@@ -488,12 +490,12 @@
                 </div>
 
                 <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
+                  <h3 class="iht-acc-h"><button class="iht-acc-q" type="button" aria-expanded="false">
                     <span class="iht-acc-title">Unshaven FUE Hair Transplant Cost</span>
                     <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
+                  </button></h3>
                   <div class="iht-acc-a" hidden>
-                    <p><strong>Recommended for:</strong> Patients who prefer discretion and want to avoid visible shaving, especially professionals concerned about appearance during recovery.</p>
+                    <p><strong>Recommended for:</strong> Patients who prefer discretion and want to avoid visible shaving, especially professionals concerned about appearance during recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
                     <p><strong>Indicative cost range:</strong> Rs. 60–120 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Performed without shaving, increasing technical difficulty</li>
@@ -533,13 +535,13 @@
       <div class="media-wrap">
         <div class="media-blob" aria-hidden="true"></div>
         <figure class="media-card">
-          <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-cost-india.png') ?>" alt="Hair Transplant Cost Evaluation at IHT">
+          <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-cost-india.webp') ?>" alt="Doctor planning a hair transplant, with cost and quality considerations" width="664" height="883">
         </figure>
       </div>
 
       <div>
         <p class="about-lead">
-          At India Hair Transplant (IHT), the cost involved in hair transplant surgery is determined through a structured medical evaluation and a clear understanding of patient expectations, rather than a one-size-fits-all pricing approach. Cost ranges are derived from treatment planning data across IHT clinics in Delhi, Ludhiana, and Bangalore. The objective is to ensure that the cost reflects each patient’s actual clinical requirement while supporting safe, natural, and long-term results.
+          At India Hair Transplant (IHT), the cost involved in hair transplant surgery is determined through a structured medical evaluation and a clear understanding of patient expectations, rather than a one-size-fits-all pricing approach. The objective is to ensure that the cost reflects each patient’s actual clinical requirement while supporting safe, natural, and long-term results.
         </p>
 
         <ul class="feature-list">
@@ -547,15 +549,11 @@
           <li>Personalised graft requirement estimation, planned for current coverage needs and future hair loss progression</li>
           <li>Surgeon-led planning, including hairline design, graft distribution, and donor area safety</li>
           <li>Technique selection based on medical suitability and procedural complexity</li>
-          <li>Source of grafts, as non-scalp grafts may require additional precision and planning</li>
+          <li>Source of grafts, as <a href="<?= base_url('body-hair-transplant') ?>">non-scalp (body hair) grafts</a> may require additional precision and planning</li>
         </ul>
 
         <p class="about-lead">
           Once these factors are assessed, the overall treatment cost is calculated transparently and discussed with the patient before proceeding.
-        </p>
-
-        <p class="about-lead">
-          <strong>At IHT, these factors are evaluated together to assess the treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.</strong>
         </p>
       </div>
     </div>
@@ -564,25 +562,12 @@
 
 
 <?= $this->include('partials/hair-transplant-cost') ?>
-<!-- <section class="iht-cta-strip">
-      <div class="container iht-cta-wrap">
-        <p class="iht-cta-text">
-          👉 Book a consultation with our experienced hair transplant surgeons to discuss your hair loss concerns and available treatment options.
-        </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
-      </div>
-    </section>-->
-    
-    
-
-
-
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Looking for the best hair transplant clinic in India? Call now to book a free consultation with our experienced team.
+          Want an exact cost for your case? Book a consultation at IHT for a scalp and donor area assessment with our hair transplant team.
         </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
 
@@ -674,11 +659,12 @@
 <section>
 
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
+        <p class="fa-row"><strong>Authored by:</strong> IHT Medical Team</p>
         <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
         <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> January 27, 2026</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 11, 2026</p>
       </div>
     </aside>
   
@@ -691,12 +677,34 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "MedicalWebPage",
       "url": "https://indiahairtransplant.com/hair-transplant-cost",
+      "name": "Hair Transplant Cost in India",
+      "description": "How hair transplant cost in India is calculated: grafts, technique, hair loss grade, donor area and medical planning, with cost confirmed after a scalp assessment.",
+      "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
+        "name": "India Hair Transplant (IHT)",
         "url": "https://indiahairtransplant.com/"
-      }
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Hair transplant",
+        "procedureType": "https://schema.org/SurgicalProcedure",
+        "bodyLocation": "Scalp"
+      },
+      "author": { "@type": "Organization", "name": "IHT Medical Team" },
+      "reviewedBy": { "@type": "Person", "name": "Dr. Kapil Dua", "url": "https://indiahairtransplant.com/dr-kapil-dua" },
+      "dateModified": "2026-12-11",
+      "breadcrumb": { "@id": "https://indiahairtransplant.com/hair-transplant-cost#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/hair-transplant-cost#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://indiahairtransplant.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Hair Transplant Cost in India", "item": "https://indiahairtransplant.com/hair-transplant-cost" }
+      ]
     },
     {
       "@type": "FAQPage",
