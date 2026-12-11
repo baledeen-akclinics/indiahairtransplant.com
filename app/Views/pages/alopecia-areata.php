@@ -13,7 +13,7 @@
       <nav class="breadcrumb">
         <a href="<?= base_url() ?>">Home</a>
         <span class="sep">›</span>
-        <a href="<?= base_url('hair-loss-types/') ?>">Hair Loss Types</a>
+        <a href="<?= base_url('hair-loss') ?>">Hair Loss</a>
         <span class="sep">›</span>
         <span>Alopecia Areata</span>
       </nav>
@@ -355,7 +355,7 @@
 
       <article class="benefit-card">
         <div class="benefit-content">
-          <h3 class="benefit-title">Androgenetic Alopecia</h3>
+          <h3 class="benefit-title"><a href="<?= base_url('androgenetic-alopecia') ?>">Androgenetic Alopecia</a></h3>
           <p class="benefit-text">
             A common hereditary condition that leads to gradual thinning of hair, often seen as receding hairline or crown thinning in men and overall density reduction in women.
           </p>
@@ -364,7 +364,7 @@
 
       <article class="benefit-card">
         <div class="benefit-content">
-          <h3 class="benefit-title">Telogen Effluvium</h3>
+          <h3 class="benefit-title"><a href="<?= base_url('telogen-effluvium') ?>">Telogen Effluvium</a></h3>
           <p class="benefit-text">
             A temporary form of hair loss where excessive shedding occurs due to stress, illness, nutritional deficiency, or hormonal imbalance.
           </p>
@@ -373,7 +373,7 @@
 
       <article class="benefit-card">
         <div class="benefit-content">
-          <h3 class="benefit-title">Anagen Effluvium</h3>
+          <h3 class="benefit-title"><a href="<?= base_url('anagen-effluvium') ?>">Anagen Effluvium</a></h3>
           <p class="benefit-text">
             Rapid hair loss that occurs during the growth phase, often associated with medical treatments such as chemotherapy or exposure to certain medications.
           </p>
@@ -382,7 +382,7 @@
 
       <article class="benefit-card">
         <div class="benefit-content">
-          <h3 class="benefit-title">Traction Alopecia</h3>
+          <h3 class="benefit-title"><a href="<?= base_url('traction-alopecia') ?>">Traction Alopecia</a></h3>
           <p class="benefit-text">
             Hair loss caused by constant pulling or tension on the hair roots, commonly seen with tight hairstyles, extensions, or repetitive styling practices.
           </p>
@@ -391,7 +391,7 @@
 
       <article class="benefit-card">
         <div class="benefit-content">
-          <h3 class="benefit-title">Scarring (Cicatricial) Alopecia</h3>
+          <h3 class="benefit-title"><a href="<?= base_url('cicatricial-alopecia') ?>">Scarring (Cicatricial) Alopecia</a></h3>
           <p class="benefit-text">
             A less common type where inflammation damages hair follicles permanently, leading to irreversible hair loss if not treated early.
           </p>

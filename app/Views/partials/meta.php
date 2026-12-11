@@ -30,8 +30,8 @@ switch ($url) {
         break;
 
     case 'female-hair-transplant':
-        $metaHtml  = '<title>Female Hair Transplant in India | Safe & Personalised Care at IHT</title>';
-        $metaHtml .= '<meta name="description" content="Female hair transplant at IHT (India Hair Transplant Clinic) for thinning and hairline concerns, with personalised assessment, safe technique selection, density planning, and post-procedure care.">';
+        $metaHtml  = '<title>Female Hair Transplant in India: Suitability &amp; Results | IHT</title>';
+        $metaHtml .= '<meta name="description" content="Not every woman with thinning hair suits surgery. Learn who can have a female hair transplant, how IHT plans it, recovery and realistic results.">';
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/female-hair-transplant" />';
         break;
 
@@ -78,8 +78,8 @@ switch ($url) {
         break;
 
     case 'beard-transplant':
-        $metaHtml  = '<title>Beard Hair Transplant in India | Cost, Procedure, Results & Recovery</title>';
-        $metaHtml .= '<meta name="description" content="Considering a beard hair transplant in India? Learn about cost per graft, procedure steps, recovery timeline, results, risks, and expert-planned beard transplant treatment at IHT.">';
+        $metaHtml  = '<title>Beard Transplant in India: Procedure, Results &amp; Cost | IHT</title>';
+        $metaHtml .= '<meta name="description" content="Beard hair transplant for patchy or absent growth: who is suitable, how grafts are placed, the growth timeline, risks and how IHT works out cost.">';
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/beard-transplant" />';
         break;
 
@@ -318,14 +318,14 @@ switch ($url) {
             break;
 
         case 'seborrheic-dermatitis':
-            $metaHtml  = '<title>Seborrheic Dermatitis: Causes, Symptoms, Hair Loss & Treatment</title>';
-            $metaHtml .= '<meta name="description" content="Explore seborrheic dermatitis causes, symptoms, and treatment options. Learn how managing scalp inflammation, greasy flakes, and itching can help improve scalp comfort and hair health.">';
+            $metaHtml  = '<title>Seborrheic Dermatitis: Scalp Flakes, Hair Loss &amp; Treatment</title>';
+            $metaHtml .= '<meta name="description" content="Seborrheic dermatitis causes greasy, itchy scalp flakes. Learn its triggers, whether it causes hair loss, how it differs from dandruff, and treatment.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/seborrheic-dermatitis" />';
             break;
 
         case 'scalp-psoriasis':
-            $metaHtml  = '<title>Scalp Psoriasis: Causes, Symptoms, Hair Loss & Treatment</title>';
-            $metaHtml .= '<meta name="description" content="Discover scalp psoriasis causes, symptoms, and treatment options. Learn how proper diagnosis and scalp care can help manage thick scales, itching, inflammation, and protect scalp health.">';
+            $metaHtml  = '<title>Scalp Psoriasis: Symptoms, Hair Loss &amp; Treatment Options</title>';
+            $metaHtml .= '<meta name="description" content="Scalp psoriasis causes thick, silvery scale, itching and sometimes temporary hair loss. Learn the signs, how it differs from dandruff, and treatments.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/scalp-psoriasis" />';
             break;
         case 'androgenetic-alopecia':
@@ -340,8 +340,8 @@ switch ($url) {
             break;
 
         case 'telogen-effluvium':
-            $metaHtml  = '<title>Telogen Effluvium: Causes, Hair Shedding, Symptoms & Treatment</title>';
-            $metaHtml .= '<meta name="description" content="Learn about telogen effluvium, a common cause of sudden hair shedding. Discover causes, symptoms, hair fall patterns, and treatments to restore healthy hair growth.">';
+            $metaHtml  = '<title>Telogen Effluvium: Causes, Shedding Timeline &amp; Recovery</title>';
+            $metaHtml .= '<meta name="description" content="Sudden heavy hair shedding after illness, stress or childbirth? Learn how telogen effluvium works, how long it lasts, tests doctors use, and what helps.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/telogen-effluvium" />';
             break;
         

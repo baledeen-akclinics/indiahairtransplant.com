@@ -613,27 +613,13 @@
 
     <!-- LLLT Therapy -->
     <figure class="rc-slide">
-      <a href="<?= base_url('lllt-hair-treatment') ?>" class="svc-link">
+      <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
             <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
-          </figcaption>
-        </div>
-      </a>
-    </figure>
-
-    <!-- Exosome Therapy -->
-    <figure class="rc-slide">
-      <a href="<?= base_url('exosome-hair-therapy') ?>" class="svc-link">
-        <div class="svc-card">
-          <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/exosome-hair-therapy.png') ?>" alt="Exosome hair therapy">
-          </span>
-          <figcaption class="svc-title">
-            Exosome<br>Hair Therapy
           </figcaption>
         </div>
       </a>
@@ -698,7 +684,7 @@
     <p class="iht-cta-text">
       👉 Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
     </p>
-    <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
     

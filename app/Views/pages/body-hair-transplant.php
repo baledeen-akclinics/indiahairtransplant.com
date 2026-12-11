@@ -447,7 +447,7 @@
         <p class="iht-cta-text">
           👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
     

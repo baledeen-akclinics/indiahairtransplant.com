@@ -254,7 +254,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Many people often confuse anagen effluvium with telogen effluvium, but these two types of hair loss are medically different. Experts at India Hair Transplant (IHT) explain that the main difference is which stage of the hair growth cycle is affected and how quickly hair shedding starts.
+          Many people often confuse anagen effluvium with <a href="<?= base_url('telogen-effluvium') ?>">telogen effluvium</a>, but these two types of hair loss are medically different. Experts at India Hair Transplant (IHT) explain that the main difference is which stage of the hair growth cycle is affected and how quickly hair shedding starts.
         </p>
 
         <div class="iht-table-wrap" role="region" aria-label="Anagen vs Telogen Effluvium comparison table" tabindex="0">

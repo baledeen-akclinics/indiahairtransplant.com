@@ -15,7 +15,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="<?= base_url() ?>">Home</a>
         <span class="sep">›</span>
-        <a href="<?= base_url('hair-loss/') ?>">Hair Loss</a>
+        <a href="<?= base_url('hair-loss') ?>">Hair Loss</a>
         <span class="sep">›</span>
         <a href="#">Hair &amp; Scalp Conditions</a>
         <span class="sep">›</span>
@@ -523,7 +523,7 @@
       <p class="iht-cta-text">
         👉 Experiencing scalp bumps, itching, or inflamed follicles? Speak with our scalp specialists for a professional evaluation and personalised treatment guidance.
       </p>
-      <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 

@@ -387,7 +387,7 @@
           <li>Technique used (FUE or Bio-FUE)</li>
           <li>Single-hair graft placement requirement</li>
           <li>Donor hair availability</li>
-          <li>Whether moustache restoration is combined with beard transplantation</li>
+          <li>Whether moustache restoration is combined with <a href="<?= base_url('beard-transplant') ?>">beard transplantation</a></li>
         </ul>
 
       </div>
@@ -445,7 +445,7 @@
         <p class="iht-cta-text">
           👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
-        <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
     

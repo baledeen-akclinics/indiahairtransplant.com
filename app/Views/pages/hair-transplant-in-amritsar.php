@@ -315,7 +315,7 @@
           <p class="iht-cta-text">
             👉 From Amritsar, you can plan your consultation at IHT Ludhiana for in-person scalp assessment and graft planning.
           </p>
-          <a href="tel:+918699003797" class="iht-cta-btn">Call +91-86990-03797</a>
+          <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
         </div>
       </section>
 
@@ -429,7 +429,6 @@
                     <div class="iht-acc-a" hidden="">
                       <p>
                         Planned for patients unhappy with prior results such as poor density, unnatural hairline, or low graft survival. Revision requires careful donor reassessment and realistic planning.
-                        <a class="iht-readmore" href="<?= base_url('revision-hair-transplant') ?>" aria-label="Read more about Revision or Repair Hair Transplant">Read More</a>
                       </p>
                     </div>
                   </div>
@@ -556,7 +555,7 @@
                 <td>Rs. 50,000 to Rs. 4,50,000+</td>
               </tr>
               <tr>
-                <td><a href="<?= base_url('hair-transplant-in-mumbai') ?>" title="Hair Transplant in Mumbai">Hair Transplant in Mumbai</a></td>
+                <td>Hair Transplant in Mumbai</td>
                 <td>Rs. 90,000 to Rs. 4,50,000+</td>
               </tr>
               <tr>
@@ -739,7 +738,7 @@
       <p class="iht-cta-text">
         👉 From Amritsar, you can book your consultation at IHT Ludhiana for scalp assessment, graft estimation, and treatment planning.
       </p>
-      <a href="tel:+918699003797" class="iht-cta-btn">Call +91-86990-03797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 
@@ -813,7 +812,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            You can book a consultation by calling or WhatsApping <strong>+91-86990-03797</strong>. Our team will guide you regarding appointment scheduling at IHT Ludhiana and evaluation steps.
+            You can book a consultation by calling <strong><a href="tel:+919780983427">+91 97809 83427</a></strong> or messaging us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a>. Our team will guide you regarding appointment scheduling at IHT Ludhiana and evaluation steps.
           </div>
         </article>
 
