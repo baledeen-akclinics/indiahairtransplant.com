@@ -44,8 +44,8 @@
         
          <p class="cs-text"> For patients planning to undergo a hair transplant in India, one of the first questions is how much the procedure costs. Many want to understand how pricing is calculated, what the treatment cost includes, and why hair transplant prices can vary across clinics. </p>
          <p class="cs-text"> In India, hair transplant cost depends on several factors such as the extent of hair loss, the number of grafts required, the technique used, and the level of medical expertise involved in planning and performing the procedure. </p>
-         <p class="cs-text"> At IHT, a <strong>hair transplant starts from ₹50,000 onwards</strong>. The final cost depends on how many grafts you need and what you expect from the result, and it is confirmed only after a consultation and scalp assessment. Compared to many Western countries, where hair transplant procedures are significantly more expensive due to higher healthcare and operational costs, India offers access to modern techniques and experienced medical care at a comparatively lower cost. </p>
-         <p class="cs-text"> At India Hair Transplant (IHT), <a href="<?= base_url('hair-transplant') ?>">hair transplant procedures</a> are managed by experienced surgeons, with costs planned to balance medical quality and affordability. Each treatment is carefully planned based on individual hair loss patterns and graft requirements, using advanced techniques to deliver natural-looking results, with patient safety and realistic expectations at the centre of every plan. </p>
+         <p class="cs-text"> The average cost of a <strong>hair transplant in India generally ranges from Rs. 60,000 to Rs. 4,50,000 or more</strong>, depending on case complexity and treatment approach. Compared to many Western countries, where hair transplant procedures are significantly more expensive due to higher healthcare and operational costs, India offers access to modern techniques and experienced medical care at a comparatively lower cost. </p>
+         <p class="cs-text"> At India Hair Transplant (IHT), <a href="<?= base_url('hair-transplant') ?>">hair transplant procedures</a> are managed by experienced surgeons, with costs planned to balance medical quality and affordability. Each treatment is carefully planned based on individual hair loss patterns and graft requirements, using advanced techniques to deliver natural-looking results, making hair transplant in India accessible at an affordable cost without compromising safety or outcomes. </p>
 
 
       </div>
@@ -70,32 +70,63 @@
       <div class="cs-content">
 
         <p class="cs-text">
-       In India, hair transplant pricing is commonly calculated based on the total number of grafts required. This means the number of grafts you need is the biggest single factor in your cost. At IHT, the per-graft cost is explained to you after your scalp and donor assessment, together with the technique recommended for your case. The table below shows how graft numbers relate to the number of sittings usually planned. For a quick estimate based on your stage of hair loss, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
+       In India, hair transplant pricing is commonly calculated based on the total number of grafts required. At a reputed clinic, the per-graft hair transplant cost in India typically ranges between Rs. 40 and Rs. 150, depending on medical assessment and the technique used. The table below provides an indicative graft-wise cost range to help patients understand approximate hair transplant pricing in India. For a quick estimate based on your stage of hair loss, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
 
         </p>
 		        <!-- table wrapper for mobile scroll -->
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant graft requirement and sittings" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant graft-wise cost table" tabindex="0">
           <table class="iht-cost-table">
             <thead>
               <tr>
                 <th>Number of Grafts</th>
-                <th>Usual Number of Sittings</th>
+                <th>Cost on Lower Side (Rs.)</th>
+                <th>Cost on Higher Side (Rs.)</th>
+                <th>No. of Sittings</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td>1000–1500 grafts</td><td>1 Sitting</td></tr>
-              <tr><td>1800–2200 grafts</td><td>1 Sitting</td></tr>
-              <tr><td>2200–2800 grafts</td><td>1 Sitting</td></tr>
-              <tr><td>3500–4000 grafts</td><td>2 Sittings</td></tr>
-              <tr><td>4500–5500 grafts</td><td>2 Sittings</td></tr>
-              <tr><td>5500+ grafts</td><td>Decided after the surgeon’s assessment</td></tr>
+              <tr>
+                <td>1000–1500 grafts</td>
+                <td>Rs. 40,000</td>
+                <td>Rs. 1,20,000</td>
+                <td>1 Sitting</td>
+              </tr>
+              <tr>
+                <td>1800–2200 grafts</td>
+                <td>Rs. 60,000</td>
+                <td>Rs. 1,80,000</td>
+                <td>1 Sitting</td>
+              </tr>
+              <tr>
+                <td>2200–2800 grafts</td>
+                <td>Rs. 80,000</td>
+                <td>Rs. 2,20,000</td>
+                <td>1 Sitting</td>
+              </tr>
+              <tr>
+                <td>3500–4000 grafts</td>
+                <td>Rs. 1,30,000</td>
+                <td>Rs. 3,20,000</td>
+                <td>2 Sittings</td>
+              </tr>
+              <tr>
+                <td>4500–5500 grafts</td>
+                <td>Rs. 1,70,000</td>
+                <td>Rs. 4,50,000</td>
+                <td>2 Sittings</td>
+              </tr>
+              <tr>
+                <td>5500+ grafts</td>
+                <td colspan="2">Cost decided after surgeon’s assessment</td>
+                <td>2 Sittings</td>
+              </tr>
             </tbody>
           </table>
         </div>
         <div class="cs-wrap">
          <p class="cs-text"><strong>Disclaimer:</strong></p>
         <ul class="feature-list">
-                <li>Hair transplant at IHT starts from ₹50,000 onwards; a larger graft requirement costs more than the starting price.</li>
+                <li>The graft ranges and costs mentioned above are indicative averages and meant only to help with general budgeting.</li>
                 <li>The exact number of grafts required is determined after a detailed scalp and donor area evaluation.</li>
               </ul>
               
@@ -122,34 +153,44 @@
       <div class="cs-content">
 
         <p class="cs-text">
-      Hair transplant prices can vary between cities because of differences in operating costs, local infrastructure and the availability of specialised medical teams. IHT has clinics in Delhi, Ludhiana and Bangalore, and at each one the cost is worked out the same way: from your graft requirement, technique and treatment plan, confirmed after consultation.
+      The price of Hair transplant in India can also vary across cities due to differences in operational costs, local infrastructure, patient demand, and the availability of specialised medical teams. While treatment principles remain consistent, these regional factors influence overall pricing, as outlined below.
 
         </p>
 		        <!-- table wrapper for mobile scroll -->
-<div class="iht-table-wrap" role="region" aria-label="IHT hair transplant clinics by city" tabindex="0">
+<div class="iht-table-wrap" role="region" aria-label="City-wise hair transplant cost table" tabindex="0">
   <table class="iht-cost-table">
     <thead>
       <tr>
         <th>City</th>
-        <th>IHT clinic</th>
-        <th>Hair transplant cost</th>
+        <th>Cost on Lower Side (Rs.)</th>
+        <th>Cost on Higher Side (Rs.)</th>
       </tr>
     </thead>
     <tbody>
       <tr>
         <td><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a></td>
-        <td>IHT Clinic, Delhi</td>
-        <td>Starts from ₹50,000 onwards; final cost after consultation</td>
+        <td>Rs. 80,000</td>
+        <td>Rs. 4,00,000+</td>
       </tr>
       <tr>
-        <td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></td>
-        <td>IHT Clinics, Sarabha Nagar (Kips Market) and South City</td>
-        <td>Starts from ₹50,000 onwards; final cost after consultation</td>
+        <td>Mumbai</td>
+        <td>Rs. 1,00,000</td>
+        <td>Rs. 4,50,000+</td>
       </tr>
       <tr>
         <td><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a></td>
-        <td>IHT Clinic, Indiranagar</td>
-        <td>Starts from ₹50,000 onwards; final cost after consultation</td>
+        <td>Rs. 80,000</td>
+        <td>Rs. 4,00,000+</td>
+      </tr>
+      <tr>
+        <td>Chandigarh / Tricity</td>
+        <td>Rs. 70,000</td>
+        <td>Rs. 3,50,000+</td>
+      </tr>
+      <tr>
+        <td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></td>
+        <td>Rs. 60,000</td>
+        <td>Rs. 3,00,000+</td>
       </tr>
     </tbody>
   </table>
@@ -275,7 +316,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning before treatment begins.
+         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.
         </p>
         </div>
 </div>
@@ -308,7 +349,55 @@
         </p>
 
         <p class="cs-text">
-          Many patients who live abroad, including in the UK, Australia, Canada and the Middle East, compare these factors before choosing where to have treatment. Whatever the country, the same questions decide the cost: how many grafts you need, which technique is suitable and who performs the procedure.
+          The table below outlines indicative hair transplant cost ranges in India compared to other countries to help you understand how pricing differs internationally.
+        </p>
+
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost comparison table" tabindex="0">
+          <table class="iht-cost-table">
+            <thead>
+              <tr>
+                <th>Country</th>
+                <th>Cost on Lower Side (Rs.)</th>
+                <th>Cost on Higher Side (Rs.)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>India</td>
+                <td>Rs. 60,000</td>
+                <td>Rs. 4,50,000</td>
+              </tr>
+              <tr>
+                <td>USA</td>
+                <td>Rs. 5,00,000</td>
+                <td>Rs. 12,00,000</td>
+              </tr>
+              <tr>
+                <td>UK</td>
+                <td>Rs. 4,50,000</td>
+                <td>Rs. 10,00,000</td>
+              </tr>
+              <tr>
+                <td>Turkey</td>
+                <td>Rs. 2,50,000</td>
+                <td>Rs. 5,50,000</td>
+              </tr>
+              <tr>
+                <td>Australia</td>
+                <td>Rs. 6,00,000</td>
+                <td>Rs. 12,00,000</td>
+              </tr>
+              <tr>
+                <td>Middle East (UAE)</td>
+                <td>Rs. 3,50,000</td>
+                <td>Rs. 8,00,000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="cs-text">
+          <strong>Disclaimer:</strong> Cost ranges are indicative and may vary based on graft requirement, technique used, surgeon involvement, and individual treatment planning. Prices should not be considered fixed or universal.
         </p>
 
       </div>
@@ -351,6 +440,7 @@
                   </button></h3>
                   <div class="iht-acc-a" hidden>
                     <p><strong>Recommended for:</strong> Patients requiring a higher number of grafts with a suitable donor strip area and who are comfortable with a linear donor scar.</p>
+                    <p><strong>Indicative cost range:</strong> Rs. 30–60 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Requires surgical expertise for strip harvesting and wound closure</li>
                       <li>Involves detailed graft dissection under magnification</li>
@@ -367,6 +457,7 @@
                   </button></h3>
                   <div class="iht-acc-a" hidden>
                     <p><strong>Recommended for:</strong> Patients who want minimal visible scarring and quicker recovery without undergoing strip surgery. Learn more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+                    <p><strong>Indicative cost range:</strong> Rs. 40–70 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Each graft is extracted individually, increasing procedure time</li>
                       <li>Requires specialised micro-punch tools and precision equipment</li>
@@ -387,7 +478,8 @@
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button></h3>
                   <div class="iht-acc-a" hidden>
-                    <p><strong>Recommended for:</strong> Patients prioritising graft quality and healing support through biologically supported protocols.</p>
+                    <p><strong>Recommended for:</strong> Patients prioritising graft quality, improved healing, and more predictable long-term outcomes through biologically supported protocols.</p>
+                    <p><strong>Indicative cost range:</strong> Rs. 40–90 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Uses advanced biological graft preservation solutions</li>
                       <li>Enhanced graft handling to reduce stress and damage</li>
@@ -404,6 +496,7 @@
                   </button></h3>
                   <div class="iht-acc-a" hidden>
                     <p><strong>Recommended for:</strong> Patients who prefer discretion and want to avoid visible shaving, especially professionals concerned about appearance during recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
+                    <p><strong>Indicative cost range:</strong> Rs. 60–120 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Performed without shaving, increasing technical difficulty</li>
                       <li>Requires more time and higher surgical precision</li>
@@ -462,6 +555,10 @@
         <p class="about-lead">
           Once these factors are assessed, the overall treatment cost is calculated transparently and discussed with the patient before proceeding.
         </p>
+
+        <p class="about-lead">
+          <strong>At IHT, these factors are evaluated together to assess the treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.</strong>
+        </p>
       </div>
     </div>
   </div>
@@ -505,7 +602,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant at IHT starts from ₹50,000 onwards, and a 3000-graft procedure costs more than the starting price because of the larger number of grafts. The exact cost depends on the technique, donor quality and the area being treated, and is confirmed after a scalp and donor assessment.
+          The cost of a 3000-graft hair transplant in India generally ranges between Rs. 1,80,000 and Rs. 2,80,000. The final cost depends on surgeon involvement, technique used, donor quality, and the area being treated.
         </div>
       </article>
 
@@ -515,7 +612,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          A 5000-graft hair transplant is a large procedure, usually planned across two sittings, so it costs considerably more than IHT's starting price of ₹50,000. The exact cost depends on graft planning, technique, donor safety and the number of sittings, and is confirmed after consultation.
+          The cost of a 5000-graft hair transplant in India usually ranges between Rs. 3,00,000 and Rs. 4,50,000. Pricing depends on graft planning, technique selection, donor safety considerations, and whether the procedure is performed in one or multiple sittings.
         </div>
       </article>
 
@@ -571,7 +668,7 @@
         <p class="fa-row"><strong>Authored by:</strong> IHT Medical Team</p>
         <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
         <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> December 11, 2026</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 2, 2026</p>
       </div>
     </aside>
   
@@ -602,7 +699,7 @@
       },
       "author": { "@type": "Organization", "name": "IHT Medical Team" },
       "reviewedBy": { "@type": "Person", "name": "Dr. Kapil Dua", "url": "https://indiahairtransplant.com/dr-kapil-dua" },
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-02",
       "breadcrumb": { "@id": "https://indiahairtransplant.com/hair-transplant-cost#breadcrumb" }
     },
     {
@@ -629,7 +726,7 @@
           "name": "What is the cost of a 3000-graft hair transplant in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant at IHT starts from ₹50,000 onwards, and a 3000-graft procedure costs more than the starting price because of the larger number of grafts. The exact cost depends on the technique, donor quality and the area being treated, and is confirmed after a scalp and donor assessment."
+            "text": "The cost of a 3000-graft hair transplant in India generally ranges between Rs. 1,80,000 and Rs. 2,80,000. The final cost depends on surgeon involvement, technique used, donor quality, and the area being treated."
           }
         },
         {
@@ -637,7 +734,7 @@
           "name": "What is the cost of a 5000-graft hair transplant in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A 5000-graft hair transplant is a large procedure, usually planned across two sittings, so it costs considerably more than IHT's starting price of ₹50,000. The exact cost depends on graft planning, technique, donor safety and the number of sittings, and is confirmed after consultation."
+            "text": "The cost of a 5000-graft hair transplant in India usually ranges between Rs. 3,00,000 and Rs. 4,50,000. Pricing depends on graft planning, technique selection, donor safety considerations, and whether the procedure is performed in one or multiple sittings."
           }
         },
         {
