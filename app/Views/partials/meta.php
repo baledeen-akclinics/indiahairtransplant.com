@@ -36,8 +36,8 @@ switch ($url) {
         break;
 
     case 'hair-transplant-cost':
-        $metaHtml  = '<title>Hair Transplant Cost in India: Per-Graft Price Guide | IHT</title>';
-        $metaHtml .= '<meta name="description" content="Hair transplant cost in India explained: per-graft pricing, graft count, technique and other factors, and how IHT confirms your cost after a scalp check.">';
+        $metaHtml  = '<title>Hair Transplant Cost in India: Starts from ₹50,000 | IHT</title>';
+        $metaHtml .= '<meta name="description" content="Hair transplant at IHT starts from ₹50,000 onwards. See how graft count, technique and hair loss stage affect cost, and how your final price is confirmed.">';
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-cost" />';
         break;
 
