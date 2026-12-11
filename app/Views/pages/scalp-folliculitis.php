@@ -523,7 +523,7 @@
       <p class="iht-cta-text">
         👉 Experiencing scalp bumps, itching, or inflamed follicles? Speak with our scalp specialists for a professional evaluation and personalised treatment guidance.
       </p>
-      <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 

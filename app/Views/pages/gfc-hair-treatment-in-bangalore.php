@@ -272,7 +272,7 @@
       <p class="iht-cta-text">
         Book a consultation at IHT's Bangalore clinic to find out whether GFC therapy is right for you.
       </p>
-      <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 
@@ -288,11 +288,11 @@
           <h3 class="clinic-title">IHT Clinic, Bangalore (Indiranagar)</h3>
           <div class="clinic-body">
             <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z" fill="currentColor" /></svg></span>149, 10th Cross Rd, Indira Nagar, Indiranagar, Bangalore</p>
-            <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" /></svg></span><a href="tel:+918699003797">+91 86990 03797</a></p>
+            <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" /></svg></span><a href="tel:+919780983427">+91 97809 83427</a></p>
             <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg></span>Mon to Sun: 10:30 AM to 6:30 PM</p>
           </div>
           <footer class="clinic-foot">
-            <a class="btn btn--primary btn--sm" href="tel:+918699003797">Call Now</a>
+            <a class="btn btn--primary btn--sm" href="tel:+919780983427">Call Now</a>
             <a class="btn btn--outline btn--sm" target="_blank" rel="noopener" href="https://maps.app.goo.gl/qgX83P9UfZ3YUXfo9">Get Directions</a>
           </footer>
         </article>
@@ -407,7 +407,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            Yes. Every patient has a scalp and hair assessment before GFC therapy is advised, so please book a consultation in advance by calling +91 86990 03797.
+            Yes. Every patient has a scalp and hair assessment before GFC therapy is advised, so please book a consultation in advance by calling +91 97809 83427.
           </div>
         </article>
       </div>
@@ -480,7 +480,7 @@
       "@type": "MedicalClinic",
       "name": "IHT Clinic, Bangalore (Indiranagar) | GFC Therapy",
       "url": "https://indiahairtransplant.com/gfc-hair-treatment-in-bangalore",
-      "telephone": "+918699003797",
+      "telephone": "+91-9780983427",
       "priceRange": "₹₹",
       "currenciesAccepted": "INR",
       "medicalSpecialty": "Dermatology",
@@ -591,7 +591,7 @@
           "name": "Do I need an appointment for GFC therapy in Bangalore?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every patient has a scalp and hair assessment before GFC therapy is advised, so please book a consultation in advance by calling +91 86990 03797."
+            "text": "Yes. Every patient has a scalp and hair assessment before GFC therapy is advised, so please book a consultation in advance by calling +91 97809 83427."
           }
         }
       ]

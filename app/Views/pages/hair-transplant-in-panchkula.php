@@ -311,7 +311,7 @@
           <p class="iht-cta-text">
             👉 From Panchkula, you can book an appointment for in-person scalp assessment and planning at our Chandigarh centre.
           </p>
-          <a href="tel:+918699003797" class="iht-cta-btn">Call +91-86990-03797</a>
+          <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
         </div>
       </section>
 
@@ -742,7 +742,7 @@
       <p class="iht-cta-text">
         👉 From Panchkula, you can book an appointment for in-person scalp assessment, graft estimation, and technique guidance at our Ludhiana clinic.
       </p>
-      <a href="tel:+918699003797" class="iht-cta-btn">Call +91-86990-03797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 
@@ -825,7 +825,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            You can book a consultation by calling or WhatsApping <strong>+91-86990-03797</strong>. Our team will guide you regarding evaluation steps and appointment scheduling.
+            You can book a consultation by calling <strong><a href="tel:+919780983427">+91 97809 83427</a></strong> or messaging us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a>. Our team will guide you regarding evaluation steps and appointment scheduling.
           </div>
         </article>
 

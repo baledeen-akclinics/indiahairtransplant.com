@@ -91,7 +91,7 @@
       <p class="iht-cta-text">
         👉 Book a consultation with our experienced hair transplant surgeons to discuss your hair loss concerns and available treatment options.
       </p>
-      <a href="tel:08699003797" class="iht-cta-btn">Call 08699003797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
   <section class="celeb-story">
@@ -131,7 +131,7 @@
           </ul>
 
 
-          <a href="tel:08699003797" class="btn-cta">Call 08699003797</a>
+          <a href="tel:+919780983427" class="btn-cta">Call +91 97809 83427</a>
         </div>
 
       </div>

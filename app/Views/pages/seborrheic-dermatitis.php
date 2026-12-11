@@ -402,7 +402,7 @@
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">Flakes, itching or hair fall that will not settle? Book a scalp assessment with the IHT team to find out what is causing it.</p>
-    <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
 

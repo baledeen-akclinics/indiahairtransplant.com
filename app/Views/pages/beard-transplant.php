@@ -361,7 +361,7 @@
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">Considering a fuller beard? Book a consultation with the IHT team to check suitability, donor supply and design.</p>
-    <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
 
