@@ -27,7 +27,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>M-20, GK-I, Near M Block Market, Delhi</p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" />
-                  </svg></span><a href="tel:+918699003797">+91 86990 03797</a></p>
+                  </svg></span><a href="tel:+919780983427">+91 97809 83427</a></p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
@@ -49,7 +49,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>51-E, Sarabha Nagar, Opp Kipps Market. </p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" />
-                  </svg></span><a href="tel:+918699003797">+91 86990 03797</a></p>
+                  </svg></span><a href="tel:+919780983427">+91 97809 83427</a></p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
@@ -71,7 +71,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>60, Canal Rd, South End, Aggar Nagar.</p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" />
-                  </svg></span><a href="tel:+918699003797">+91 86990 03797</a></p>
+                  </svg></span><a href="tel:+919780983427">+91 97809 83427</a></p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>
@@ -93,7 +93,7 @@ $clinicLinkPrefix = in_array($clinicPage, ['prp-hair-treatment', 'gfc-hair-treat
                   </svg></span>149, 10th Cross Rd, Indira Nagar, Indiranagar</p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1.3 1.3 0 0 1 1.3-.3 10.2 10.2 0 0 0 3.3.5 1.3 1.3 0 0 1 1.3 1.3v3.7a1.3 1.3 0 0 1-1.3 1.3A18.7 18.7 0 0 1 3 5.4 1.3 1.3 0 0 1 4.3 4h3.7A1.3 1.3 0 0 1 9.3 5.3c0 1.1.2 2.2.5 3.3.1.4 0 .9-.3 1.3l-2.9 2.9Z" fill="currentColor" />
-                  </svg></span><a href="tel:+918699003797">+91 86990 03797</a></p>
+                  </svg></span><a href="tel:+919780983427">+91 97809 83427</a></p>
               <p class="clinic-row"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">
                     <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" /><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                   </svg></span>Mon–Sun: 10:30 AM – 6:30 PM</p>

@@ -490,7 +490,7 @@
         <p class="iht-cta-text">
           Book a consultation with our experts to understand whether PRP hair treatment is the right option for your hair loss.
         </p>
-        <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+        <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
     </section>
     

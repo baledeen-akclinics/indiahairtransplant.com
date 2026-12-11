@@ -296,7 +296,7 @@
           <p class="iht-cta-text">
             Considering a hair transplant and live in Gurgaon? Book a detailed consultation with our experienced surgical team at IHT’s Delhi clinic.
           </p>
-          <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+          <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
         </div>
       </section>
 
@@ -628,7 +628,7 @@
       <p class="iht-cta-text">
         Schedule a detailed hair transplant consultation and get a personalised scalp and donor assessment at IHT’s Delhi clinic.
       </p>
-      <a href="tel:+918699003797" class="iht-cta-btn">Call +91 86990 03797</a>
+      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
   </section>
 
@@ -721,7 +721,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            You can book a consultation by calling or WhatsApping <strong>+91-86990-03797</strong> to discuss your hair loss concern and available treatment options with our medical team.
+            You can book a consultation by calling <strong><a href="tel:+919780983427">+91 97809 83427</a></strong> or messaging us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a> to discuss your hair loss concern and available treatment options with our medical team.
           </div>
         </article>
 
@@ -818,7 +818,7 @@
           "name": "How do I book a consultation for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can book a consultation by calling or WhatsApping +91-86990-03797 to discuss your hair loss concern and available treatment options with our medical team."
+            "text": "You can book a consultation by calling +91 97809 83427 or messaging us on WhatsApp to discuss your hair loss concern and available treatment options with our medical team."
           }
         }
       ]
