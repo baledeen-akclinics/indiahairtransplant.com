@@ -316,7 +316,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.
+         At IHT, these factors are evaluated together to assess the overall treatment requirement and determine the cost for each patient, ensuring transparent planning before treatment begins.
         </p>
         </div>
 </div>
@@ -478,7 +478,7 @@
                     <span class="iht-acc-ico" aria-hidden="true"></span>
                   </button></h3>
                   <div class="iht-acc-a" hidden>
-                    <p><strong>Recommended for:</strong> Patients prioritising graft quality, improved healing, and more predictable long-term outcomes through biologically supported protocols.</p>
+                    <p><strong>Recommended for:</strong> Patients prioritising graft quality and healing support through biologically supported protocols.</p>
                     <p><strong>Indicative cost range:</strong> Rs. 40–90 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Uses advanced biological graft preservation solutions</li>
@@ -554,10 +554,6 @@
 
         <p class="about-lead">
           Once these factors are assessed, the overall treatment cost is calculated transparently and discussed with the patient before proceeding.
-        </p>
-
-        <p class="about-lead">
-          <strong>At IHT, these factors are evaluated together to assess the treatment requirement and determine the cost for each patient, ensuring transparent planning and safe, predictable outcomes.</strong>
         </p>
       </div>
     </div>
@@ -668,7 +664,7 @@
         <p class="fa-row"><strong>Authored by:</strong> IHT Medical Team</p>
         <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
         <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> December 2, 2026</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 11, 2026</p>
       </div>
     </aside>
   
@@ -699,7 +695,7 @@
       },
       "author": { "@type": "Organization", "name": "IHT Medical Team" },
       "reviewedBy": { "@type": "Person", "name": "Dr. Kapil Dua", "url": "https://indiahairtransplant.com/dr-kapil-dua" },
-      "dateModified": "2026-12-02",
+      "dateModified": "2026-12-11",
       "breadcrumb": { "@id": "https://indiahairtransplant.com/hair-transplant-cost#breadcrumb" }
     },
     {
