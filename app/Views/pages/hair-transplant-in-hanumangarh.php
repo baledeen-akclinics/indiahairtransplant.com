@@ -471,7 +471,7 @@
         <div class="cs-content">
 
           <p class="cs-text">
-            The hair transplant cost in Hanumangarh varies mainly because graft requirement is not the same for every patient. The stage of hair loss, the area to be covered, donor density, hair thickness, and the technique used (such as FUE or Bio-FUE) influence the final estimate. Many patients see an overall range between Rs. 45,000 to Rs. 4,50,000, but an accurate quotation is only possible after scalp examination and donor mapping.
+            The hair transplant cost in Hanumangarh varies mainly because graft requirement is not the same for every patient. The stage of hair loss, the area to be covered, donor density, hair thickness, and the technique used (such as FUE or Bio-FUE) influence the final estimate. Many patients see an overall range between Rs. 50,000 to Rs. 4,50,000, but an accurate quotation is only possible after scalp examination and donor mapping.
           </p>
 
           <p class="cs-text">
@@ -498,7 +498,7 @@
               <tbody>
                 <tr>
                   <td>1000 to 1500 grafts</td>
-                  <td>Rs. 40,000 to Rs. 1,20,000</td>
+                  <td>Rs. 50,000 to Rs. 1,20,000</td>
                   <td>1 Sitting</td>
                 </tr>
                 <tr>
@@ -805,7 +805,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            Cost is based on graft requirement, donor capacity, technique used, and case complexity. Many patients see ranges between Rs. 45,000 to Rs. 4,50,000, but accurate estimation needs scalp and donor evaluation.
+            Cost is based on graft requirement, donor capacity, technique used, and case complexity. Many patients see ranges between Rs. 50,000 to Rs. 4,50,000, but accurate estimation needs scalp and donor evaluation.
           </div>
         </article>
 
@@ -890,7 +890,7 @@
           "name": "What is the typical hair transplant cost range for my case?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cost is based on graft requirement, donor capacity, technique used, and case complexity. Many patients see ranges between Rs. 45,000 to Rs. 4,50,000, but accurate estimation needs scalp and donor evaluation."
+            "text": "Cost is based on graft requirement, donor capacity, technique used, and case complexity. Many patients see ranges between Rs. 50,000 to Rs. 4,50,000, but accurate estimation needs scalp and donor evaluation."
           }
         },
         {

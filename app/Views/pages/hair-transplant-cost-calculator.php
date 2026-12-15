@@ -857,14 +857,14 @@ window.hcc2Calc = function(){
   var tm = techMult[selTech]||1.0;
   var bMin = (selTech==='fut')?d.futMin:d.fueMin;
   var bMax = (selTech==='fut')?d.futMax:d.fueMax;
-  var fMin = Math.round(bMin*cm*tm/1000)*1000;
-  var fMax = Math.round(bMax*cm*tm/1000)*1000;
+  var fMin = Math.max(50000, Math.round(bMin*cm*tm/1000)*1000);
+  var fMax = Math.max(fMin, Math.round(bMax*cm*tm/1000)*1000);
 
   document.getElementById('hcc2RPill').innerHTML   = stageLabel[selStage];
   document.getElementById('hcc2RTitle').innerHTML  = techLabel[selTech]+' in '+cityLabel[selCity]+' &ndash; estimated cost range';
   document.getElementById('hcc2RGrafts').innerHTML = d.grafts;
   document.getElementById('hcc2RSessions').innerHTML = d.sessions;
-  document.getElementById('hcc2RCost').innerHTML   = (selStage==='unknown') ? 'Needs assessment' : fmtRs(fMin)+' &ndash; '+fmtRs(fMax);
+  document.getElementById('hcc2RCost').innerHTML   = (selStage==='unknown') ? 'Needs assessment' : (fMax>fMin ? fmtRs(fMin)+' &ndash; '+fmtRs(fMax) : 'From '+fmtRs(fMin));
   document.getElementById('hcc2RNote').innerHTML   = '<strong>Based on:</strong> '+stageLabel[selStage]+' hair loss, '+techLabel[selTech]+' technique, '+cityLabel[selCity]+' clinic.'+(selStage==='unknown'?' Use our <a href="<?= base_url('hair-loss-assessment') ?>" style="color:#b45309;font-weight:700">hair loss assessment tool</a> to identify your grade first.':' This estimate is refined after a surgeon evaluates your scalp in person.');
 
   var panel = document.getElementById('hcc2Result');

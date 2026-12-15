@@ -568,7 +568,7 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Stage 1 &ndash; 2</td><td>800 &ndash; 1,200 grafts</td><td>1 Session</td><td>Rs. 40,000 &ndash; Rs. 1,00,000</td></tr>
+            <tr><td>Stage 1 &ndash; 2</td><td>800 &ndash; 1,200 grafts</td><td>1 Session</td><td>Rs. 50,000 &ndash; Rs. 1,00,000</td></tr>
             <tr><td>Stage 3</td><td>1,200 &ndash; 2,000 grafts</td><td>1 Session</td><td>Rs. 55,000 &ndash; Rs. 1,60,000</td></tr>
             <tr><td>Stage 4</td><td>2,000 &ndash; 3,000 grafts</td><td>1 Session</td><td>Rs. 80,000 &ndash; Rs. 2,20,000</td></tr>
             <tr><td>Stage 5</td><td>2,800 &ndash; 3,500 grafts</td><td>1&ndash;2 Sessions</td><td>Rs. 1,10,000 &ndash; Rs. 2,80,000</td></tr>
