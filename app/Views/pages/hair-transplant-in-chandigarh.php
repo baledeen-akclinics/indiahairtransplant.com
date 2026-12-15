@@ -427,8 +427,29 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your procedure is performed by IHT's experienced hair transplant surgeons, with care led by <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>, ABHRS Diplomate and Past President of the International Society of Hair Restoration Surgery (ISHRS), together with Dr Aman Dua, Chief Dermatologist and Past President of AHRS India.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, with care led by two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Chandigarh.
         </p>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon</h3>
+            <p>ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of the Association of Hair Restoration Surgeons of India (AHRS India); Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</p>
+          </li>
+          <li>
+            <h3>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon</h3>
+            <p>MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025. Brings a dermatologist's approach to diagnosing the cause of hair loss and planning medical care alongside surgery.</p>
+          </li>
+        </ul>
+        <p class="cs-text">
+          Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
+        </p>
+        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
+        <ul class="feature-list">
+          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
+          <li>Your hairline is designed to suit your face, age and future hair loss</li>
+          <li>Your donor area is protected, with grafts planned for the long term</li>
+          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
+          <li>Your progress is reviewed at set points over the first 12 months</li>
+        </ul>
 
       </div>
     </div>
