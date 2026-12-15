@@ -247,7 +247,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
           <li>Clinical practices aligned with internationally followed guidelines</li>
           <li>Uniform medical standards maintained across all IHT centres</li>
           <li>Minimized graft out-of-body time to protect graft viability</li>
-          <li>20+ years of combined surgical experience with 10,000+ Happy Patients</li>
+          <li>Doctors with 20+ years of surgical experience and 10,000+ happy patients</li>
         </ul>
         
            <p class="cs-text">At IHT, successful hair restoration is built on medical planning, surgical discipline, and consistent long-term follow-up, ensuring patient safety and predictable outcomes.</p>
@@ -398,7 +398,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
             <tbody>
               <tr>
                 <td>1000–1500 grafts</td>
-                <td>Rs. 40,000</td>
+                <td>Rs. 50,000</td>
                 <td>Rs. 1,20,000</td>
                 <td>1 Sitting</td>
               </tr>

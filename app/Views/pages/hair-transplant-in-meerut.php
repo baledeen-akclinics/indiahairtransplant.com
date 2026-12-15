@@ -1,37 +1,98 @@
 <?= $this->extend('layouts/app') ?>
+
+<?= $this->section('styles') ?>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}</style>
+<?= $this->endSection() ?>
+
 <?= $this->section('content') ?>
 
-<!-- Page scope wrapper (needed for .iht-about CSS) -->
 <div class="iht-about">
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-  <!-- ============ BANNER ============ -->
-  <section class="page-hero" role="banner" aria-label="Hair Transplant in Meerut Banner">
-    <div class="container wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="<?= base_url() ?>">Home</a>
-        <span class="sep">›</span>
+<section class="page-hero" role="banner" aria-label="Hair Transplant Cost in Meerut banner">
+  <div class="container wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="<?= base_url() ?>">Home</a>
+      <span class="sep">›</span>
+      <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
+      <span class="sep">›</span>
+      <span aria-current="page">Hair Transplant Cost in Meerut</span>
+    </nav>
 
-        <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
-        <span class="sep">›</span>
+    <h1 class="page-title">Hair Transplant Cost in Meerut</h1>
+    <p class="page-sub">Transparent graft-based pricing, no-cost EMI and expert surgical care for patients from Meerut, Modinagar and nearby towns in western Uttar Pradesh.</p>
+    <?= $this->include('partials/hero-consult-cta') ?>
+  </div>
+</section>
 
-        <span aria-current="page">Hair Transplant in Meerut</span>
-      </nav>
-
-      <h1 class="page-title">Hair Transplant in Meerut</h1>
-      <p class="page-sub">
-        Planning a hair transplant in Meerut? Choose a clinic where grafts are calculated medically, donor safety is prioritised, and results are designed to look natural and long lasting.
-      </p>
-      <?= $this->include('partials/hero-consult-cta') ?>
+<section class="internal-grey">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text">
+          <strong>Quick answer:</strong> For patients from Meerut, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Meerut patients plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, about two hours away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+        </p>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ MEDIA INTRO (image + text) ============ -->
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Meerut Patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
+
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant in Meerut and Nearby Options</h2>
+    <h2 class="results-title">Hair Transplant for Meerut Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -43,19 +104,10 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Meerut is a major city in western Uttar Pradesh with a large working population and many young adults dealing with early hair thinning, receding hairlines, and crown hair loss. As hair fall becomes more noticeable in photos, at work, or during daily styling, people often begin searching for a reliable hair transplant clinic in Meerut to find a long-term solution.
+          Meerut, often called the Sports City of India, is one of the country's largest producers of sports goods and musical instruments, and the starting point of the 1857 uprising. It is also an education hub for western Uttar Pradesh, and the Namo Bharat rapid rail now links it to Delhi in under an hour.
         </p>
-
         <p class="cs-text">
-          In Meerut, patients usually look for a clinic that can first check their hair loss pattern, donor area strength, and scalp condition before suggesting surgery. However, in many cases, advanced hair transplant planning and high-volume surgical infrastructure may be limited within the city. That is why some patients compare local options with nearby centres in Delhi NCR, where dedicated hair transplant teams and structured evaluation setups are more commonly available.
-        </p>
-
-        <p class="cs-text">
-          India Hair Transplant (IHT) was founded by Dr. Kapil Dua and Dr. Aman Dua. At IHT, the procedure is performed with direct involvement of experienced doctors, with a focus on safe graft handling, planned hairline design, and donor area protection. The clinic also offers its proprietary technique, Bio-FUE, used for cases where refined graft extraction and consistent graft handling are required for natural-looking outcomes.
-        </p>
-
-        <p class="cs-text">
-          Patients from Meerut often visit our Delhi centre for consultation and treatment planning. If you are considering a hair transplant in Meerut, the best first step is a detailed consultation to understand your suitability, estimated graft requirement, technique options, expected recovery, and a realistic cost range based on your scalp findings.
+          That fast link to Delhi means Meerut patients can attend consultations and the procedure without a long journey. The sections below cover what your hair transplant is likely to cost and how to compare quotes. Patients from Meerut, like those from <a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a>, usually plan treatment at IHT's Delhi clinic.
         </p>
 
       </div>
@@ -64,384 +116,86 @@
   </div>
 </section>
 
+<section class="internal-grey iht-video-sec">
+  <div class="container">
 
-  <section class="results-section" id="results" aria-labelledby="resultsHeading">
-    <div class="container">
-      <h2 id="resultsHeading" class="results-title">Hair Transplant Results Delivered at IHT</h2>
+    <h2 class="results-title">Watch Before You Plan Your Hair Transplant from Meerut</h2>
 
-      <div class="results-divider" aria-hidden="true">
-        <span class="line"></span>
-        <span class="cross" role="img" aria-label="decorative cross">✚</span>
-        <span class="line"></span>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-img iht-video-col">
+        <div class="iht-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/5K1X0u7g-GM?rel=0" title="5 Red Flags Before Choosing a Hair Transplant Clinic | Surgeon, Cost and Safety" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       </div>
 
-      <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before &amp; After Hair Transplant Results for IHT Patients from Meerut">
-        <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
-        <div class="rc-track" id="rcTrack" aria-live="polite">
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT patient 1">
-            </div>
-          </figure>
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT patient 2">
-            </div>
-          </figure>
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT patient 3">
-            </div>
-          </figure>
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT patient 4">
-            </div>
-          </figure>
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT patient 5">
-            </div>
-          </figure>
-          <figure class="rc-slide">
-            <div class="rc-card">
-              <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT patient 6">
-            </div>
-          </figure>
-        </div>
-        <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
-      </div>
-      <p class="results-text">
-        These results reflect careful graft planning, safe graft handling, and realistic density design based on individual scalp and donor findings. Real patient reviews and testimonials help new patients understand timelines, recovery expectations, and the gradual nature of hair transplant results.
-      </p>
-      <div class="results-cta">
-        <a class="results-button" href="#results">See More Results</a>
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Choosing the clinic matters as much as choosing the procedure. In this AK Clinics video, <strong>5 Red Flags Before Choosing a Hair Transplant Clinic</strong>, you will see what to check about the surgeon, the cost and patient safety before you book.
+        </p>
+        <ul class="feature-list">
+          <li>What to check about the surgeon</li>
+          <li>What to check about the cost</li>
+          <li>What to check about patient safety</li>
+        </ul>
+        <p class="cs-text">
+          Watch it before your consultation, then bring your questions to IHT's team from Meerut.
+        </p>
+
       </div>
     </div>
-  </section>
 
+  </div>
+</section>
 
+<section class="internal-white">
+  <div class="container">
 
-  <section class="internal-grey">
-    <div class="container">
+    <h2 class="results-title">How Many Grafts Will You Need?</h2>
 
-      <h2 class="results-title">What is a Hair Transplant?</h2>
-
-      <div class="results-divider" aria-hidden="true">
-        <span class="line"></span>
-        <span class="cross">✚</span>
-        <span class="line"></span>
-      </div>
-
-      <div class="cs-wrap">
-        <div class="cs-content">
-
-          <p class="cs-text">
-            A hair transplant is a surgical procedure in which healthy hair follicles, usually taken from the back or sides of the scalp, are moved to areas affected by thinning or baldness using precise surgical techniques. Since donor hair is naturally resistant to hair loss, these follicles can continue to grow after transplantation, making the procedure a long-term option for suitable candidates.
-          </p>
-
-          <p class="cs-text">
-            Hair transplantation is a medical procedure where outcomes depend on accurate assessment, careful planning, and precise execution. A reliable clinic evaluates donor capacity, designs a realistic hairline, and follows safe graft handling protocols to support stable growth and natural-looking coverage.
-          </p>
-
-        </div>
-      </div>
-
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
     </div>
-  </section>
 
-  <section class="internal-white">
-    <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
 
-      <h2 class="results-title">Who Is the Right Candidate for a Hair Transplant?</h2>
-      <div class="results-divider" aria-hidden="true">
-        <span class="line"></span><span class="cross">✚</span><span class="line"></span>
-      </div>
-
-      <div class="cs-wrap">
-        <div class="cs-content">
-
-          <p class="cs-text">
-            Not every person with hair fall is a suitable candidate for a hair transplant. That is why a detailed medical evaluation is essential before planning surgery. During consultation, your hair loss pattern, donor area strength, scalp condition, and long-term progression risk are assessed to decide whether surgery is the right option and what coverage can be achieved realistically.
-          </p>
-
-          <!-- Accordion -->
-          <div class="iht-acc" data-accordion="multi">
-            <div class="iht-acc-shell">
-
-              <div class="iht-acc-cols">
-
-                <!-- LEFT COLUMN -->
-                <div class="iht-acc-col">
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Hair Loss Patterns</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <ul>
-                        <li>Male or female pattern hair loss</li>
-                        <li>Receding hairline, temple recession, or crown thinning</li>
-                        <li>Relatively stable progression (not sudden or patchy shedding without diagnosis)</li>
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Density &amp; Restoration Needs</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <ul>
-                        <li>Scalp density improvement for hairline, temples, or crown</li>
-                        <li>Hair loss due to scars, injury, burns, or previous surgery (after medical evaluation)</li>
-                        <li>Beard, moustache, or eyebrow restoration in selected cases</li>
-                      </ul>
-                    </div>
-                  </div>
-
-                </div>
-
-                <!-- RIGHT COLUMN -->
-                <div class="iht-acc-col">
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Donor Area &amp; Medical Suitability</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <ul>
-                        <li>A stable and adequately dense donor area for safe graft extraction</li>
-                        <li>Medical fitness for a minor surgical procedure</li>
-                        <li>No active scalp infection or untreated condition affecting healing</li>
-                        <li>Realistic expectations about coverage and density</li>
-                      </ul>
-                      <p>
-                        Final suitability can only be decided after an in-person evaluation and scalp analysis by a qualified medical team.
-                      </p>
-                    </div>
-                  </div>
-
-                </div>
-
-              </div><!-- /.iht-acc-cols -->
-            </div><!-- /.iht-acc-shell -->
-          </div><!-- /.iht-acc -->
-
+        <p class="cs-text">
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Norwood stage</th><th>Typical area treated</th><th>Estimated total grafts</th></tr></thead>
+            <tbody>
+                <tr><td>Stage 2A to 3</td><td>Hairline and temples</td><td>1,400 to 2,400</td></tr>
+                <tr><td>Stage 3 vertex</td><td>Hairline and crown</td><td>1,800 to 3,200</td></tr>
+                <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
+                <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
+                <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
+                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>3,200 to 6,400</td></tr>
+            </tbody>
+          </table>
         </div>
-      </div>
+        <p class="cs-text">
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
+        </p>
 
+      </div>
     </div>
-  </section>
 
-  <section class="results-section videos" id="videos">
-    <div class="container">
-      <h2 class="results-title">Hair Transplant Videos by the IHT Team</h2>
-
-      <div class="results-divider" aria-hidden="true">
-        <span class="line"></span>
-        <span class="cross" role="img" aria-label="decorative cross">✚</span>
-        <span class="line"></span>
-      </div>
-
-      <div class="results-carousel" id="videosCarousel" role="region" aria-roledescription="carousel" aria-label="Hair Transplant Videos Meerut">
-        <button class="rc-arrow rc-prev" aria-label="Previous videos" type="button">‹</button>
-
-        <div class="rc-track" id="videosTrack" aria-live="polite">
-          <figure class="rc-slide">
-            <a class="yt-card" href="https://www.youtube.com/watch?v=THKeJ2Z2YyE" data-yid="THKeJ2Z2YyE" aria-label="Play hair transplant myths video">
-              <img loading="lazy" class="yt-thumb" src="<?= base_url('assets/images/hair-transplant-myths-and-facts.jpg') ?>" alt="Hair transplant myths and facts video by IHT team">
-              <span class="yt-play" aria-hidden="true">
-                <svg viewBox="0 0 68 48" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M66.52 7.85a8 8 0 0 0-5.64-5.65C56.1 1 34 1 34 1s-22.1 0-26.88 1.2A8 8 0 0 0 1.48 7.85 83.4 83.4 0 0 0 .28 24a83.4 83.4 0 0 0 1.2 16.15 8 8 0 0 0 5.64 5.65C12.9 47 34 47 34 47s22.1 0 26.88-1.2a8 8 0 0 0 5.64-5.65A83.4 83.4 0 0 0 67.72 24a83.4 83.4 0 0 0-1.2-16.15Z" fill="#212121" opacity=".25"></path>
-                  <path d="M45 24 27 14v20z" fill="#fff"></path>
-                </svg>
-              </span>
-            </a>
-          </figure>
-
-          <figure class="rc-slide">
-            <a class="yt-card" href="https://www.youtube.com/watch?v=Dhm6LF1fYLQ" data-yid="Dhm6LF1fYLQ" aria-label="Play hair transplant podcast video">
-              <img loading="lazy" class="yt-thumb" src="<?= base_url('assets/images/hair-transplant-pod-cast-with-anmol-kawtra.jpg') ?>" alt="Hair transplant podcast video by IHT team">
-              <span class="yt-play" aria-hidden="true">
-                <svg viewBox="0 0 68 48" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M66.52 7.85a8 8 0 0 0-5.64-5.65C56.1 1 34 1 34 1s-22.1 0-26.88 1.2A8 8 0 0 0 1.48 7.85 83.4 83.4 0 0 0 .28 24a83.4 83.4 0 0 0 1.2 16.15 8 8 0 0 0 5.64 5.65C12.9 47 34 47 34 47s22.1 0 26.88-1.2a8 8 0 0 0 5.64-5.65A83.4 83.4 0 0 0 67.72 24a83.4 83.4 0 0 0-1.2-16.15Z" fill="#212121" opacity=".25"></path>
-                  <path d="M45 24 27 14v20z" fill="#fff"></path>
-                </svg>
-              </span>
-            </a>
-          </figure>
-
-          <figure class="rc-slide">
-            <a class="yt-card" href="https://www.youtube.com/watch?v=-ZNV5WBHXrI" data-yid="-ZNV5WBHXrI" aria-label="Play video about drinking after hair transplant">
-              <img loading="lazy" class="yt-thumb" src="<?= base_url('assets/images/drink-after-hair-transplant.jpg') ?>" alt="Can you drink alcohol after a hair transplant video by IHT team">
-              <span class="yt-play" aria-hidden="true">
-                <svg viewBox="0 0 68 48" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M66.52 7.85a8 8 0 0 0-5.64-5.65C56.1 1 34 1 34 1s-22.1 0-26.88 1.2A8 8 0 0 0 1.48 7.85 83.4 83.4 0 0 0 .28 24a83.4 83.4 0 0 0 1.2 16.15 8 8 0 0 0 5.64 5.65C12.9 47 34 47 34 47s22.1 0 26.88-1.2a8 8 0 0 0 5.64-5.65A83.4 83.4 0 0 0 67.72 24a83.4 83.4 0 0 0-1.2-16.15Z" fill="#212121" opacity=".25"></path>
-                  <path d="M45 24 27 14v20z" fill="#fff"></path>
-                </svg>
-              </span>
-            </a>
-          </figure>
-
-          <figure class="rc-slide">
-            <a class="yt-card" href="https://www.youtube.com/watch?v=oTBzoRLjaZ4" data-yid="oTBzoRLjaZ4" aria-label="Play beard hair transplant video">
-              <img loading="lazy" class="yt-thumb" src="<?= base_url('assets/images/beard-hair-transplant.jpg') ?>" alt="Beard hair transplant video by IHT team">
-              <span class="yt-play" aria-hidden="true">
-                <svg viewBox="0 0 68 48" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M66.52 7.85a8 8 0 0 0-5.64-5.65C56.1 1 34 1 34 1s-22.1 0-26.88 1.2A8 8 0 0 0 1.48 7.85 83.4 83.4 0 0 0 .28 24a83.4 83.4 0 0 0 1.2 16.15 8 8 0 0 0 5.64 5.65C12.9 47 34 47 34 47s22.1 0 26.88-1.2a8 8 0 0 0 5.64-5.65A83.4 83.4 0 0 0 67.72 24a83.4 83.4 0 0 0-1.2-16.15Z" fill="#212121" opacity=".25"></path>
-                  <path d="M45 24 27 14v20z" fill="#fff"></path>
-                </svg>
-              </span>
-            </a>
-          </figure>
-        </div>
-
-        <button class="rc-arrow rc-next" aria-label="Next videos" type="button">›</button>
-      </div>
-
-      <section class="iht-cta-strip">
-        <div class="container iht-cta-wrap">
-          <p class="iht-cta-text">
-            👉 From Meerut, you can book an appointment for in-person scalp assessment and planning at our Delhi centre.
-          </p>
-          <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
-        </div>
-      </section>
-
-    </div>
-  </section>
-
+  </div>
+</section>
 
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Services Available at IHT</h2>
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span><span class="cross">✚</span><span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Hair transplant requirements can vary based on hair loss pattern, donor capacity, and the area that needs coverage. At IHT, the treatment plan is decided after evaluation, with a focus on donor safety, proper graft handling, and natural-looking design.
-        </p>
-
-        <p class="cs-text">
-          Common hair transplant procedures offered include:
-        </p>
-
-        <!-- Accordion -->
-        <div class="iht-acc" data-accordion="multi">
-          <div class="iht-acc-shell">
-            <div class="iht-acc-cols">
-
-              <!-- LEFT COLUMN -->
-              <div class="iht-acc-col">
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Male Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Planned for men with pattern hair loss affecting the hairline, temples, or crown. The goal is a natural hairline and balanced density based on donor availability.
-                      <a class="iht-readmore" href="<?= base_url('male-hair-transplant') ?>" aria-label="Read more about Male Hair Transplant">Read More</a>
-                    </p>
-                  </div>
-                </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Female Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Considered for women with diffuse thinning or reduced volume after evaluation. Grafts are placed carefully between existing hair strands to reduce risk to native hair.
-                      <a class="iht-readmore" href="<?= base_url('female-hair-transplant') ?>" aria-label="Read more about Female Hair Transplant">Read More</a>
-                    </p>
-                  </div>
-                </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Body Hair Transplant (BHT)</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Used in selected cases where scalp donor hair is limited. Beard or body hair may be considered after assessing texture and compatibility.
-                      <a class="iht-readmore" href="<?= base_url('body-hair-transplant') ?>" aria-label="Read more about Body Hair Transplant">Read More</a>
-                    </p>
-                  </div>
-                </div>
-
-              </div>
-
-              <!-- RIGHT COLUMN -->
-              <div class="iht-acc-col">
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Beard &amp; Moustache Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Considered for patchy beard growth, scars, or asymmetry. Correct graft direction is important for a natural beard appearance.
-                      <a class="iht-readmore" href="<?= base_url('beard-transplant') ?>" aria-label="Read more about Beard and Moustache Hair Transplant">Read More</a>
-                    </p>
-                  </div>
-                </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Eyebrow Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      A precision-focused procedure to restore or enhance eyebrow density, planned for symmetry and natural direction.
-                      <a class="iht-readmore" href="<?= base_url('eyebrow-hair-transplant') ?>" aria-label="Read more about Eyebrow Hair Transplant">Read More</a>
-                    </p>
-                  </div>
-                </div>
-
-                <div class="iht-acc-item">
-                  <button class="iht-acc-q" type="button" aria-expanded="false">
-                    <span class="iht-acc-title">Revision / Repair Hair Transplant</span>
-                    <span class="iht-acc-ico" aria-hidden="true"></span>
-                  </button>
-                  <div class="iht-acc-a" hidden="">
-                    <p>
-                      Planned for patients unhappy with prior results such as poor density, unnatural hairline, or low graft survival. Revision requires careful donor reassessment and realistic planning.
-                    </p>
-                  </div>
-                </div>
-
-              </div>
-
-            </div><!-- /.iht-acc-cols -->
-          </div><!-- /.iht-acc-shell -->
-        </div><!-- /.iht-acc -->
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Meerut: What You Should Expect</h2>
+    <h2 class="results-title">How Much Will Your Hair Transplant Cost? Worked Examples</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -453,61 +207,163 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          If you are researching the hair transplant cost in Meerut, the overall expense generally ranges between Rs. 50,000 to Rs. 4,20,000 depending on the stage of hair loss, number of grafts required, technique selected such as FUE or advanced Bio-FUE, and overall surgical planning. Every scalp is different, which is why cost cannot be decided without proper graft calculation and donor area evaluation.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges; your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
         </p>
+        <div class="iht-table-wrap" role="region" aria-label="Worked hair transplant cost examples for Meerut patients" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Typical situation</th><th>Likely grafts</th><th>FUE (₹40 to ₹70)</th><th>Bio-FUE™ (₹40 to ₹90)</th><th>Sessions</th></tr></thead>
+            <tbody>
+                <tr><td>Receding hairline and temples (Norwood 3)</td><td>About 2,000</td><td>₹80,000 to ₹1,40,000</td><td>₹80,000 to ₹1,80,000</td><td>1</td></tr>
+                <tr><td>Front and mid-scalp thinning (Norwood 4)</td><td>About 2,800</td><td>₹1,12,000 to ₹1,96,000</td><td>₹1,12,000 to ₹2,52,000</td><td>1</td></tr>
+                <tr><td>Front, mid-scalp and crown (Norwood 5)</td><td>About 3,500</td><td>₹1,40,000 to ₹2,45,000</td><td>₹1,40,000 to ₹3,15,000</td><td>Usually 2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="iht-table-wrap" role="region" aria-label="Indicative cost by number of grafts" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
+            <tbody>
+                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
+                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
+                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
+                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
+                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
+                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Travel from Meerut adds little to the cost: the Namo Bharat rapid rail reaches Delhi in under an hour. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains the pricing model in more detail.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Per-Graft Price or Package? How to Compare Quotes Fairly</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Meerut commonly travel for advanced procedures where surgical precision, natural hairline design, and long-term donor preservation are prioritised over low-cost packages. The final cost is primarily determined by:
+          Quotes across Meerut and Delhi often arrive in different formats. Some clinics quote per graft, others quote a package or a per-session price, which makes quotes hard to compare. The simplest fix is to convert every quote into the same three numbers: the graft count, the rate per graft and what is included.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="What a complete hair transplant quote should state" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>A complete quote states</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>The planned graft count, in writing</td><td>A package price without a graft count cannot be compared with anything</td></tr>
+                <tr><td>The rate per graft and the technique</td><td>FUE, Bio-FUE™ and unshaven FUE are priced differently</td></tr>
+                <tr><td>Surgeon's fees, operation theatre charges and medication</td><td>A low headline figure can leave these out</td></tr>
+                <tr><td>Who performs each surgical step</td><td>The person extracting and placing grafts affects how many survive</td></tr>
+                <tr><td>Follow-up reviews over the first year</td><td>Results take 9 to 12 months, so follow-up is part of the treatment</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          A very low rate per graft is not always better value. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed.
         </p>
 
-        <ul class="cs-text">
-          <li>Norwood stage or grade of baldness</li>
-          <li>Total area requiring coverage</li>
-          <li>Donor density and scalp flexibility</li>
-          <li>Technique used such as Standard FUE or Bio-FUE</li>
-          <li>Whether single or multi-session planning is required</li>
-        </ul>
+      </div>
+    </div>
 
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant graft-wise cost table Meerut" tabindex="0">
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Recovery Timeline</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
-            <thead>
-              <tr>
-                <th>Number of Grafts</th>
-                <th>Estimated Cost Rs.</th>
-                <th>No. of Sittings</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-              <tr>
-                <td>1000 to 1500 grafts</td>
-                <td>Rs. 40,000 to Rs. 1,20,000</td>
-                <td>1 Sitting</td>
-              </tr>
-              <tr>
-                <td>1800 to 2200 grafts</td>
-                <td>Rs. 60,000 to Rs. 1,80,000</td>
-                <td>1 Sitting</td>
-              </tr>
-              <tr>
-                <td>2200 to 2800 grafts</td>
-                <td>Rs. 80,000 to Rs. 2,20,000</td>
-                <td>1 Sitting</td>
-              </tr>
-              <tr>
-                <td>3500 to 4000 grafts</td>
-                <td>Rs. 1,30,000 to Rs. 3,20,000</td>
-                <td>1 to 2 Sittings</td>
-              </tr>
-              <tr>
-                <td>4500 to 5500 grafts</td>
-                <td>Rs. 1,70,000 to Rs. 4,50,000</td>
-                <td>2 Sittings</td>
-              </tr>
-              <tr>
-                <td>5500 plus grafts</td>
-                <td>Final cost decided after detailed medical evaluation</td>
-                <td>2 Sittings</td>
-              </tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
+                <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
+                <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
+                <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Getting from Meerut to IHT Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The Namo Bharat rapid rail runs from Meerut to Sarai Kale Khan in Delhi in under an hour, and from there IHT's clinic at M-20, Greater Kailash-I, near M Block Market, is a short drive. By road, the journey from Meerut usually takes around one and a half to two hours. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Meerut to Delhi" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>Namo Bharat rapid rail</td><td>Under 1 hour to Sarai Kale Khan</td><td>Then a short drive to Greater Kailash-I</td></tr>
+                <tr><td>Car or taxi</td><td>Around 1.5 to 2 hours</td><td>Most comfortable on procedure day</td></tr>
             </tbody>
           </table>
         </div>
@@ -515,76 +371,13 @@
       </div>
     </div>
 
-    <div class="cs-content">
-
-      <p class="cs-text">
-        While comparing hair transplant clinics in Meerut, it is important to look beyond just the per graft price. Lower pricing may not always reflect surgical involvement, long-term donor planning, or technique quality. A proper consultation confirms realistic graft requirement and helps avoid overharvesting or unnatural density.
-      </p>
-
-      <p class="cs-text">
-        Below is a general city wise comparison to help patients from Meerut understand how pricing varies across major Indian cities where advanced hair transplant centres operate.
-      </p>
-
-      <div class="iht-table-wrap" role="region" aria-label="City wise hair transplant cost comparison table excluding Meerut" tabindex="0">
-        <table class="iht-cost-table">
-          <thead>
-            <tr>
-              <th>City</th>
-              <th>Estimated Cost Range Rs.</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>
-                <a href="<?= base_url('hair-transplant-in-delhi') ?>" title="Hair Transplant in Delhi">Hair Transplant in Delhi</a>
-              </td>
-              <td>Rs. 60,000 to Rs. 4,50,000+</td>
-            </tr>
-            <tr>
-              <td>
-                Hair Transplant in Mumbai
-              </td>
-              <td>Rs. 90,000 to Rs. 4,50,000+</td>
-            </tr>
-            <tr>
-              <td>
-                <a href="<?= base_url('hair-transplant-in-bangalore') ?>" title="Hair Transplant in Bangalore">Hair Transplant in Bangalore</a>
-              </td>
-              <td>Rs. 85,000 to Rs. 4,00,000+</td>
-            </tr>
-            <tr>
-              <td>
-                <a href="<?= base_url('hair-transplant-in-chandigarh') ?>" title="Hair Transplant in Chandigarh">Hair Transplant in Chandigarh</a>
-              </td>
-              <td>Rs. 50,000 to Rs. 3,50,000+</td>
-            </tr>
-            <tr>
-              <td>
-                <a href="<?= base_url('hair-transplant-in-ludhiana') ?>" title="Hair Transplant in Ludhiana">Hair Transplant in Ludhiana</a>
-              </td>
-              <td>Rs. 50,000 to Rs. 4,50,000+</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <p class="cs-text">
-        <strong>Important:</strong> The above figures are indicative averages to give patients from Meerut a practical understanding of pricing. The exact graft requirement and final quotation are determined only after a detailed scalp analysis, donor mapping, and surgical planning consultation.
-      </p>
-
-    </div>
-
   </div>
 </section>
 
-
-  <?= $this->include('partials/doc') ?>
-
-
-<section class="celeb-story-white">
+<section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">How to Choose the Right Hair Transplant Clinic in Meerut or Nearby Cities</h2>
+    <h2 class="results-title">Your Surgical Team</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -593,165 +386,41 @@
     </div>
 
     <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/right-hair-transplant-clinic.webp') ?>" alt="How to choose the right hair transplant clinic in Meerut or nearby cities">
-      </div>
-
       <div class="cs-content">
 
         <p class="cs-text">
-          If you are searching for a hair transplant clinic in Meerut, it is important to remember that a hair transplant is a surgical medical procedure, not a cosmetic service. The quality of your results depends on proper scalp evaluation, ethical graft planning, donor area protection, and structured after-care. While Meerut has several clinics, many patients also explore options in nearby metro cities for advanced techniques and better surgical infrastructure.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
-
-        <p class="cs-text">
-          Patients from Meerut often consider travelling to well-equipped centres in Delhi NCR where advanced techniques, higher surgical standards, and experienced hair transplant surgeons are more commonly available. Choosing the right clinic should be based on medical quality, not just convenience or price.
-        </p>
-
-        <ul class="feature-list">
-          <li>Is a detailed scalp and donor assessment performed before deciding graft count or cost?</li>
-          <li>Is the treatment plan customised according to your hair loss stage and future progression?</li>
-          <li>Are advanced techniques such as refined FUE or specialised methods available?</li>
-          <li>Who performs the critical surgical steps, and is doctor involvement clearly explained?</li>
-          <li>How is donor safety maintained to prevent overharvesting?</li>
-          <li>Are genuine before-and-after results shared with proper timelines?</li>
-          <li>Are post-operative care, medications, and follow-up schedules explained clearly?</li>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon</h3>
+            <p>ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of the Association of Hair Restoration Surgeons of India (AHRS India); Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</p>
+          </li>
+          <li>
+            <h3>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon</h3>
+            <p>MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025. Brings a dermatologist's approach to diagnosing the cause of hair loss and planning medical care alongside surgery.</p>
+          </li>
         </ul>
-
         <p class="cs-text">
-          <strong>Important:</strong> A reliable consultation should feel realistic and medically guided, not sales-driven. The goal is natural-looking density with long-term donor preservation, especially for patients travelling from Meerut to nearby cities for higher standards of care.
+          Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
 
       </div>
-
     </div>
 
   </div>
 </section>
 
-<?= $this->include('partials/hair-transplant-cost') ?>
-
-
-
-
-  <section class="internal-white">
-    <div class="container">
-
-      <h2 class="results-title">Why Patients from Meerut Choose IHT</h2>
-      <div class="results-divider" aria-hidden="true">
-        <span class="line"></span><span class="cross">✚</span><span class="line"></span>
-      </div>
-
-      <div class="cs-wrap">
-        <div class="cs-content">
-
-          <p class="cs-text">
-            India Hair Transplant (IHT) is a specialised hair restoration centre associated with <a href="https://akclinics.com/">AK Clinics</a> (founded in 2007). Patients from Meerut often visit IHT Delhi for structured evaluation, realistic graft planning, and medically guided technique selection aimed at natural-looking outcomes and long-term donor safety.
-          </p>
-
-          <!-- Accordion -->
-          <div class="iht-acc" data-accordion="multi">
-            <div class="iht-acc-shell">
-              <div class="iht-acc-cols">
-
-                <!-- LEFT COLUMN (3 ITEMS) -->
-                <div class="iht-acc-col">
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Structured Consultation &amp; Planning</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <p>
-                        Every case starts with a detailed scalp and donor evaluation, followed by a graft plan based on realistic coverage goals and long-term donor safety.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Technique Selection Based on Suitability</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <p>
-                        Options such as FUE and Bio-FUE are selected based on clinical suitability, donor capacity, and the stability of your hair loss pattern.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Natural-Looking Hairline Design</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <p>
-                        Hairline design and graft direction are planned to match facial proportions and natural growth patterns for a realistic appearance.
-                      </p>
-                    </div>
-                  </div>
-
-                </div>
-
-                <!-- RIGHT COLUMN (2 ITEMS) -->
-                <div class="iht-acc-col">
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">Transparent Cost Guidance</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <p>
-                        Cost guidance is explained after evaluation based on graft requirement, technique, and case complexity, rather than fixed promotional packages.
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="iht-acc-item">
-                    <button class="iht-acc-q" type="button" aria-expanded="false">
-                      <span class="iht-acc-title">After-Care &amp; Follow-Up Support</span>
-                      <span class="iht-acc-ico" aria-hidden="true"></span>
-                    </button>
-                    <div class="iht-acc-a" hidden="">
-                      <p>
-                        Clear post-procedure instructions and follow-up guidance help patients understand healing, shedding phases, and realistic timelines for growth.
-                      </p>
-                    </div>
-                  </div>
-
-                </div>
-
-              </div><!-- /.iht-acc-cols -->
-            </div><!-- /.iht-acc-shell -->
-          </div><!-- /.iht-acc -->
-
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-
-
-  <section class="iht-cta-strip">
-    <div class="container iht-cta-wrap">
-      <p class="iht-cta-text">
-        👉 From Meerut, you can book an appointment for in-person scalp assessment, graft estimation, and technique guidance at our Delhi clinic.
-      </p>
-      <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
-    </div>
-  </section>
-
-
-  <?= $this->include('partials/location') ?>
-
+<section class="iht-cta-strip">
+  <div class="container iht-cta-wrap">
+    <p class="iht-cta-text">Planning your hair transplant from Meerut? Book a video consultation for a personalised graft plan and cost estimate.</p>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
+  </div>
+</section>
 
 <section class="results-section faq-sec faq--light">
   <div class="container">
-    <h2 class="results-title">Hair Transplant FAQs for Patients from Meerut</h2>
+    <h2 class="results-title">Frequently Asked Questions</h2>
     <div class="results-divider">
       <span class="line"></span><span class="cross">+</span><span class="line"></span>
     </div>
@@ -760,81 +429,91 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is a hair transplant painful?</span>
+          <span>How much does a hair transplant cost in Meerut?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant surgery is performed under local anaesthesia, so the procedure is generally well tolerated. Patients may experience mild soreness, tightness, or swelling for a few days, which improves with prescribed medication and proper after-care.
+          For Meerut patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Do patients from Meerut need to travel for advanced hair transplant procedures?</span>
+          <span>Where do Meerut patients have their hair transplant at IHT?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Some patients from Meerut choose to visit Delhi NCR for advanced techniques, structured surgical planning, and higher clinical infrastructure standards. The decision depends on individual preference, case complexity, and comfort with available facilities.
+          Meerut patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I. The Namo Bharat rapid rail reaches Delhi in under an hour.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>What is the hair transplant cost for patients from Meerut?</span>
+          <span>How much do 3,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          The hair transplant cost for patients from Meerut typically ranges between Rs. 55,000 and Rs. 4,20,000 depending on graft requirement, baldness stage, technique used, and overall surgical planning. A detailed scalp and donor assessment is necessary to provide an accurate estimate.
+          With FUE at ₹40 to ₹70 per graft, 3,000 grafts cost roughly ₹1,20,000 to ₹2,10,000. Your final figure is confirmed in writing after an assessment.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>How many visits are required if I am travelling from Meerut?</span>
+          <span>How do I compare a package price with a per-graft price?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Many patients plan one visit for in-person evaluation and a separate visit for surgery. In select cases, consultation and procedure may be scheduled close together depending on suitability and availability. Follow-up guidance can often be managed remotely.
+          Ask for the planned graft count in writing, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>When will I see visible hair transplant results?</span>
+          <span>Can I go back to Meerut on the same day?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair growth after transplant is gradual. New growth typically begins around 3 to 4 months. Noticeable improvement develops progressively, and final density is commonly seen between 10 to 12 months.
+          Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is consultation important before choosing a clinic in Meerut?</span>
+          <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. A proper consultation confirms whether you are a suitable candidate, estimates graft requirement, evaluates donor capacity, and explains realistic expectations. This step helps prevent overharvesting and unrealistic promises.
+          With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>What precautions should I follow during the first 7 days after surgery?</span>
+          <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          During the first week, avoid scratching the grafted area, heavy workouts, swimming, tight helmets or caps, smoking, alcohol, and direct sun exposure. Follow the personalised post-operative instructions shared during discharge.
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>How can I book a consultation if I am coming from Meerut?</span>
+          <span>Can PRP or GFC therapy be combined with a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          You can book a consultation by calling <strong><a href="tel:+919780983427">+91 97809 83427</a></strong> or messaging us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a>. Our team will guide you regarding evaluation steps, appointment scheduling, and travel planning if required.
+          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>When will I see the final result?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
         </div>
       </article>
 
@@ -842,16 +521,32 @@
   </div>
 </section>
 
-  <section>
+<section class="internal-white">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text"><strong>Medical references</strong></p>
+        <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
+          <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua icon">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
-        <p class="fa-row"><strong>Updated on:</strong> February 18, 2026</p>
+        <p class="fa-row"><strong>Written by:</strong> IHT Medical Team</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
       </div>
     </aside>
-  </section>
+</section>
 
 </div>
 
@@ -860,78 +555,127 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-transplant-in-meerut#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-meerut",
+      "name": "Hair Transplant Cost in Meerut: Per-Graft Price | IHT",
+      "description": "Hair transplant cost in Meerut: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.",
+      "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
+        "url": "https://indiahairtransplant.com/",
+        "name": "India Hair Transplant (IHT)"
+      },
+      "dateModified": "2026-12-15",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Kapil Dua",
+        "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Hair transplant",
+        "procedureType": "https://schema.org/SurgicalProcedure",
+        "bodyLocation": "Scalp"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Transplant",
+          "item": "https://indiahairtransplant.com/hair-transplant"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hair Transplant Cost in Meerut",
+          "item": "https://indiahairtransplant.com/hair-transplant-in-meerut"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Is a hair transplant painful?",
+          "name": "How much does a hair transplant cost in Meerut?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant surgery is performed under local anaesthesia, so the procedure is generally well tolerated. Patients may experience mild soreness, tightness, or swelling for a few days, which improves with prescribed medication and proper after-care."
+            "text": "For Meerut patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120."
           }
         },
         {
           "@type": "Question",
-          "name": "Do patients from Meerut need to travel for advanced hair transplant procedures?",
+          "name": "Where do Meerut patients have their hair transplant at IHT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Some patients from Meerut choose to visit Delhi NCR for advanced techniques, structured surgical planning, and higher clinical infrastructure standards. The decision depends on individual preference, case complexity, and comfort with available facilities."
+            "text": "Meerut patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I. The Namo Bharat rapid rail reaches Delhi in under an hour."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the hair transplant cost for patients from Meerut?",
+          "name": "How much do 3,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The hair transplant cost for patients from Meerut typically ranges between Rs. 55,000 and Rs. 4,20,000 depending on graft requirement, baldness stage, technique used, and overall surgical planning. A detailed scalp and donor assessment is necessary to provide an accurate estimate."
+            "text": "With FUE at ₹40 to ₹70 per graft, 3,000 grafts cost roughly ₹1,20,000 to ₹2,10,000. Your final figure is confirmed in writing after an assessment."
           }
         },
         {
           "@type": "Question",
-          "name": "How many visits are required if I am travelling from Meerut?",
+          "name": "How do I compare a package price with a per-graft price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Many patients plan one visit for in-person evaluation and a separate visit for surgery. In select cases, consultation and procedure may be scheduled close together depending on suitability and availability. Follow-up guidance can often be managed remotely."
+            "text": "Ask for the planned graft count in writing, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included."
           }
         },
         {
           "@type": "Question",
-          "name": "When will I see visible hair transplant results?",
+          "name": "Can I go back to Meerut on the same day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair growth after transplant is gradual. New growth typically begins around 3 to 4 months. Noticeable improvement develops progressively, and final density is commonly seen between 10 to 12 months."
+            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening."
           }
         },
         {
           "@type": "Question",
-          "name": "Is consultation important before choosing a clinic in Meerut?",
+          "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A proper consultation confirms whether you are a suitable candidate, estimates graft requirement, evaluates donor capacity, and explains realistic expectations. This step helps prevent overharvesting and unrealistic promises."
+            "text": "With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently."
           }
         },
         {
           "@type": "Question",
-          "name": "What precautions should I follow during the first 7 days after surgery?",
+          "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "During the first week, avoid scratching the grafted area, heavy workouts, swimming, tight helmets or caps, smoking, alcohol, and direct sun exposure. Follow the personalised post-operative instructions shared during discharge."
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I book a consultation if I am coming from Meerut?",
+          "name": "Can PRP or GFC therapy be combined with a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can book a consultation by calling or WhatsApping +91-97799-44207 . Our team will guide you regarding evaluation steps, appointment scheduling, and travel planning if required."
+            "text": "Yes, where suitable. Your doctor may recommend PRP or GFC therapy to support existing hair alongside your transplant plan. This is decided after your scalp assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see the final result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
           }
         }
       ]
@@ -939,7 +683,5 @@
   ]
 }
 </script>
-
-<!-- Footer File Include -->
 
 <?= $this->endSection() ?>

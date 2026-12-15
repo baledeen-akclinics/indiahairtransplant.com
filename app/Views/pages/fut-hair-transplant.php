@@ -362,7 +362,7 @@ Each case begins with a detailed surgeon evaluation to determine whether FUT, FU
         </p>
 
         <p class="cs-text">
-          The average cost of FUT hair transplant in India typically ranges between INR 45,000 and INR 4,50,000, depending on the total number of grafts and clinical factors.
+          The average cost of FUT hair transplant in India typically ranges between INR 50,000 and INR 4,50,000, depending on the total number of grafts and clinical factors.
         </p>
 
         <h3 class="sub-title">Indicative FUT Hair Transplant Price Based on Graft Requirement</h3>
@@ -381,7 +381,7 @@ Each case begins with a detailed surgeon evaluation to determine whether FUT, FU
             <tbody>
               <tr>
                 <td>1000 – 1500 grafts</td>
-                <td>INR 45,000</td>
+                <td>INR 50,000</td>
                 <td>INR 95,000</td>
                 <td>1 Sitting</td>
               </tr>
