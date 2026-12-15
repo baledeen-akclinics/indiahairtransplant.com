@@ -119,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">What a Hair Transplant Is Likely to Cost You: Worked Examples</h2>
+    <h2 class="results-title">How Much Will Your Hair Transplant Cost? Worked Examples</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -131,7 +131,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>; your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges. Your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Worked hair transplant cost examples for Morinda patients" tabindex="0">
           <table class="iht-cost-table">
@@ -143,8 +143,21 @@
             </tbody>
           </table>
         </div>
+        <div class="iht-table-wrap" role="region" aria-label="Indicative cost by number of grafts" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
+            <tbody>
+                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
+                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
+                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
+                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
+                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
+                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="cs-text">
-          Two practical points change the real figure. First, crown work is often planned later, because the front of the scalp has the greatest effect on how you look and donor grafts are limited. Second, travel from Morinda adds very little: Ludhiana is about 65 to 70 km away, so most patients need only one or two short trips in total.
+          Two practical points change the real figure. First, crown work is often planned later, because the front of the scalp has the greatest effect on how you look and donor grafts are limited. Second, travel from Morinda adds very little: Ludhiana is about 65 to 70 km away, so most patients need only one or two short trips in total. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains the pricing model in more detail.
         </p>
 
       </div>
@@ -156,7 +169,84 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">How to Compare Hair Transplant Quotes Properly</h2>
+    <h2 class="results-title">How Many Grafts Will You Need?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Norwood stage</th><th>Typical area treated</th><th>Estimated total grafts</th></tr></thead>
+            <tbody>
+                <tr><td>Stage 2A to 3</td><td>Hairline and temples</td><td>1,400 to 2,400</td></tr>
+                <tr><td>Stage 3 vertex</td><td>Hairline and crown</td><td>1,800 to 3,200</td></tr>
+                <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
+                <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
+                <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
+                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>3,200 to 6,400</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Which Technique Is Right for You? FUE, Bio-FUE™ and Unshaven FUE Compared</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          All three techniques harvest individual follicular units from the back and sides of the head, so none leaves a linear scar. They differ in how the grafts are supported, whether the head is shaved and the per-graft rate. Your surgeon recommends one after assessing your hair loss pattern, donor area and lifestyle.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant techniques at IHT compared" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>How it works</th><th>Rate per graft</th><th>Often chosen by</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>Follicles are extracted one at a time with a fine punch and implanted into the thinning area</td><td>₹40 to ₹70</td><td>Most patients with patterned hair loss</td></tr>
+                <tr><td>Bio-FUE™</td><td>IHT's trademarked FUE approach, which adds growth factor support with a focus on graft quality and healing</td><td>₹40 to ₹90</td><td>Patients who want additional support for healing and growth</td></tr>
+                <tr><td>Unshaven FUE</td><td>Grafts are extracted and implanted without shaving the head</td><td>₹80 to ₹120</td><td>Working professionals who want a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a> and how it is planned.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Why Do Hair Transplant Quotes Differ So Much Between Clinics?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -234,60 +324,6 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost for Morinda Patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
-        </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
-          </li>
-          <li>
-            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
-            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
-          </li>
-          <li>
-            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
-          </li>
-        </ul>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
-            <tbody>
-                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
-                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
-                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
-                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
-                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
-                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
     <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
@@ -309,7 +345,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Recovery Timeline</h2>
@@ -345,7 +381,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Getting from Morinda to IHT Ludhiana</h2>
@@ -382,7 +418,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -497,6 +533,26 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Why do some clinics quote much less per graft?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          A lower rate can reflect differences in who performs the surgery, how carefully grafts are harvested and handled, and what the quote leaves out, such as medication or follow-up. Compare written, itemised quotes for the same graft count.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant covered by health insurance?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          A hair transplant for pattern hair loss is generally treated as a cosmetic procedure, so most health insurance policies do not cover it. No-cost EMI options are available instead.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -576,7 +632,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-morinda#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-morinda",
       "name": "Hair Transplant Cost in Morinda: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.",
+      "description": "Hair transplant cost in Morinda: ₹40 to ₹120 per graft, worked examples by hair loss stage, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +725,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician. Ask every clinic who will perform each step of your procedure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do some clinics quote much less per graft?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A lower rate can reflect differences in who performs the surgery, how carefully grafts are harvested and handled, and what the quote leaves out, such as medication or follow-up. Compare written, itemised quotes for the same graft count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant covered by health insurance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A hair transplant for pattern hair loss is generally treated as a cosmetic procedure, so most health insurance policies do not cover it. No-cost EMI options are available instead."
           }
         },
         {
