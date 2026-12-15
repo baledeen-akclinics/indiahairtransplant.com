@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Amritsar, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Amritsar plan their hair transplant at IHT's Ludhiana clinics, about two to three hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Amritsar, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Amritsar patients plan their hair transplant at IHT's Ludhiana clinics, about two to three hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Amritsar: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Amritsar Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Amritsar have good rail and road links to Ludhiana, with fast trains covering the journey in about two hours. That makes it practical to travel in the morning, have your procedure and return home the same day.
+          Amritsar is the major city of the Majha region and home to the Golden Temple, one of the most visited places of worship in the world. It is also a busy commercial and transport centre, with fast rail links across Punjab.
         </p>
         <p class="cs-text">
-          For most patients from Amritsar, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          Patients from Amritsar often come to a consultation with crown thinning as well as a receding hairline, and want to understand why the two are planned differently. The sections below explain this, and how to compare quotes. Amritsar patients, like those from <a href="<?= base_url('hair-transplant-in-jalandhar') ?>">Jalandhar</a>, can reach IHT's Ludhiana clinics comfortably by train.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Amritsar patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Amritsar, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Ludhiana, about 140 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Amritsar by Technique</h2>
+    <h2 class="results-title">Hair Transplant Cost for Amritsar Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,12 +131,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
             <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
           </li>
           <li>
             <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
@@ -159,37 +144,10 @@
           </li>
           <li>
             <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
           </li>
         </ul>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Amritsar by Number of Grafts</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Amritsar patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +161,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -212,7 +170,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -227,7 +185,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,31 +201,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -279,7 +213,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">No-Cost EMI Options for Amritsar Patients</h2>
+    <h2 class="results-title">Crown Thinning: Why It Is Often Planned Differently</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -291,8 +225,21 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+          Crown thinning is one of the most common concerns among Amritsar patients. The crown is a large, circular area where hair grows in a swirl, and hair loss there often continues to progress. Covering it fully can use many grafts from a donor area that is finite.
         </p>
+        <p class="cs-text">
+          For these reasons, many surgeons give priority to the front of the scalp, which frames the face, and plan crown work carefully, sometimes in a later session once the pattern of loss is clearer. Results at the crown can also take longer to show, up to 12 months.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Front versus crown restoration" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Area</th><th>Why it matters</th><th>Typical planning</th></tr></thead>
+            <tbody>
+                <tr><td>Hairline and temples</td><td>Frames the face and has the greatest effect on appearance</td><td>Usually treated first</td></tr>
+                <tr><td>Mid-scalp</td><td>Adds density behind the hairline</td><td>Often treated with the front</td></tr>
+                <tr><td>Crown</td><td>Large area; loss may still be progressing</td><td>Planned carefully, sometimes in a later session</td></tr>
+            </tbody>
+          </table>
+        </div>
 
       </div>
     </div>
@@ -303,7 +250,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Amritsar: Checks and Red Flags</h2>
+    <h2 class="results-title">Why Do Hair Transplant Quotes Differ So Much Between Clinics?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -314,25 +261,22 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
         <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          Amritsar patients often compare clinics in several cities before deciding. Two quotes for the same number of grafts can describe very different procedures. A graft is a follicular unit, a natural bundle of one to four hairs, so the result depends on how well those grafts are harvested, handled and placed, not just on how many are promised.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Questions that separate one quote from another" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Ask the clinic</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>Who examines me, designs my hairline and extracts the grafts?</td><td>The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician</td></tr>
+                <tr><td>Is my quote per graft, and what happens if fewer grafts are placed?</td><td>A per-graft quote lets you compare clinics fairly and pay only for what is transplanted</td></tr>
+                <tr><td>How many grafts can my donor area give over my lifetime?</td><td>Donor hair is finite; over-harvesting in one session can leave visible thinning at the back of the head</td></tr>
+                <tr><td>How is my long-term hair loss being managed?</td><td>Pattern hair loss continues around transplanted hair, so a plan for native hair protects your result</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Be cautious of any clinic that promises scarless surgery, guarantees a fixed density or gives a final price over the phone. The ISHRS has issued consumer alerts about clinics where unlicensed technicians perform the surgery while a doctor's credentials are used in advertising.
         </p>
 
       </div>
@@ -344,7 +288,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Recovery at Home in Amritsar</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -356,14 +300,35 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Amritsar after your procedure, and your follow-up reviews can be done by video where suitable.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Recovery Timeline</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -380,10 +345,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Ludhiana</h2>
+    <h2 class="results-title">Getting from Amritsar to IHT Ludhiana</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,14 +360,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Amritsar have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 140 km from Amritsar, around two and a half to three hours by road, or about two hours on fast trains such as the Shatabdi and Vande Bharat.
+          Ludhiana is about 140 km from Amritsar, around two and a half to three hours by road. Fast trains such as the Shatabdi and Vande Bharat cover the journey in about two hours, which makes a morning arrival and same-day return practical. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Amritsar patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Amritsar to Ludhiana" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
+                <tr><td>Train</td><td>About 2 hours on fast services</td><td>Shatabdi and Vande Bharat; arrange a car from Ludhiana station</td></tr>
+                <tr><td>Car or taxi</td><td>Around 2.5 to 3 hours</td><td>Most comfortable for the journey home</td></tr>
             </tbody>
           </table>
         </div>
@@ -413,7 +378,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -428,7 +393,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Amritsar.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -443,14 +408,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -486,6 +443,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Amritsar patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Amritsar patients are treated at IHT's two Ludhiana clinics, about 140 km away, or about two hours by fast train.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can the crown be treated in the same session as the hairline?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Sometimes, depending on your donor area and the extent of loss. Many surgeons give priority to the front and plan crown work carefully, sometimes in a later session.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How long do crown results take?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery, and results at the crown can take up to 12 months.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I travel from Amritsar to Ludhiana by train?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. Fast trains such as the Shatabdi and Vande Bharat take about two hours.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -496,61 +493,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Amritsar patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Amritsar are treated at IHT's Ludhiana clinics, about 140 km away, around two and a half to three hours by road, or about two hours on fast trains such as the Shatabdi and Vande Bharat.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Amritsar?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Amritsar on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Amritsar on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Amritsar where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -584,6 +531,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -612,7 +562,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-amritsar#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-amritsar",
       "name": "Hair Transplant Cost in Amritsar: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Amritsar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost in Amritsar: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +619,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Amritsar patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Amritsar patients are treated at IHT's two Ludhiana clinics, about 140 km away, or about two hours by fast train."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the crown be treated in the same session as the hairline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes, depending on your donor area and the extent of loss. Many surgeons give priority to the front and plan crown work carefully, sometimes in a later session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do crown results take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery, and results at the crown can take up to 12 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I travel from Amritsar to Ludhiana by train?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Fast trains such as the Shatabdi and Vande Bharat take about two hours."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -677,50 +659,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Amritsar patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Amritsar are treated at IHT's Ludhiana clinics, about 140 km away, around two and a half to three hours by road, or about two hours on fast trains such as the Shatabdi and Vande Bharat."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Amritsar?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Amritsar on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Amritsar on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Amritsar where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {

@@ -555,6 +555,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -583,7 +586,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-gurgaon#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-gurgaon",
       "name": "Hair Transplant Cost in Gurgaon: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.",
+      "description": "Hair transplant cost in Gurgaon: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",

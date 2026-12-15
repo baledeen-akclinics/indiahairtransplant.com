@@ -124,121 +124,121 @@ switch ($url) {
         break;
         case 'hair-transplant-in-bangalore':
             $metaHtml  = '<title>Hair Transplant Cost in Bangalore: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Bangalore at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Bangalore: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Bangalore.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-bangalore" />';
             break;
         
         case 'hair-transplant-in-delhi':
             $metaHtml  = '<title>Hair Transplant Cost in Delhi: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Delhi at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Delhi: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-delhi" />';
             break;
         
         case 'hair-transplant-in-ludhiana':
             $metaHtml  = '<title>Hair Transplant Cost in Ludhiana: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Ludhiana at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Ludhiana: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-ludhiana" />';
             break;
         
         case 'hair-transplant-in-noida':
             $metaHtml  = '<title>Hair Transplant Cost in Noida: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Noida patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Noida: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-noida" />';
             break;
         
         case 'hair-transplant-in-gurgaon':
             $metaHtml  = '<title>Hair Transplant Cost in Gurgaon: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Gurgaon: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-gurgaon" />';
             break;
         
         case 'hair-transplant-in-chandigarh':
             $metaHtml  = '<title>Hair Transplant Cost in Chandigarh: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Chandigarh patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Chandigarh: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-chandigarh" />';
             break;
         
         case 'hair-transplant-in-jalandhar':
             $metaHtml  = '<title>Hair Transplant Cost in Jalandhar: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Jalandhar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Jalandhar: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-jalandhar" />';
             break;
         
         case 'hair-transplant-in-amritsar':
             $metaHtml  = '<title>Hair Transplant Cost in Amritsar: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Amritsar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Amritsar: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-amritsar" />';
             break;
         
         case 'hair-transplant-in-bathinda':
             $metaHtml  = '<title>Hair Transplant Cost in Bathinda: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Bathinda patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Bathinda: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-bathinda" />';
             break;
         
         case 'hair-transplant-in-patiala':
             $metaHtml  = '<title>Hair Transplant Cost in Patiala: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Patiala patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Patiala: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-patiala" />';
             break;
         
         case 'hair-transplant-in-fazilka':
             $metaHtml  = '<title>Hair Transplant Cost in Fazilka: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Fazilka patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Fazilka: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-fazilka" />';
             break;
         
         case 'hair-transplant-in-shri-muktsar-sahib':
             $metaHtml  = '<title>Hair Transplant Cost in Shri Muktsar Sahib | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Shri Muktsar Sahib patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Shri Muktsar Sahib: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-shri-muktsar-sahib" />';
             break;
         
         case 'hair-transplant-in-sri-ganganagar':
             $metaHtml  = '<title>Hair Transplant Cost in Sri Ganganagar | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Sri Ganganagar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Sri Ganganagar: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-sri-ganganagar" />';
             break;
         
         case 'hair-transplant-in-hanumangarh':
             $metaHtml  = '<title>Hair Transplant Cost in Hanumangarh: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Hanumangarh patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Hanumangarh: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-hanumangarh" />';
             break;
         
         case 'hair-transplant-in-kota':
             $metaHtml  = '<title>Hair Transplant Cost in Kota: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Kota patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Kota: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-kota" />';
             break;
         
         case 'hair-transplant-in-jaipur':
             $metaHtml  = '<title>Hair Transplant Cost in Jaipur: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Jaipur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Jaipur: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-jaipur" />';
             break;
         
         case 'hair-transplant-in-agra':
             $metaHtml  = '<title>Hair Transplant Cost in Agra: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Agra patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Agra: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-agra" />';
             break;
         
         case 'hair-transplant-in-meerut':
             $metaHtml  = '<title>Hair Transplant Cost in Meerut: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Meerut patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Meerut: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-meerut" />';
             break;
         
         case 'hair-transplant-in-mohali':
             $metaHtml  = '<title>Hair Transplant Cost in Mohali: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Mohali patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Mohali: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-mohali" />';
             break;
         
         case 'hair-transplant-in-panchkula':
             $metaHtml  = '<title>Hair Transplant Cost in Panchkula: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Panchkula patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Panchkula: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-panchkula" />';
             break;
         
@@ -252,7 +252,7 @@ switch ($url) {
         /* Correct spelling: Zirakpur (not zirkpur) */
         case 'hair-transplant-in-zirakpur':
             $metaHtml  = '<title>Hair Transplant Cost in Zirakpur: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Zirakpur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Zirakpur: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-zirakpur" />';
             break;
         

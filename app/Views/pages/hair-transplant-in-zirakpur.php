@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Zirakpur, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Zirakpur plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Zirakpur, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Zirakpur patients plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Zirakpur: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Zirakpur Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,106 +104,10 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Zirakpur sits on the main routes out of the Tricity, which makes travelling to IHT for a planned day procedure straightforward. Most of the planning, from your first graft estimate to later reviews, can happen from home.
+          Zirakpur, in Mohali district, has grown from a cluster of villages on the Chandigarh to Ambala highway into one of the fastest-growing towns in the region. It sits at the junction of highways towards Shimla, Ambala and Patiala, and its many banquet halls have earned it the nickname 'Wedding Capital of Punjab'.
         </p>
         <p class="cs-text">
-          For most patients from Zirakpur, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Zirakpur patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Zirakpur, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Ludhiana, about 110 to 115 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Zirakpur by Technique</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
-        </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
-          </li>
-          <li>
-            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
-            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
-          </li>
-          <li>
-            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
-          </li>
-        </ul>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Zirakpur by Number of Grafts</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Zirakpur patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
-            <tbody>
-                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
-                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
-                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
-                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
-                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
-                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          That wedding calendar is often what prompts Zirakpur residents to think about a hair transplant, so timing comes up early. Patients here, and in neighbouring <a href="<?= base_url('hair-transplant-in-mohali') ?>">Mohali</a>, usually want two answers: what it will cost and how far ahead to plan. Many choose IHT's Ludhiana clinics, about two hours away, for a planned day procedure.
         </p>
 
       </div>
@@ -227,7 +131,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,7 +147,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -255,7 +159,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
+    <h2 class="results-title">Planning a Hair Transplant Around a Wedding or Big Occasion</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -267,111 +171,21 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          Many Zirakpur patients plan their transplant around a wedding, their own or a family one. The key is to work backwards from the date, because a transplant changes your appearance in stages before the final result appears.
         </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">No-Cost EMI Options for Zirakpur Patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Zirakpur: Checks and Red Flags</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
-        <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Recovery at Home in Zirakpur</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Zirakpur after your procedure, and your follow-up reviews can be done by video where suitable.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Working back from your occasion" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
+            <thead><tr><th>Time before the occasion</th><th>What it allows</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
-                <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
-                <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
-                <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
+                <tr><td>12 months or more</td><td>Enough time for the hairline and mid-scalp to mature, which typically takes 9 to 12 months</td></tr>
+                <tr><td>6 to 9 months</td><td>Visible improvement in density, though the result is not yet final</td></tr>
+                <tr><td>3 to 4 months</td><td>New growth is only beginning; transplanted hairs may still be in the shedding phase</td></tr>
+                <tr><td>Less than 3 weeks</td><td>Not advisable; redness and small crusts may still be visible</td></tr>
             </tbody>
           </table>
         </div>
         <p class="cs-text">
-          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+          If the occasion is your own wedding, booking a consultation at least a year ahead gives you the widest choice of dates. If it is a family wedding season, unshaven FUE can make the early weeks less noticeable.
         </p>
 
       </div>
@@ -380,10 +194,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Ludhiana</h2>
+    <h2 class="results-title">How Much Will Your Hair Transplant Cost? Worked Examples</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,14 +209,122 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Zirakpur have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 110 to 115 km from Zirakpur, around two to two and a half hours by road.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges; your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Zirakpur patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Worked hair transplant cost examples for Zirakpur patients" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Typical situation</th><th>Likely grafts</th><th>FUE (₹40 to ₹70)</th><th>Bio-FUE™ (₹40 to ₹90)</th><th>Sessions</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
+                <tr><td>Receding hairline and temples (Norwood 3)</td><td>About 2,000</td><td>₹80,000 to ₹1,40,000</td><td>₹80,000 to ₹1,80,000</td><td>1</td></tr>
+                <tr><td>Front and mid-scalp thinning (Norwood 4)</td><td>About 2,800</td><td>₹1,12,000 to ₹1,96,000</td><td>₹1,12,000 to ₹2,52,000</td><td>1</td></tr>
+                <tr><td>Front, mid-scalp and crown (Norwood 5)</td><td>About 3,500</td><td>₹1,40,000 to ₹2,45,000</td><td>₹1,40,000 to ₹3,15,000</td><td>Usually 2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="iht-table-wrap" role="region" aria-label="Indicative cost by number of grafts" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
+            <tbody>
+                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
+                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
+                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
+                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
+                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
+                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Travel from Zirakpur adds little to the cost: Ludhiana is about 110 to 115 km away, so most patients need only one or two trips in total. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains the pricing model in more detail.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Checks and Red Flags When Choosing a Clinic</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <ul class="feature-list">
+          <li>Ask who plans your hairline and performs the key surgical steps</li>
+          <li>Ask for your graft count and per-graft rate in writing</li>
+          <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
+          <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
+          <li>Avoid pressure to book on the same day with a time-limited discount</li>
+        </ul>
+        <p class="cs-text">
+          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Getting from Zirakpur to IHT Ludhiana</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Ludhiana is about 110 to 115 km from Zirakpur, around two to two and a half hours by road. Chandigarh railway station, about 8 km away, has trains that reach Ludhiana in under two hours on the fastest services. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
+        </p>
+        <p class="cs-text">
+          Patients from ">Patiala, on the highway south of Zirakpur, follow a similar plan.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Zirakpur to Ludhiana" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>Car or taxi</td><td>Around 2 to 2.5 hours</td><td>Most comfortable on procedure day</td></tr>
+                <tr><td>Train from Chandigarh</td><td>Under 2 hours on the fastest services</td><td>The station is about 8 km from Zirakpur</td></tr>
             </tbody>
           </table>
         </div>
@@ -428,7 +350,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Zirakpur.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -443,14 +365,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -486,6 +400,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Zirakpur patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Zirakpur patients are treated at IHT's two Ludhiana clinics, about 110 to 115 km away or around two to two and a half hours by road.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How long before a wedding should I have a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          For the final result, plan at least 12 months ahead, as the hairline and mid-scalp typically take 9 to 12 months to mature. A procedure less than three weeks before an occasion is not advisable.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How much do 3,000 grafts cost?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          With FUE at ₹40 to ₹70 per graft, 3,000 grafts cost roughly ₹1,20,000 to ₹2,10,000. Your final figure is confirmed in writing after an assessment.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I go back to Zirakpur on the same day?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -496,61 +450,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Zirakpur patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Zirakpur are treated at IHT's Ludhiana clinics, about 110 to 115 km away, around two to two and a half hours by road.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Zirakpur?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Zirakpur on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Zirakpur on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Zirakpur where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -584,6 +488,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -612,7 +519,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-zirakpur#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-zirakpur",
       "name": "Hair Transplant Cost in Zirakpur: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Zirakpur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost in Zirakpur: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +576,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Zirakpur patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Zirakpur patients are treated at IHT's two Ludhiana clinics, about 110 to 115 km away or around two to two and a half hours by road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long before a wedding should I have a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For the final result, plan at least 12 months ahead, as the hairline and mid-scalp typically take 9 to 12 months to mature. A procedure less than three weeks before an occasion is not advisable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do 3,000 grafts cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With FUE at ₹40 to ₹70 per graft, 3,000 grafts cost roughly ₹1,20,000 to ₹2,10,000. Your final figure is confirmed in writing after an assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I go back to Zirakpur on the same day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -677,50 +616,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Zirakpur patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Zirakpur are treated at IHT's Ludhiana clinics, about 110 to 115 km away, around two to two and a half hours by road."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Zirakpur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Zirakpur on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Zirakpur on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Zirakpur where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {

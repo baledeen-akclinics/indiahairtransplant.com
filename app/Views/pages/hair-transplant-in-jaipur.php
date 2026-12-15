@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Jaipur, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Jaipur plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, about five hours by road away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Jaipur, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Jaipur patients plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, about five hours by road away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Jaipur: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Jaipur Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Jaipur can choose between road, rail and air to reach IHT's Delhi clinic. With your assessment and graft plan completed by video beforehand, the trip to Delhi is planned around your procedure day.
+          Jaipur, the Pink City and capital of Rajasthan, has hot summers, with temperatures that can rise above 45°C, and a pleasant season from October to March. It is connected to Delhi by road, rail and frequent short flights.
         </p>
         <p class="cs-text">
-          For most patients from Jaipur, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you can travel home the same day or rest overnight before the journey if you prefer, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          For Jaipur patients, timing and technique are the two decisions to make early. Patients from Jaipur, like those from <a href="<?= base_url('hair-transplant-in-kota') ?>">Kota</a>, usually plan treatment at IHT's Delhi clinic, with the assessment done by video before travelling.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Jaipur patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Jaipur, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; travel home the same day or rest overnight</td></tr>
-                <tr><td>Travel to IHT</td><td>Delhi, about 270 to 280 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Jaipur by Technique</h2>
+    <h2 class="results-title">Hair Transplant Cost for Jaipur Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,12 +131,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
             <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
           </li>
           <li>
             <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
@@ -159,37 +144,10 @@
           </li>
           <li>
             <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
           </li>
         </ul>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Jaipur by Number of Grafts</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Jaipur patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +161,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -212,7 +170,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -227,7 +185,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,31 +201,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -279,7 +213,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">No-Cost EMI Options for Jaipur Patients</h2>
+    <h2 class="results-title">Best Time of Year for a Hair Transplant in Jaipur</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -291,8 +225,22 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+          Jaipur's summer runs from around April to June, with temperatures that can exceed 45°C, followed by the monsoon. The cooler months from October to March are the most comfortable for recovery.
         </p>
+        <p class="cs-text">
+          The season matters because, in the first weeks after surgery, patients are generally advised to keep the scalp out of direct sun, avoid heavy sweating and keep it clean. That is easier in cooler months. A transplant can still be done in summer with extra care, and your doctor will give you aftercare instructions suited to the season.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Seasons and what they mean for your recovery" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Season</th><th>Approximate months</th><th>Recovery notes</th></tr></thead>
+            <tbody>
+                <tr><td>Winter</td><td>November to February</td><td>Most comfortable for recovery</td></tr>
+                <tr><td>Autumn and spring</td><td>October and March</td><td>Usually comfortable</td></tr>
+                <tr><td>Summer</td><td>April to June</td><td>Very hot; travel early and avoid sun and sweating</td></tr>
+                <tr><td>Monsoon</td><td>July to September</td><td>Humid; keep the scalp dry</td></tr>
+            </tbody>
+          </table>
+        </div>
 
       </div>
     </div>
@@ -303,7 +251,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Jaipur: Checks and Red Flags</h2>
+    <h2 class="results-title">Which Technique Is Right for You? FUE, Bio-FUE™ and Unshaven FUE Compared</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -314,25 +262,21 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
         <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          Once the timing is clear, the next decision is the technique. All three techniques harvest individual follicular units from the back and sides of the head, so none leaves a linear scar. They differ in how the grafts are supported, whether the head is shaved and the per-graft rate.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant techniques at IHT compared" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>How it works</th><th>Rate per graft</th><th>Often chosen by</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>Follicles are extracted one at a time with a fine punch and implanted into the thinning area</td><td>₹40 to ₹70</td><td>Most patients with patterned hair loss</td></tr>
+                <tr><td>Bio-FUE™</td><td>IHT's trademarked FUE approach, which adds growth factor support with a focus on graft quality and healing</td><td>₹40 to ₹90</td><td>Patients who want additional support for healing and growth</td></tr>
+                <tr><td>Unshaven FUE</td><td>Grafts are extracted and implanted without shaving the head</td><td>₹80 to ₹120</td><td>Working professionals who want a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Your surgeon recommends a technique after assessing your hair loss pattern, donor area and lifestyle. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a> and how it is planned.
         </p>
 
       </div>
@@ -344,7 +288,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Recovery at Home in Jaipur</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -356,14 +300,66 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Jaipur after your procedure, and your follow-up reviews can be done by video where suitable.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Checks and Red Flags When Choosing a Clinic</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <ul class="feature-list">
+          <li>Ask who plans your hairline and performs the key surgical steps</li>
+          <li>Ask for your graft count and per-graft rate in writing</li>
+          <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
+          <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
+          <li>Avoid pressure to book on the same day with a time-limited discount</li>
+        </ul>
+        <p class="cs-text">
+          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Recovery Timeline</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -383,7 +379,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Delhi</h2>
+    <h2 class="results-title">Getting from Jaipur to IHT Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,13 +391,15 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Jaipur have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Delhi is about 270 to 280 km from Jaipur, around five to six hours by road, four to five hours by train or about an hour by air.
+          Delhi is about 270 to 280 km from Jaipur: around five to six hours by road, four to five hours by train or about an hour by air. IHT's clinic is at M-20, Greater Kailash-I, near M Block Market, in south Delhi. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinic in Delhi for Jaipur patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Jaipur to Delhi" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Delhi (Greater Kailash-I)</td><td>M-20, Greater Kailash-I, near M Block Market, New Delhi</td></tr>
+                <tr><td>Flight</td><td>About 1 hour</td><td>Plus time to and from the airports</td></tr>
+                <tr><td>Train</td><td>About 4 to 5 hours</td><td>Arrange a car from the station</td></tr>
+                <tr><td>Car or taxi</td><td>Around 5 to 6 hours</td><td>Consider resting overnight</td></tr>
             </tbody>
           </table>
         </div>
@@ -427,7 +425,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Delhi or travel from Jaipur.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -442,14 +440,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -485,6 +475,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Jaipur patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Jaipur patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I. Delhi is about an hour by air or five to six hours by road.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>What is the best season for a hair transplant in Jaipur?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Many patients find October to March the most comfortable months to recover, because summers can exceed 45°C.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Which technique is best for me?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your surgeon recommends FUE, Bio-FUE™ or unshaven FUE after assessing your hair loss pattern, donor area and lifestyle.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Should I stay overnight after the procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          It is your choice. Given the journey, some patients prefer to rest overnight before travelling home.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -495,61 +525,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Jaipur patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Jaipur are treated at IHT's Delhi clinic in Greater Kailash-I, about 270 to 280 km away, around five to six hours by road, four to five hours by train or about an hour by air.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Jaipur?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Jaipur on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure. Given the journey from Jaipur, some patients prefer to rest overnight before travelling home, and our team can advise on this.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Jaipur where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -583,6 +563,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -611,7 +594,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-jaipur#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-jaipur",
       "name": "Hair Transplant Cost in Jaipur: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Jaipur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost in Jaipur: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -668,6 +651,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Jaipur patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jaipur patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I. Delhi is about an hour by air or five to six hours by road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best season for a hair transplant in Jaipur?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many patients find October to March the most comfortable months to recover, because summers can exceed 45°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which technique is best for me?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your surgeon recommends FUE, Bio-FUE™ or unshaven FUE after assessing your hair loss pattern, donor area and lifestyle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I stay overnight after the procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is your choice. Given the journey, some patients prefer to rest overnight before travelling home."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -676,50 +691,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Jaipur patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Jaipur are treated at IHT's Delhi clinic in Greater Kailash-I, about 270 to 280 km away, around five to six hours by road, four to five hours by train or about an hour by air."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Jaipur?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Jaipur on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure. Given the journey from Jaipur, some patients prefer to rest overnight before travelling home, and our team can advise on this."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Jaipur where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {

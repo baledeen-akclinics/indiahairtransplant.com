@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Panchkula, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Panchkula plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Panchkula, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Panchkula patients plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Panchkula: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Panchkula Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Panchkula usually want a clear plan before they commit: an honest graft estimate, a written cost and a realistic timeline for results. A video consultation from home gives you all three before you make a single journey.
+          Panchkula is a planned city and district headquarters in Haryana, laid out in sectors like Chandigarh and forming the third city of the Tricity. It is home to the Mata Mansa Devi temple, the Pinjore Gardens and the Chandimandir Cantonment, and sits at the edge of the Morni Hills.
         </p>
         <p class="cs-text">
-          For most patients from Panchkula, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          Many Panchkula residents first research clinics across the border in <a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a>. Whichever clinic you choose, two decisions shape your result more than the address: the technique used and whether now is the right time for surgery. Many Panchkula patients choose IHT's Ludhiana clinics, about 120 km away, for a planned day procedure.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Panchkula patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Panchkula, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Ludhiana, about 120 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Panchkula by Technique</h2>
+    <h2 class="results-title">Hair Transplant Cost for Panchkula Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,12 +131,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
             <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
           </li>
           <li>
             <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
@@ -159,37 +144,10 @@
           </li>
           <li>
             <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
           </li>
         </ul>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Panchkula by Number of Grafts</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Panchkula patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +161,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -212,7 +170,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -227,7 +185,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,31 +201,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -279,7 +213,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">No-Cost EMI Options for Panchkula Patients</h2>
+    <h2 class="results-title">Which Technique Is Right for You? FUE, Bio-FUE™ and Unshaven FUE Compared</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -291,7 +225,20 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+          Technique is one of the first questions Panchkula patients ask. All three techniques harvest individual follicular units from the back and sides of the head, so none leaves a linear scar. They differ in how the grafts are supported, whether the head is shaved and the per-graft rate.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant techniques at IHT compared" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>How it works</th><th>Rate per graft</th><th>Often chosen by</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>Follicles are extracted one at a time with a fine punch and implanted into the thinning area</td><td>₹40 to ₹70</td><td>Most patients with patterned hair loss</td></tr>
+                <tr><td>Bio-FUE™</td><td>IHT's trademarked FUE approach, which adds growth factor support with a focus on graft quality and healing</td><td>₹40 to ₹90</td><td>Patients who want additional support for healing and growth</td></tr>
+                <tr><td>Unshaven FUE</td><td>Grafts are extracted and implanted without shaving the head</td><td>₹80 to ₹120</td><td>Working professionals who want a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Your surgeon recommends a technique after assessing your hair loss pattern, donor area and lifestyle. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a> and how it is planned.
         </p>
 
       </div>
@@ -303,7 +250,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Panchkula: Checks and Red Flags</h2>
+    <h2 class="results-title">Hair Loss in Your Twenties: Why Timing Matters</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -314,25 +261,25 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
         <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          Many patients who enquire from Panchkula are in their twenties. Surgeons are generally cautious about operating early: the ISHRS FUE guidelines advise caution in patients under 25, because the final extent of hair loss is difficult to predict at that age.
+        </p>
+        <p class="cs-text">
+          Timing matters because donor hair is limited. A hairline placed too low or too dense too early can look unnatural later if hair continues to recede behind it, and grafts used early cannot be used again. For most young patients the better plan is a clear diagnosis, medical treatment and regular review, with surgery planned once the pattern is predictable.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="A sensible approach by age and pattern" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Your situation</th><th>Usual approach</th></tr></thead>
+            <tbody>
+                <tr><td>Under 25 with early recession</td><td>Diagnosis, medical treatment and review over time</td></tr>
+                <tr><td>Under 25 with rapid thinning</td><td>Assessment of the cause before any surgical plan</td></tr>
+                <tr><td>25 or over with stable, patterned loss</td><td>Surgery may be appropriate after a donor assessment</td></tr>
+                <tr><td>Any age with diffuse thinning</td><td>Diagnosis first, as surgery may not be suitable</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Your consultation starts with the cause of your <a href="<?= base_url('hair-loss') ?>">hair loss</a>, not with a graft count.
         </p>
 
       </div>
@@ -344,7 +291,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Recovery at Home in Panchkula</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -356,14 +303,35 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Panchkula after your procedure, and your follow-up reviews can be done by video where suitable.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Recovery Timeline</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -380,10 +348,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Ludhiana</h2>
+    <h2 class="results-title">Getting from Panchkula to IHT Ludhiana</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,14 +363,17 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Panchkula have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 120 km from Panchkula, around two to two and a half hours by road.
+          Ludhiana is about 120 km from Panchkula, around two to two and a half hours by road. Trains from Chandigarh station, a short drive away, reach Ludhiana in under two hours on the fastest services. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Panchkula patients" tabindex="0">
+        <p class="cs-text">
+          Patients from nearby ">Zirakpur use the same routes.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Panchkula to Ludhiana" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
+                <tr><td>Car or taxi</td><td>Around 2 to 2.5 hours</td><td>Most comfortable on procedure day</td></tr>
+                <tr><td>Train from Chandigarh</td><td>Under 2 hours on the fastest services</td><td>A short drive from Panchkula to the station</td></tr>
             </tbody>
           </table>
         </div>
@@ -413,7 +384,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -428,7 +399,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Panchkula.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -443,14 +414,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -486,6 +449,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Panchkula patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Panchkula patients are treated at IHT's two Ludhiana clinics, about 120 km away or around two to two and a half hours by road. The consultation and most follow-ups can be done by video.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Which hair transplant technique is best?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          No single technique suits everyone. FUE suits most patterned hair loss, Bio-FUE™ adds growth factor support, and unshaven FUE avoids shaving the head. Your surgeon recommends one after assessing your scalp.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Am I too young for a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Surgeons are generally cautious under the age of 25, because the final extent of hair loss is harder to predict. Diagnosis and medical treatment usually come first.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I go back to Panchkula on the same day?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -496,61 +499,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Panchkula patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Panchkula are treated at IHT's Ludhiana clinics, about 120 km away, around two to two and a half hours by road.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Panchkula?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Panchkula on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Panchkula on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Panchkula where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -584,6 +537,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -612,7 +568,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-panchkula#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-panchkula",
       "name": "Hair Transplant Cost in Panchkula: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Panchkula patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost in Panchkula: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +625,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Panchkula patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Panchkula patients are treated at IHT's two Ludhiana clinics, about 120 km away or around two to two and a half hours by road. The consultation and most follow-ups can be done by video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which hair transplant technique is best?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No single technique suits everyone. FUE suits most patterned hair loss, Bio-FUE™ adds growth factor support, and unshaven FUE avoids shaving the head. Your surgeon recommends one after assessing your scalp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I too young for a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Surgeons are generally cautious under the age of 25, because the final extent of hair loss is harder to predict. Diagnosis and medical treatment usually come first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I go back to Panchkula on the same day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home the same evening."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -677,50 +665,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Panchkula patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Panchkula are treated at IHT's Ludhiana clinics, about 120 km away, around two to two and a half hours by road."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Panchkula?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Panchkula on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Panchkula on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Panchkula where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {

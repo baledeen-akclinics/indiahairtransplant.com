@@ -157,6 +157,44 @@
 <section class="internal-white">
   <div class="container">
 
+    <h2 class="results-title">Fitting a Hair Transplant Around Work in Mohali</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          IHT's Ludhiana clinics are open Monday to Sunday, 10:30 am to 6:30 pm, so your procedure can fall on a weekend. Many Mohali professionals choose a Friday or Saturday procedure and use the following days to rest before returning to the office.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="How a hair transplant can fit into a working week" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Step</th><th>How it usually fits</th></tr></thead>
+            <tbody>
+                <tr><td>Video consultation</td><td>During a lunch break or after work, with an initial graft estimate</td></tr>
+                <tr><td>Procedure</td><td>One day at the clinic, often planned before a weekend</td></tr>
+                <tr><td>Back to desk work</td><td>Many patients return within about one to two weeks; your surgeon advises on timing</td></tr>
+                <tr><td>Follow-up reviews</td><td>At month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          If discretion matters, unshaven FUE places grafts without shaving the head, so your appearance changes less during the first weeks. Your surgeon will tell you whether it suits your hair loss pattern.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
     <h2 class="results-title">Hair Transplant Cost for Mohali Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
@@ -208,7 +246,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -248,7 +286,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
@@ -272,7 +310,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Checks and Red Flags When Choosing a Clinic</h2>
@@ -303,7 +341,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Recovery Timeline</h2>
@@ -339,7 +377,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Getting from Mohali to IHT Ludhiana</h2>
@@ -376,7 +414,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -529,6 +567,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -557,7 +598,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-mohali#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-mohali",
       "name": "Hair Transplant Cost in Mohali: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Mohali patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.",
+      "description": "Hair transplant cost in Mohali: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",

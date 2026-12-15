@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Shri Muktsar Sahib, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Shri Muktsar Sahib plan their hair transplant at IHT's Ludhiana clinics, about three hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Shri Muktsar Sahib, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Shri Muktsar Sahib patients plan their hair transplant at IHT's Ludhiana clinics, about three hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Shri Muktsar Sahib: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Shri Muktsar Sahib Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Shri Muktsar Sahib usually plan their treatment around one main journey to Ludhiana. Your initial assessment, graft plan and later reviews can all begin from home by video.
+          Shri Muktsar Sahib is a historic city in south-western Punjab and the headquarters of its district, known across the state for the Mela Maghi held each January in memory of the forty Sikh martyrs of the battle of 1705.
         </p>
         <p class="cs-text">
-          For most patients from Shri Muktsar Sahib, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          Patients from Muktsar and nearby towns such as Malout and Gidderbaha often receive very low per-graft quotes, and want to know whether they are good value. The sections below explain how to compare quotes and plan treatment with as little travel as possible. Patients from Muktsar, and neighbouring <a href="<?= base_url('hair-transplant-in-bathinda') ?>">Bathinda</a>, usually plan around one main journey to IHT's Ludhiana clinics.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Shri Muktsar Sahib patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Shri Muktsar Sahib, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Ludhiana, about 150 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Shri Muktsar Sahib by Technique</h2>
+    <h2 class="results-title">Hair Transplant Cost for Shri Muktsar Sahib Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,12 +131,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
             <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
           </li>
           <li>
             <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
@@ -159,37 +144,10 @@
           </li>
           <li>
             <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
           </li>
         </ul>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair Transplant Cost in Shri Muktsar Sahib by Number of Grafts</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Shri Muktsar Sahib patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +161,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -212,7 +170,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -227,7 +185,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,31 +201,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -279,7 +213,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">No-Cost EMI Options for Shri Muktsar Sahib Patients</h2>
+    <h2 class="results-title">Per-Graft Price or Package? How to Compare Quotes Fairly</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -291,7 +225,22 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+          Quotes in the region vary widely, and the lowest is not always the best value. Some clinics quote per graft, others quote a package or a per-session price, which makes quotes hard to compare. The simplest fix is to convert every quote into the same three numbers: the graft count, the rate per graft and what is included.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="What a complete hair transplant quote should state" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>A complete quote states</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>The planned graft count, in writing</td><td>A package price without a graft count cannot be compared with anything</td></tr>
+                <tr><td>The rate per graft and the technique</td><td>FUE, Bio-FUE™ and unshaven FUE are priced differently</td></tr>
+                <tr><td>Surgeon's fees, operation theatre charges and medication</td><td>A low headline figure can leave these out</td></tr>
+                <tr><td>Who performs each surgical step</td><td>The person extracting and placing grafts affects how many survive</td></tr>
+                <tr><td>Follow-up reviews over the first year</td><td>Results take 9 to 12 months, so follow-up is part of the treatment</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          A very low rate per graft is not always better value. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed.
         </p>
 
       </div>
@@ -303,7 +252,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Shri Muktsar Sahib: Checks and Red Flags</h2>
+    <h2 class="results-title">Planning a Hair Transplant from Shri Muktsar Sahib: A One-Visit Plan</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -314,25 +263,23 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
         <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          Shri Muktsar Sahib is about three hours from Ludhiana by road. With good planning, the whole treatment usually needs only one or two visits, and everything else can happen from home.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="A one-visit plan for Shri Muktsar Sahib patients" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Stage</th><th>What happens</th><th>Where</th></tr></thead>
+            <tbody>
+                <tr><td>Assessment</td><td>Video consultation, scalp photographs and an initial graft estimate</td><td>From home</td></tr>
+                <tr><td>Written plan</td><td>Graft count, technique and cost confirmed before you travel</td><td>From home</td></tr>
+                <tr><td>Procedure day</td><td>A day procedure under local anaesthesia</td><td>At the clinic</td></tr>
+                <tr><td>Journey home</td><td>The same evening, or after resting overnight if you prefer</td><td>Your choice</td></tr>
+                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12</td><td>By video where suitable</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          If your plan needs a second session, it is scheduled once the first has healed, at a time your surgeon recommends, so each trip is planned well in advance.
         </p>
 
       </div>
@@ -344,7 +291,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Recovery at Home in Shri Muktsar Sahib</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -356,14 +303,35 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Shri Muktsar Sahib after your procedure, and your follow-up reviews can be done by video where suitable.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Recovery Timeline</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -380,10 +348,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Ludhiana</h2>
+    <h2 class="results-title">Getting from Shri Muktsar Sahib to IHT Ludhiana</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,14 +363,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Shri Muktsar Sahib have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 150 km from Shri Muktsar Sahib, around three hours by road.
+          Ludhiana is about 150 km from Shri Muktsar Sahib, around three hours by road. Most patients travel by car on the procedure day and return the same evening. Your procedure takes place at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Shri Muktsar Sahib patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Shri Muktsar Sahib to Ludhiana" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
+                <tr><td>Car or taxi</td><td>Around 3 hours</td><td>Most comfortable on procedure day</td></tr>
+                <tr><td>Bus</td><td>Around 3.5 to 4 hours</td><td>Less comfortable after the procedure</td></tr>
             </tbody>
           </table>
         </div>
@@ -413,7 +381,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -428,7 +396,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Shri Muktsar Sahib.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -443,14 +411,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -486,6 +446,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Shri Muktsar Sahib patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Patients from Shri Muktsar Sahib are treated at IHT's two Ludhiana clinics, about 150 km away or around three hours by road.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a very low per-graft price good value?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare written quotes for the same graft count and technique.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many visits will I need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I go back home on the same day?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. A hair transplant at IHT is a day procedure. Some patients prefer to rest overnight before the journey home.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -496,61 +496,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Shri Muktsar Sahib patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Shri Muktsar Sahib are treated at IHT's Ludhiana clinics, about 150 km away, around three hours by road.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Shri Muktsar Sahib?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Shri Muktsar Sahib on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Shri Muktsar Sahib on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Shri Muktsar Sahib where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -584,6 +534,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -612,7 +565,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-shri-muktsar-sahib#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-shri-muktsar-sahib",
       "name": "Hair Transplant Cost in Shri Muktsar Sahib | IHT",
-      "description": "Hair transplant cost for Shri Muktsar Sahib patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost in Shri Muktsar Sahib: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +622,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Shri Muktsar Sahib patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Patients from Shri Muktsar Sahib are treated at IHT's two Ludhiana clinics, about 150 km away or around three hours by road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a very low per-graft price good value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare written quotes for the same graft count and technique."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many visits will I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I go back home on the same day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A hair transplant at IHT is a day procedure. Some patients prefer to rest overnight before the journey home."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -677,50 +662,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Shri Muktsar Sahib patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Shri Muktsar Sahib are treated at IHT's Ludhiana clinics, about 150 km away, around three hours by road."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Shri Muktsar Sahib?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Shri Muktsar Sahib on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Shri Muktsar Sahib on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Shri Muktsar Sahib where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {
