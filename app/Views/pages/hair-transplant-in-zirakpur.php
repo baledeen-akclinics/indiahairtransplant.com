@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;max-width:860px;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:16px 0;background:#000}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -116,7 +116,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-grey iht-video-sec">
   <div class="container">
 
     <h2 class="results-title">Watch Before You Plan Your Hair Transplant from Zirakpur</h2>
@@ -128,12 +128,21 @@
     </div>
 
     <div class="cs-wrap">
+      <div class="cs-img iht-video-col">
+        <div class="iht-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Dhm6LF1fYLQ?rel=0&amp;start=2057" title="Hair transplant video for patients from Zirakpur" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </div>
+
       <div class="cs-content">
 
         <p class="cs-text">
-          If you are still weighing up a hair transplant, the video below answers questions patients often ask before their consultation, from what the procedure involves to what results to expect.
+          If you are still weighing up a hair transplant, take a few minutes to watch this conversation before you book. The video starts at the part most relevant to planning your treatment.
         </p>
-        <div class="iht-video"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/Dhm6LF1fYLQ?rel=0&amp;start=2057" title="Hair transplant video for patients from Zirakpur" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p class="cs-text">
+          Hearing a hair transplant discussed in detail often answers questions you did not know to ask, and makes your consultation more useful.
+        </p>
+        <p class="cs-text">
+          Watch it before your consultation, then bring your questions to IHT's team from Zirakpur.
+        </p>
 
       </div>
     </div>
@@ -530,7 +539,6 @@
         <p class="fa-row"><strong>Written by:</strong> IHT Medical Team</p>
         <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
         <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
-        <p class="fa-row"><strong>Next review:</strong> June 15, 2027</p>
       </div>
     </aside>
 </section>
@@ -560,7 +568,6 @@
         "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
         "url": "https://indiahairtransplant.com/dr-kapil-dua"
       },
-      "lastReviewed": "2026-12-15",
       "about": {
         "@type": "MedicalProcedure",
         "name": "Hair transplant",
