@@ -333,7 +333,7 @@
         </p>
 
         <p class="cs-text">
-          On average, treatment costs may range between INR 45,000 and INR 4,50,000. The final amount varies based on factors such as the surgeon’s experience, clinic location, and the selected technique, including standard FUE or customised approaches like Bio-FUE.
+          On average, treatment costs may range between INR 50,000 and INR 4,50,000. The final amount varies based on factors such as the surgeon’s experience, clinic location, and the selected technique, including standard FUE or customised approaches like Bio-FUE.
         </p>
 
         <p class="cs-text">
@@ -356,7 +356,7 @@
             <tbody>
               <tr>
                 <td>800 – 1000 grafts</td>
-                <td>INR 45,000</td>
+                <td>INR 50,000</td>
                 <td>INR 1,00,000</td>
                 <td>1 Sitting</td>
               </tr>

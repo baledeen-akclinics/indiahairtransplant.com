@@ -471,7 +471,7 @@
         <div class="cs-content">
 
           <p class="cs-text">
-            The hair transplant cost in Kota usually varies because the “right graft count” is different for every patient. Your stage of hair loss, the size of the bald area, donor density, hair thickness, and the technique selected (such as FUE or Bio-FUE) all influence the final quotation. As a broad range, patients often see pricing between Rs. 45,000 to Rs. 4,50,000, but a correct estimate is only possible after scalp examination and donor mapping.
+            The hair transplant cost in Kota usually varies because the “right graft count” is different for every patient. Your stage of hair loss, the size of the bald area, donor density, hair thickness, and the technique selected (such as FUE or Bio-FUE) all influence the final quotation. As a broad range, patients often see pricing between Rs. 50,000 to Rs. 4,50,000, but a correct estimate is only possible after scalp examination and donor mapping.
           </p>
 
           <p class="cs-text">
@@ -498,7 +498,7 @@
               <tbody>
                 <tr>
                   <td>1000 to 1500 grafts</td>
-                  <td>Rs. 40,000 to Rs. 1,20,000</td>
+                  <td>Rs. 50,000 to Rs. 1,20,000</td>
                   <td>1 Sitting</td>
                 </tr>
                 <tr>
@@ -806,7 +806,7 @@
             <i class="faq-ico" aria-hidden="true"></i>
           </button>
           <div class="faq-a" hidden="">
-            Cost commonly depends on graft requirement, stage of hair loss, technique used, and whether single or staged sessions are needed. A broad range many patients see is Rs. 45,000 to Rs. 4,50,000, but accurate estimation requires scalp and donor evaluation.
+            Cost commonly depends on graft requirement, stage of hair loss, technique used, and whether single or staged sessions are needed. A broad range many patients see is Rs. 50,000 to Rs. 4,50,000, but accurate estimation requires scalp and donor evaluation.
           </div>
         </article>
 
@@ -901,7 +901,7 @@
           "name": "What is the expected hair transplant cost for patients from Kota?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cost commonly depends on graft requirement, stage of hair loss, technique used, and whether single or staged sessions are needed. A broad range many patients see is Rs. 45,000 to Rs. 4,50,000, but accurate estimation requires scalp and donor evaluation."
+            "text": "Cost commonly depends on graft requirement, stage of hair loss, technique used, and whether single or staged sessions are needed. A broad range many patients see is Rs. 50,000 to Rs. 4,50,000, but accurate estimation requires scalp and donor evaluation."
           }
         },
         {

@@ -398,7 +398,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
             <tbody>
               <tr>
                 <td>1000–1500 grafts</td>
-                <td>Rs. 40,000</td>
+                <td>Rs. 50,000</td>
                 <td>Rs. 1,20,000</td>
                 <td>1 Sitting</td>
               </tr>

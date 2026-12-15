@@ -87,7 +87,7 @@
             <tbody>
               <tr>
                 <td>1000–1500 grafts</td>
-                <td>Rs. 40,000</td>
+                <td>Rs. 50,000</td>
                 <td>Rs. 1,20,000</td>
                 <td>1 Sitting</td>
               </tr>
@@ -496,7 +496,7 @@
                   </button></h3>
                   <div class="iht-acc-a" hidden>
                     <p><strong>Recommended for:</strong> Patients who prefer discretion and want to avoid visible shaving, especially professionals concerned about appearance during recovery. Learn more about <a href="<?= base_url('unshaven-hair-transplant') ?>">unshaven hair transplant</a>.</p>
-                    <p><strong>Indicative cost range:</strong> Rs. 60–120 per graft</p>
+                    <p><strong>Indicative cost range:</strong> Rs. 80–120 per graft</p>
                     <ul class="iht-acc-list">
                       <li>Performed without shaving, increasing technical difficulty</li>
                       <li>Requires more time and higher surgical precision</li>

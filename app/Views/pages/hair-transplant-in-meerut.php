@@ -480,7 +480,7 @@
             <tbody>
               <tr>
                 <td>1000 to 1500 grafts</td>
-                <td>Rs. 40,000 to Rs. 1,20,000</td>
+                <td>Rs. 50,000 to Rs. 1,20,000</td>
                 <td>1 Sitting</td>
               </tr>
               <tr>
