@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Gurgaon, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Gurgaon (Gurugram) plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, about 30 km away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Gurgaon, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Gurgaon patients plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, about 30 km away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Gurgaon: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Gurgaon Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Gurgaon are often busy professionals who want a procedure that fits around work and a quick return to routine. With IHT's Delhi clinic in Greater Kailash-I about 30 km away, the whole journey from consultation to follow-up fits easily into a normal week.
+          Gurgaon, now officially Gurugram, is one of India's leading corporate hubs, with offices of many Fortune 500 companies across Cyber City and the business districts along NH-48. For many residents, the main questions about a hair transplant are practical: how much time away from work it needs, whether colleagues will notice and how to fit appointments into a busy week.
         </p>
         <p class="cs-text">
-          For most patients from Gurgaon, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          Gurgaon patients plan their treatment at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, about 30 km away. That is close enough to attend in person, and the consultation and most follow-ups can also be done by video, so the whole process needs very little time out of the office.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Gurgaon patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Gurgaon, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Delhi, about 30 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Gurgaon by Technique</h2>
+    <h2 class="results-title">Fitting a Hair Transplant Around a Gurgaon Work Schedule</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,24 +131,21 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          IHT's Delhi clinic is open Monday to Sunday, 10:30 am to 6:30 pm, so your consultation or procedure can fall on a weekend. Many working patients choose a Friday or Saturday procedure and use the following days to rest before returning to work.
         </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
-          </li>
-          <li>
-            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
-            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
-          </li>
-          <li>
-            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
-          </li>
-        </ul>
+        <div class="iht-table-wrap" role="region" aria-label="How a hair transplant can fit into a working week" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Step</th><th>How it usually fits</th></tr></thead>
+            <tbody>
+                <tr><td>Video consultation</td><td>During a lunch break or after work, with an initial graft estimate</td></tr>
+                <tr><td>Procedure</td><td>One day at the clinic, often planned before a weekend</td></tr>
+                <tr><td>Back to desk work</td><td>Many patients return within about one to two weeks; your surgeon advises on timing</td></tr>
+                <tr><td>Follow-up reviews</td><td>At month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
+          If discretion matters, unshaven FUE (₹80 to ₹120 per graft) places grafts without shaving the head, so your appearance changes less during the first weeks. Your surgeon will tell you whether it suits your hair loss pattern.
         </p>
 
       </div>
@@ -175,7 +157,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Gurgaon by Number of Grafts</h2>
+    <h2 class="results-title">Air Quality and Aftercare in Gurgaon</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -187,9 +169,50 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
+          Air quality across Delhi NCR usually worsens in winter, especially in November and December, when Gurugram often records readings in the 'poor' to 'very poor' range, according to Central Pollution Control Board bulletins.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Gurgaon patients" tabindex="0">
+        <p class="cs-text">
+          In the first weeks after surgery, the usual advice is to keep the scalp clean, follow your washing routine closely and limit long periods outdoors. Some Gurgaon patients therefore prefer to schedule their procedure outside the November to December smog period. If your procedure falls in winter, your doctor will give you aftercare instructions suited to the season.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Hair Transplant Cost for Gurgaon Patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+        </p>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>FUE: ₹40 to ₹70 per graft</h3>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
+          </li>
+          <li>
+            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
+            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
+          </li>
+          <li>
+            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
+          </li>
+        </ul>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +226,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -212,7 +235,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">How Many Grafts Will You Need?</h2>
@@ -227,7 +250,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
           <table class="iht-cost-table">
@@ -243,31 +266,7 @@
           </table>
         </div>
         <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
         </p>
 
       </div>
@@ -279,7 +278,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">No-Cost EMI Options for Gurgaon Patients</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -291,7 +290,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -303,7 +302,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Gurgaon: Checks and Red Flags</h2>
+    <h2 class="results-title">Checks and Red Flags When Choosing a Clinic</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -314,25 +313,15 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
         <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
+          <li>Ask who plans your hairline and performs the key surgical steps</li>
+          <li>Ask for your graft count and per-graft rate in writing</li>
+          <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
+          <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
+          <li>Avoid pressure to book on the same day with a time-limited discount</li>
         </ul>
         <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery.
         </p>
 
       </div>
@@ -344,7 +333,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Recovery at Home in Gurgaon</h2>
+    <h2 class="results-title">Recovery Timeline</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -355,15 +344,12 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Gurgaon after your procedure, and your follow-up reviews can be done by video where suitable.
-        </p>
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -383,7 +369,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Delhi</h2>
+    <h2 class="results-title">Getting from Gurgaon to IHT Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,16 +381,20 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Gurgaon have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Delhi is about 30 km from Gurgaon, around 35 to 60 minutes by car depending on traffic, or by Delhi Metro to Greater Kailash station.
+          IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market. The road distance from Gurgaon is about 30 km, which usually takes 35 to 60 minutes depending on traffic. By Delhi Metro, take the Yellow Line from Gurgaon towards Hauz Khas and change to the Magenta Line for Greater Kailash station.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinic in Delhi for Gurgaon patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Gurgaon to IHT Delhi" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Delhi (Greater Kailash-I)</td><td>M-20, Greater Kailash-I, near M Block Market, New Delhi</td></tr>
+                <tr><td>Car or taxi</td><td>35 to 60 minutes</td><td>Best on procedure day, as someone should drive you home</td></tr>
+                <tr><td>Delhi Metro</td><td>Around 40 to 60 minutes</td><td>Yellow Line, then Magenta Line to Greater Kailash station</td></tr>
             </tbody>
           </table>
         </div>
+        <p class="cs-text">
+          Patients from <a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a> reach the same station directly on the Magenta Line.
+        </p>
 
       </div>
     </div>
@@ -427,7 +417,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Delhi or travel from Gurgaon.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -442,14 +432,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -485,6 +467,46 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Gurgaon patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Gurgaon patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I, about 30 km away, usually 35 to 60 minutes by road.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I have my consultation or procedure on a weekend?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. IHT's Delhi clinic is open Monday to Sunday, 10:30 am to 6:30 pm, including weekends.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I reach the clinic by metro from Gurgaon?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. Take the Yellow Line towards Hauz Khas and change to the Magenta Line for Greater Kailash station. On the day of your procedure, travelling home by car is more comfortable.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Will my colleagues notice that I have had a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Redness and small crusts are common in the first week or two. Many patients plan the procedure before a weekend or a few days off, and unshaven FUE can make the change less noticeable.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -495,61 +517,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Gurgaon patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Gurgaon are treated at IHT's Delhi clinic in Greater Kailash-I, about 30 km away, around 35 to 60 minutes by car depending on traffic, or by Delhi Metro to Greater Kailash station.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Gurgaon?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Gurgaon on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Gurgaon on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Gurgaon where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -611,7 +583,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-gurgaon#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-gurgaon",
       "name": "Hair Transplant Cost in Gurgaon: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -668,6 +640,38 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Gurgaon patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gurgaon patients are treated at IHT's Delhi clinic at M-20, Greater Kailash-I, about 30 km away, usually 35 to 60 minutes by road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have my consultation or procedure on a weekend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. IHT's Delhi clinic is open Monday to Sunday, 10:30 am to 6:30 pm, including weekends."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I reach the clinic by metro from Gurgaon?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Take the Yellow Line towards Hauz Khas and change to the Magenta Line for Greater Kailash station. On the day of your procedure, travelling home by car is more comfortable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my colleagues notice that I have had a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Redness and small crusts are common in the first week or two. Many patients plan the procedure before a weekend or a few days off, and unshaven FUE can make the change less noticeable."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -676,50 +680,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Gurgaon patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Gurgaon are treated at IHT's Delhi clinic in Greater Kailash-I, about 30 km away, around 35 to 60 minutes by car depending on traffic, or by Delhi Metro to Greater Kailash station."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Gurgaon?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Gurgaon on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Gurgaon on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Gurgaon where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {

@@ -148,7 +148,7 @@ switch ($url) {
         
         case 'hair-transplant-in-gurgaon':
             $metaHtml  = '<title>Hair Transplant Cost in Gurgaon: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-gurgaon" />';
             break;
         
@@ -232,7 +232,7 @@ switch ($url) {
         
         case 'hair-transplant-in-mohali':
             $metaHtml  = '<title>Hair Transplant Cost in Mohali: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Mohali patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Mohali patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-mohali" />';
             break;
         
