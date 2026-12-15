@@ -45,7 +45,7 @@
           <span>Procedures Done</span>
         </div>
         <div class="iht-popup-stat">
-          <strong>20 Years</strong>
+          <strong>20+ Years</strong>
           <span>Experience</span>
         </div>
         <div class="iht-popup-stat">
