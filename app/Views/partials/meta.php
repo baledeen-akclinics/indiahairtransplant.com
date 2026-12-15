@@ -153,8 +153,8 @@ switch ($url) {
             break;
         
         case 'hair-transplant-in-chandigarh':
-            $metaHtml  = '<title>Hair Transplant Clinic in Chandigarh – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Chandigarh offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Chandigarh: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Chandigarh and Tricity patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-chandigarh" />';
             break;
         
