@@ -123,122 +123,122 @@ switch ($url) {
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/fut-hair-transplant" />';
         break;
         case 'hair-transplant-in-bangalore':
-            $metaHtml  = '<title>Hair Transplant Clinic in Bangalore – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Bangalore offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Bangalore: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Bangalore at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-bangalore" />';
             break;
         
         case 'hair-transplant-in-delhi':
-            $metaHtml  = '<title>Hair Transplant Clinic in Delhi – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Delhi offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Delhi: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Delhi at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-delhi" />';
             break;
         
         case 'hair-transplant-in-ludhiana':
-            $metaHtml  = '<title>Hair Transplant in Ludhiana | FUE & Bio-FUE | IHT Clinic</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant in Ludhiana at IHT Clinic. FUE & Bio-FUE procedures by qualified surgeons since 2007. Transparent graft-based pricing. Book a consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Ludhiana: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost in Ludhiana at IHT: per-graft rates, cost by graft count, no-cost EMI, results and clinic details, open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-ludhiana" />';
             break;
         
         case 'hair-transplant-in-noida':
-            $metaHtml  = '<title>Hair Transplant Clinic in Noida – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Noida offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Noida: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Noida patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-noida" />';
             break;
         
         case 'hair-transplant-in-gurgaon':
-            $metaHtml  = '<title>Hair Transplant Cost in Gurgaon – Planning & Consultation</title>';
-            $metaHtml .= '<meta name="description" content="Understand hair transplant cost factors for Gurgaon patients, who consult and undergo treatment at IHT\'s Delhi clinic with experienced surgeons. Book a free consultation.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Gurgaon: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Gurgaon patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-gurgaon" />';
             break;
         
         case 'hair-transplant-in-chandigarh':
             $metaHtml  = '<title>Hair Transplant Cost in Chandigarh: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Chandigarh and Tricity patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Chandigarh patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-chandigarh" />';
             break;
         
         case 'hair-transplant-in-jalandhar':
-            $metaHtml  = '<title>Hair Transplant Clinic in Jalandhar – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Jalandhar offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Jalandhar: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Jalandhar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-jalandhar" />';
             break;
         
         case 'hair-transplant-in-amritsar':
-            $metaHtml  = '<title>Hair Transplant Clinic in Amritsar – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Amritsar offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Amritsar: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Amritsar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-amritsar" />';
             break;
         
         case 'hair-transplant-in-bathinda':
-            $metaHtml  = '<title>Hair Transplant Clinic in Bathinda – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Bathinda offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Bathinda: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Bathinda patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-bathinda" />';
             break;
         
         case 'hair-transplant-in-patiala':
-            $metaHtml  = '<title>Hair Transplant Clinic in Patiala – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Patiala offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Patiala: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Patiala patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-patiala" />';
             break;
         
         case 'hair-transplant-in-fazilka':
-            $metaHtml  = '<title>Hair Transplant Clinic in Fazilka – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Fazilka offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Fazilka: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Fazilka patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-fazilka" />';
             break;
         
         case 'hair-transplant-in-shri-muktsar-sahib':
-            $metaHtml  = '<title>Hair Transplant Clinic in Shri Muktsar Sahib – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Shri Muktsar Sahib offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Shri Muktsar Sahib | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Shri Muktsar Sahib patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-shri-muktsar-sahib" />';
             break;
         
         case 'hair-transplant-in-sri-ganganagar':
-            $metaHtml  = '<title>Hair Transplant Clinic in Sri Ganganagar – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Sri Ganganagar offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Sri Ganganagar | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Sri Ganganagar patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-sri-ganganagar" />';
             break;
         
         case 'hair-transplant-in-hanumangarh':
-            $metaHtml  = '<title>Hair Transplant Clinic in Hanumangarh – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Hanumangarh offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Hanumangarh: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Hanumangarh patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-hanumangarh" />';
             break;
         
         case 'hair-transplant-in-kota':
-            $metaHtml  = '<title>Hair Transplant Clinic in Kota – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Kota offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Kota: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Kota patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-kota" />';
             break;
         
         case 'hair-transplant-in-jaipur':
-            $metaHtml  = '<title>Hair Transplant Clinic in Jaipur – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Jaipur offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Jaipur: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Jaipur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-jaipur" />';
             break;
         
         case 'hair-transplant-in-agra':
-            $metaHtml  = '<title>Hair Transplant Clinic in Agra – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Agra offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Agra: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Agra patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-agra" />';
             break;
         
         case 'hair-transplant-in-meerut':
-            $metaHtml  = '<title>Hair Transplant Clinic in Meerut – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Meerut offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Meerut: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Meerut patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-meerut" />';
             break;
         
         case 'hair-transplant-in-mohali':
-            $metaHtml  = '<title>Hair Transplant Clinic in Mohali – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Mohali offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Mohali: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Mohali patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-mohali" />';
             break;
         
         case 'hair-transplant-in-panchkula':
-            $metaHtml  = '<title>Hair Transplant Clinic in Panchkula – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Panchkula offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Panchkula: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Panchkula patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-panchkula" />';
             break;
         
@@ -251,14 +251,14 @@ switch ($url) {
         
         /* Correct spelling: Zirakpur (not zirkpur) */
         case 'hair-transplant-in-zirakpur':
-            $metaHtml  = '<title>Hair Transplant Clinic in Zirakpur – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Zirakpur offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Zirakpur: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Zirakpur patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-zirakpur" />';
             break;
         
         case 'hair-transplant-in-morinda':
-            $metaHtml  = '<title>Hair Transplant Clinic in Morinda – Cost & Expert Surgeons</title>';
-            $metaHtml .= '<meta name="description" content="Trusted hair transplant clinic in Morinda offering advanced Bio-FUE and FUE procedures by experienced surgeons. Transparent graft cost and personalised planning. Book your free consultation today.">';
+            $metaHtml  = '<title>Hair Transplant Cost in Morinda: Per-Graft Price | IHT</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-morinda" />';
             break;
 

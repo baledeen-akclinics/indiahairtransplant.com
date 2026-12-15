@@ -40,7 +40,7 @@
 
 <section class="results-section" id="results" aria-labelledby="resultsHeading">
   <div class="container">
-    <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Chandigarh and Tricity Patients</h2>
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Chandigarh Patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -107,7 +107,7 @@
           Chandigarh, Mohali and Panchkula give patients a wide choice of hair transplant clinics. That choice is a good thing, and it makes sense to compare clinics on what really shapes your result: who plans and performs your surgery, how your donor area is protected for the future and how clearly the cost is explained.
         </p>
         <p class="cs-text">
-          For most Tricity patients, planning is simple. You can start with a video consultation from home in Chandigarh, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          For most patients from Chandigarh, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Chandigarh patients" tabindex="0">
           <table class="iht-cost-table">
@@ -115,6 +115,7 @@
             <tbody>
                 <tr><td>First step</td><td>Video consultation from Chandigarh, with an initial graft estimate</td></tr>
                 <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
+                <tr><td>Travel to IHT</td><td>Ludhiana, about 100 to 110 km</td></tr>
                 <tr><td>Visits needed</td><td>One to two in total</td></tr>
                 <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
                 <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
@@ -186,7 +187,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment. Patients from Chandigarh receive the same transparent, graft-based pricing as every IHT patient.
+          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Chandigarh patients" tabindex="0">
           <table class="iht-cost-table">
@@ -355,7 +356,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Chandigarh on the day of your procedure, and your follow-up reviews can be done by video where suitable.
+          Most of your recovery happens comfortably at home. You travel back to Chandigarh after your procedure, and your follow-up reviews can be done by video where suitable.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
@@ -394,7 +395,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Chandigarh and the Tricity have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, both open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 100 to 110 km from Chandigarh, around two hours by car, train or bus, which makes the procedure an easy day trip.
+          Patients from Chandigarh have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 100 to 110 km from Chandigarh, around two hours by car, train or bus.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Chandigarh patients" tabindex="0">
           <table class="iht-cost-table">
@@ -427,7 +428,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, with care led by two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Chandigarh.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Chandigarh.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -499,7 +500,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Patients from Chandigarh and the Tricity are treated at IHT's two Ludhiana clinics, in Sarabha Nagar and South City, about two hours from Chandigarh by road or train.
+          Patients from Chandigarh are treated at IHT's Ludhiana clinics, about 100 to 110 km away, around two hours by car, train or bus.
         </div>
       </article>
 
@@ -611,7 +612,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-chandigarh#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-chandigarh",
       "name": "Hair Transplant Cost in Chandigarh: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Chandigarh and Tricity patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost for Chandigarh patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -679,7 +680,7 @@
           "name": "Where do Chandigarh patients have their hair transplant at IHT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Patients from Chandigarh and the Tricity are treated at IHT's two Ludhiana clinics, in Sarabha Nagar and South City, about two hours from Chandigarh by road or train."
+            "text": "Patients from Chandigarh are treated at IHT's Ludhiana clinics, about 100 to 110 km away, around two hours by car, train or bus."
           }
         },
         {

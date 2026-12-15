@@ -1,191 +1,604 @@
 <?= $this->extend('layouts/app') ?>
+
+<?= $this->section('styles') ?>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}</style>
+<?= $this->endSection() ?>
+
 <?= $this->section('content') ?>
 
 <div class="iht-about">
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-  <!-- ============ BANNER ============ -->
-  <section class="page-hero" role="banner" aria-label="Hair Transplant in Noida Banner">
-    <div class="container wrap">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="<?= base_url() ?>">Home</a>
-        <span class="sep">›</span>
+<section class="page-hero" role="banner" aria-label="Hair Transplant Cost in Noida banner">
+  <div class="container wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="<?= base_url() ?>">Home</a>
+      <span class="sep">›</span>
+      <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
+      <span class="sep">›</span>
+      <span aria-current="page">Hair Transplant Cost in Noida</span>
+    </nav>
 
-        <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
-        <span class="sep">›</span>
+    <h1 class="page-title">Hair Transplant Cost in Noida</h1>
+    <p class="page-sub">Transparent graft-based pricing, no-cost EMI and expert surgical care for patients from Noida, Greater Noida and nearby sectors.</p>
+    <?= $this->include('partials/hero-consult-cta') ?>
+  </div>
+</section>
 
-        <span aria-current="page">Hair Transplant in Noida</span>
-      </nav>
-
-      <h1 class="page-title">Hair Transplant in Noida</h1>
-      <p class="page-sub">
-        Looking for a trusted hair transplant clinic in Noida? At IHT, every procedure is carefully planned and performed by qualified surgeons with customised hairline design, precise graft placement, and long-term donor area preservation.
-      </p>
-      <?= $this->include('partials/hero-consult-cta') ?>
+<section class="internal-grey">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text">
+          <strong>Quick answer:</strong> For patients from Noida, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Noida plan their hair transplant at IHT's Delhi clinic in Greater Kailash-I, usually under an hour away, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+        </p>
+      </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ============ MEDIA INTRO ============ -->
-  <section class="internal-white">
-    <div class="container">
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Noida Patients</h2>
 
-      <h2 class="results-title">Hair Transplant in Noida: Advanced Techniques & Trusted Care</h2>
-
-      <div class="results-divider">
-        <span class="line"></span>
-        <span class="cross">✚</span>
-        <span class="line"></span>
-      </div>
-
-      <div class="cs-wrap">
-        <div class="cs-content">
-
-          <p class="cs-text">
-            Hair thinning often begins gradually. You may notice a widening hairline, thinning crown, or reduced density while styling your hair. In a growing corporate and residential hub like Noida, appearance and confidence are closely connected. Many individuals searching for a hair transplant in Noida are looking for a permanent medical solution rather than temporary cosmetic fixes.
-          </p>
-
-          <p class="cs-text">
-            India Hair Transplant (IHT) is trusted by patients from Noida and across NCR for its ethical planning, surgical precision, and natural-looking results. Public figures and professionals prefer IHT for its structured approach, privacy standards, and long-term donor safety.
-          </p>
-
-          <p class="cs-text">
-            At IHT, every procedure begins with a detailed scalp assessment, graft calculation, customised hairline design, and donor preservation planning. Surgeries are performed by qualified surgeons using advanced techniques that focus on correct angulation, balanced density, and lasting stability.
-          </p>
-
-          <p class="cs-text">
-            If you are considering a hair transplant in Noida, book a detailed consultation to understand graft requirements, technique suitability, and transparent cost estimation based on medical evaluation.
-          </p>
-
-        </div>
-      </div>
-
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
     </div>
-  </section>
 
-
-  <!-- ============ RESULTS SECTION ============ -->
-  <section class="results-section" id="results">
-    <div class="container">
-      <h2 class="results-title">Hair Transplant Results Delivered at IHT</h2>
-
-      <div class="results-divider">
-        <span class="line"></span>
-        <span class="cross">✚</span>
-        <span class="line"></span>
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
       </div>
-
-      <div class="results-carousel" role="region" aria-label="Before & After Hair Transplant Results in Noida">
-        <button class="rc-arrow rc-prev" type="button">‹</button>
-
-        <div class="rc-track">
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT - patient 1"></div></figure>
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT - patient 2"></div></figure>
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT - patient 3"></div></figure>
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT - patient 4"></div></figure>
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT - patient 5"></div></figure>
-          <figure class="rc-slide"><div class="rc-card"><img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT - patient 6"></div></figure>
-        </div>
-
-        <button class="rc-arrow rc-next" type="button">›</button>
-      </div>
-
-      <p class="results-text">
-        These results reflect careful graft planning, surgical expertise, and medically supervised execution. Real patient testimonials help individuals understand recovery timelines and long-term outcome expectations.
-      </p>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
     </div>
-  </section>
 
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 
-  <!-- ============ COST SECTION ============ -->
-  <section class="internal-white">
-    <div class="container">
+<section class="internal-white">
+  <div class="container">
 
-      <h2 class="results-title">Average Hair Transplant Cost in Noida Based on Graft Requirement</h2>
+    <h2 class="results-title">Planning a Hair Transplant in Noida: What to Know First</h2>
 
-      <div class="results-divider">
-        <span class="line"></span>
-        <span class="cross">✚</span>
-        <span class="line"></span>
-      </div>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
 
+    <div class="cs-wrap">
       <div class="cs-content">
 
         <p class="cs-text">
-          The cost of a hair transplant in Noida usually ranges from Rs. 55,000 to Rs. 4,20,000 depending on the number of grafts required, the technique used, and overall case complexity.
+          For patients from Noida, IHT's Delhi clinic in Greater Kailash-I is a short trip by road or metro. That makes it easy to attend your consultation and procedure in person without taking extended time away from work.
         </p>
-
         <p class="cs-text">
-          The final cost is determined only after detailed scalp analysis and donor area assessment during consultation.
+          For most patients from Noida, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
         </p>
-
-        <!-- City comparison table excluding Noida -->
-        <div class="iht-table-wrap">
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Noida patients" tabindex="0">
           <table class="iht-cost-table">
-            <thead>
-              <tr>
-                <th>City</th>
-                <th>Cost on Lower Side (Rs.)</th>
-                <th>Cost on Higher Side (Rs.)</th>
-              </tr>
-            </thead>
+            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
             <tbody>
-              <tr><td>Delhi</td><td>Rs. 60,000</td><td>Rs. 4,50,000+</td></tr>
-              <tr><td>Mumbai</td><td>Rs. 90,000</td><td>Rs. 4,50,000+</td></tr>
-              <tr><td>Bangalore</td><td>Rs. 85,000</td><td>Rs. 4,00,000+</td></tr>
-              <tr><td>Chandigarh</td><td>Rs. 50,000</td><td>Rs. 3,50,000+</td></tr>
-              <tr><td>Ludhiana</td><td>Rs. 50,000</td><td>Rs. 4,50,000+</td></tr>
+                <tr><td>First step</td><td>Video consultation from Noida, with an initial graft estimate</td></tr>
+                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
+                <tr><td>Travel to IHT</td><td>Delhi, about 15 to 30 km, depending on your sector</td></tr>
+                <tr><td>Visits needed</td><td>One to two in total</td></tr>
+                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
+                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
+                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
+                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
             </tbody>
           </table>
         </div>
 
       </div>
     </div>
-  </section>
 
+  </div>
+</section>
 
-  <?= $this->include('partials/location') ?>
+<section class="internal-grey">
+  <div class="container">
 
+    <h2 class="results-title">Hair Transplant Cost in Noida by Technique</h2>
 
-  <!-- ============ FAQ SECTION ============ -->
-  <section class="results-section faq-sec faq--light">
-    <div class="container">
-      <h2 class="results-title">FAQs</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
 
-      <div class="results-divider">
-        <span class="line"></span><span class="cross">+</span><span class="line"></span>
-      </div>
+    <div class="cs-wrap">
+      <div class="cs-content">
 
-      <div class="faq-list">
-
-        <article class="faq-item">
-          <button class="faq-q"><span>What is the cost of hair transplant in Noida?</span></button>
-          <div class="faq-a">Hair transplant cost in Noida generally ranges from Rs. 55,000 to Rs. 4,20,000 depending on graft requirement and case complexity.</div>
-        </article>
-
-        <article class="faq-item">
-          <button class="faq-q"><span>Is Noida water quality responsible for hair fall?</span></button>
-          <div class="faq-a">In some individuals, hard water, pollution exposure, and work-related stress may worsen dryness or breakage. A medical evaluation helps determine if thinning is temporary or pattern hair loss.</div>
-        </article>
-
-        <article class="faq-item">
-          <button class="faq-q"><span>How long does it take to see results?</span></button>
-          <div class="faq-a">New hair growth usually starts around 3 to 4 months after surgery, with full visible results appearing between 10 to 12 months.</div>
-        </article>
-
-        <article class="faq-item">
-          <button class="faq-q"><span>Who performs the hair transplant surgery?</span></button>
-          <div class="faq-a">At IHT, critical surgical steps such as graft extraction, hairline design, and implantation are performed by qualified surgeons.</div>
-        </article>
-
-        <article class="faq-item">
-          <button class="faq-q"><span>How can I book consultation?</span></button>
-          <div class="faq-a">You can call <a href="tel:+919780983427">+91 97809 83427</a> or message us on <a href="https://wa.akclinics.com/AKC3355" target="_blank" rel="noopener">WhatsApp</a> to schedule a detailed consultation.</div>
-        </article>
+        <p class="cs-text">
+          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+        </p>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>FUE: ₹40 to ₹70 per graft</h3>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
+          </li>
+          <li>
+            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
+            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
+          </li>
+          <li>
+            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
+            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
+          </li>
+        </ul>
+        <p class="cs-text">
+          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
+        </p>
 
       </div>
     </div>
-  </section>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Hair Transplant Cost in Noida by Number of Grafts</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Noida patients" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
+            <tbody>
+                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
+                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
+                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
+                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
+                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
+                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">How Many Grafts Will You Need?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Norwood stage</th><th>Typical area treated</th><th>Estimated total grafts</th></tr></thead>
+            <tbody>
+                <tr><td>Stage 2A to 3</td><td>Hairline and temples</td><td>1,400 to 2,400</td></tr>
+                <tr><td>Stage 3 vertex</td><td>Hairline and crown</td><td>1,800 to 3,200</td></tr>
+                <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
+                <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
+                <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
+                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>3,200 to 6,400</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">No-Cost EMI Options for Noida Patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Choosing a Hair Transplant Clinic in Noida: Checks and Red Flags</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
+        <ul class="feature-list">
+          <li>Who plans your hairline and performs the key surgical steps?</li>
+          <li>Is your graft count and per-graft rate given in writing?</li>
+          <li>How many grafts can your donor area safely give, now and in future?</li>
+          <li>What follow-up care is included over the first 12 months?</li>
+          <li>Are results shown with graft counts and timelines, not just photographs?</li>
+        </ul>
+        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
+        <ul class="feature-list">
+          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
+          <li>A very low per-graft rate with no written breakdown of what is included</li>
+          <li>No clear answer about who performs the surgery</li>
+          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
+          <li>Guarantees of full density or a fixed result</li>
+          <li>Pressure to book on the same day with a time-limited discount</li>
+        </ul>
+        <p class="cs-text">
+          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Recovery at Home in Noida</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Most of your recovery happens comfortably at home. You travel back to Noida after your procedure, and your follow-up reviews can be done by video where suitable.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
+            <tbody>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
+                <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
+                <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Your Visit to IHT Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Patients from Noida have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic in Greater Kailash-I</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Delhi is about 15 to 30 km, depending on your sector from Noida, usually 30 to 60 minutes by road, or by Delhi Metro on the Magenta Line to Greater Kailash station.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="IHT clinic in Delhi for Noida patients" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <tbody>
+                <tr><td>IHT Clinic, Delhi (Greater Kailash-I)</td><td>M-20, Greater Kailash-I, near M Block Market, New Delhi</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Your Surgical Team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Delhi or travel from Noida.
+        </p>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon</h3>
+            <p>ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of the Association of Hair Restoration Surgeons of India (AHRS India); Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</p>
+          </li>
+          <li>
+            <h3>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon</h3>
+            <p>MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025. Brings a dermatologist's approach to diagnosing the cause of hair loss and planning medical care alongside surgery.</p>
+          </li>
+        </ul>
+        <p class="cs-text">
+          Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
+        </p>
+        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
+        <ul class="feature-list">
+          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
+          <li>Your hairline is designed to suit your face, age and future hair loss</li>
+          <li>Your donor area is protected, with grafts planned for the long term</li>
+          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
+          <li>Your progress is reviewed at set points over the first 12 months</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="iht-cta-strip">
+  <div class="container iht-cta-wrap">
+    <p class="iht-cta-text">Planning your hair transplant from Noida? Book a video consultation for a personalised graft plan and cost estimate.</p>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
+  </div>
+</section>
+
+<section class="results-section faq-sec faq--light">
+  <div class="container">
+    <h2 class="results-title">Frequently Asked Questions</h2>
+    <div class="results-divider">
+      <span class="line"></span><span class="cross">+</span><span class="line"></span>
+    </div>
+
+    <div class="faq-list" id="faqList">
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How much does a hair transplant cost in Noida?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          For Noida patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How much do 2,000 grafts cost?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Where do Noida patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Patients from Noida are treated at IHT's Delhi clinic in Greater Kailash-I, about 15 to 30 km, depending on your sector away, usually 30 to 60 minutes by road, or by Delhi Metro on the Magenta Line to Greater Kailash station.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I start with a video consultation from Noida?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I go back to Noida on the same day?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. A hair transplant at IHT is a day procedure, so you can return home to Noida on the same day.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many visits will I need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Noida where suitable.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available for a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>What does the hair transplant cost include?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can PRP or GFC therapy be combined with a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>When will I see the final result?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+    <div class="cs-wrap">
+      <div class="cs-content">
+        <p class="cs-text"><strong>Medical references</strong></p>
+        <ul class="feature-list">
+          <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+    <aside class="faq-author faq-author--ak">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
+      <div class="fa-meta">
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
+      </div>
+    </aside>
+</section>
 
 </div>
 
@@ -194,54 +607,135 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-transplant-in-noida#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-noida",
+      "name": "Hair Transplant Cost in Noida: Per-Graft Price | IHT",
+      "description": "Hair transplant cost for Noida patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
+        "url": "https://indiahairtransplant.com/",
+        "name": "India Hair Transplant (IHT)"
+      },
+      "dateModified": "2026-12-15",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "Dr. Kapil Dua",
+        "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Hair transplant",
+        "procedureType": "https://schema.org/SurgicalProcedure",
+        "bodyLocation": "Scalp"
       }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Transplant",
+          "item": "https://indiahairtransplant.com/hair-transplant"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hair Transplant Cost in Noida",
+          "item": "https://indiahairtransplant.com/hair-transplant-in-noida"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the cost of hair transplant in Noida?",
+          "name": "How much does a hair transplant cost in Noida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant cost in Noida generally ranges from Rs. 55,000 to Rs. 4,20,000 depending on graft requirement and case complexity."
+            "text": "For Noida patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120."
           }
         },
         {
           "@type": "Question",
-          "name": "Is Noida water quality responsible for hair fall?",
+          "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In some individuals, hard water, pollution exposure, and work-related stress may worsen dryness or breakage. A medical evaluation helps determine if thinning is temporary or pattern hair loss."
+            "text": "With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently."
           }
         },
         {
           "@type": "Question",
-          "name": "How long does it take to see results?",
+          "name": "Where do Noida patients have their hair transplant at IHT?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "New hair growth usually starts around 3 to 4 months after surgery, with full visible results appearing between 10 to 12 months."
+            "text": "Patients from Noida are treated at IHT's Delhi clinic in Greater Kailash-I, about 15 to 30 km, depending on your sector away, usually 30 to 60 minutes by road, or by Delhi Metro on the Magenta Line to Greater Kailash station."
           }
         },
         {
           "@type": "Question",
-          "name": "Who performs the hair transplant surgery?",
+          "name": "Can I start with a video consultation from Noida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At IHT, critical surgical steps such as graft extraction, hairline design, and implantation are performed by qualified surgeons."
+            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I book consultation?",
+          "name": "Can I go back to Noida on the same day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You can call or WhatsApp +91-97799-44207 to schedule a detailed consultation."
+            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Noida on the same day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many visits will I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Noida where suitable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available for a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the hair transplant cost include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can PRP or GFC therapy be combined with a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where suitable. Your doctor may recommend PRP or GFC therapy to support existing hair alongside your transplant plan. This is decided after your scalp assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see the final result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
           }
         }
       ]
