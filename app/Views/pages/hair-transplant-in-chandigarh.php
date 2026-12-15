@@ -331,7 +331,7 @@
           <li>Pressure to book on the same day with a time-limited discount</li>
         </ul>
         <p class="cs-text">
-          At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
+          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
         </p>
 
       </div>
@@ -369,6 +369,9 @@
             </tbody>
           </table>
         </div>
+        <p class="cs-text">
+          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+        </p>
 
       </div>
     </div>
@@ -402,8 +405,29 @@
             </tbody>
           </table>
         </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Your Surgical Team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
         <p class="cs-text">
-          Your procedure is performed by IHT's experienced hair transplant surgeons, with care led by Dr Kapil Dua, ABHRS Diplomate and Past President of the International Society of Hair Restoration Surgery (ISHRS), together with Dr Aman Dua, Chief Dermatologist and Past President of AHRS India.
+          Your procedure is performed by IHT's experienced hair transplant surgeons, with care led by <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>, ABHRS Diplomate and Past President of the International Society of Hair Restoration Surgery (ISHRS), together with Dr Aman Dua, Chief Dermatologist and Past President of AHRS India.
         </p>
 
       </div>
@@ -510,6 +534,16 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Can PRP or GFC therapy be combined with a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>When will I see the final result?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -539,7 +573,7 @@
     <aside class="faq-author faq-author--ak">
       <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> Dr. Kapil Dua, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
         <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
       </div>
     </aside>
@@ -665,6 +699,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can PRP or GFC therapy be combined with a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where suitable. Your doctor may recommend PRP or GFC therapy to support existing hair alongside your transplant plan. This is decided after your scalp assessment."
           }
         },
         {
