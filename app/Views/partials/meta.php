@@ -258,7 +258,7 @@ switch ($url) {
         
         case 'hair-transplant-in-morinda':
             $metaHtml  = '<title>Hair Transplant Cost in Morinda: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.">';
+            $metaHtml .= '<meta name="description" content="Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-morinda" />';
             break;
 

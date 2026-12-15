@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Morinda, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Morinda plan their hair transplant at IHT's Ludhiana clinics, about an hour and a half away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Morinda, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Morinda patients plan their hair transplant at IHT's Ludhiana clinics, about an hour and a half away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -92,7 +92,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Planning a Hair Transplant in Morinda: What to Know First</h2>
+    <h2 class="results-title">Hair Transplant for Patients in Morinda and Rupnagar District</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -104,26 +104,11 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Morinda is one of the closest towns to IHT's Ludhiana clinics, so your consultation, procedure and early review are each a short trip. Many patients from the area find it easy to attend in person, though a video consultation is always available as a first step.
+          Morinda is a municipal town in Rupnagar district, long nicknamed the City of Gardens, and known across the region for Gurdwara Shri Kotwali Sahib and its cooperative sugar mill. It sits on the road that links Chandigarh and Ludhiana, with two railway stations, Morinda Junction and New Morinda Junction, connecting it to both cities.
         </p>
         <p class="cs-text">
-          For most patients from Morinda, planning is simple. You can start with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel. A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> at IHT is a day procedure, so you return home the same day, and most follow-up reviews can be done by video. In total, most patients need only one or two visits.
+          That position on the corridor shapes how most Morinda patients research a hair transplant. Quotes usually arrive from clinics in <a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a>, Mohali and Ludhiana, often in different formats: one quotes per graft, another quotes a package, a third quotes per session. The sections below explain how to compare them properly, what your own case is likely to cost and whether surgery is the right step for you yet.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant planning at a glance for Morinda patients" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Planning point</th><th>What to expect</th></tr></thead>
-            <tbody>
-                <tr><td>First step</td><td>Video consultation from Morinda, with an initial graft estimate</td></tr>
-                <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
-                <tr><td>Travel to IHT</td><td>Ludhiana, about 65 to 70 km</td></tr>
-                <tr><td>Visits needed</td><td>One to two in total</td></tr>
-                <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
-                <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
-                <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -134,7 +119,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Morinda by Technique</h2>
+    <h2 class="results-title">What a Hair Transplant Is Likely to Cost You: Worked Examples</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -146,24 +131,20 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The technique chosen for you affects both the per-graft rate and the experience of the procedure. Your surgeon recommends the technique after assessing your hair loss pattern, donor area and lifestyle.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>; your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
         </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar and allowing a quick return to routine. A natural choice for most patients. Read more about <a href="<?= base_url('fue-hair-transplant') ?>">FUE hair transplant</a>.</p>
-          </li>
-          <li>
-            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
-            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
-          </li>
-          <li>
-            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
-          </li>
-        </ul>
+        <div class="iht-table-wrap" role="region" aria-label="Worked hair transplant cost examples for Morinda patients" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Typical situation</th><th>Likely grafts</th><th>FUE (₹40 to ₹70)</th><th>Bio-FUE™ (₹40 to ₹90)</th><th>Sessions</th></tr></thead>
+            <tbody>
+                <tr><td>Receding hairline and temples (Norwood 3)</td><td>About 2,000</td><td>₹80,000 to ₹1,40,000</td><td>₹80,000 to ₹1,80,000</td><td>1</td></tr>
+                <tr><td>Front and mid-scalp thinning (Norwood 4)</td><td>About 2,800</td><td>₹1,12,000 to ₹1,96,000</td><td>₹1,12,000 to ₹2,52,000</td><td>1</td></tr>
+                <tr><td>Front, mid-scalp and crown (Norwood 5)</td><td>About 3,500</td><td>₹1,40,000 to ₹2,45,000</td><td>₹1,40,000 to ₹3,15,000</td><td>Usually 2</td></tr>
+            </tbody>
+          </table>
+        </div>
         <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure at ₹40 to ₹70 per graft comes to roughly ₹80,000 to ₹1,40,000.
+          Two practical points change the real figure. First, crown work is often planned later, because the front of the scalp has the greatest effect on how you look and donor grafts are limited. Second, travel from Morinda adds very little: Ludhiana is about 65 to 70 km away, so most patients need only one or two short trips in total.
         </p>
 
       </div>
@@ -175,7 +156,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost in Morinda by Number of Grafts</h2>
+    <h2 class="results-title">How to Compare Hair Transplant Quotes Properly</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -187,9 +168,101 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The number of grafts you need is the biggest single factor in your cost. The ranges below are indicative, and your final cost is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment begins.
+          Two quotes for the same number of grafts can describe very different procedures. A graft is a follicular unit, a natural bundle of one to four hairs, so the number of hairs moved, and the result you see, depends on how well those grafts are harvested, handled and placed, not just on how many are promised.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts for Morinda patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Questions that separate one quote from another" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Ask the clinic</th><th>Why it matters</th></tr></thead>
+            <tbody>
+                <tr><td>Who examines me, designs my hairline and extracts the grafts?</td><td>The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician</td></tr>
+                <tr><td>Is my quote per graft, and what happens if fewer grafts are placed?</td><td>A per-graft quote lets you compare clinics fairly and pay only for what is transplanted</td></tr>
+                <tr><td>How many grafts can my donor area give over my lifetime?</td><td>Donor hair is finite; over-harvesting in one session can leave visible thinning at the back of the head</td></tr>
+                <tr><td>How is my long-term hair loss being managed?</td><td>Pattern hair loss continues around transplanted hair, so a plan for native hair protects your result</td></tr>
+                <tr><td>Can I see results with graft counts and timelines?</td><td>Photographs without graft numbers or follow-up periods are difficult to judge</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Be cautious of any clinic that promises scarless surgery, guarantees a fixed density or gives a final price over the phone. The ISHRS has issued repeated consumer alerts about clinics where unlicensed technicians perform the surgery while a doctor's credentials are used in advertising.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Is a Hair Transplant Right for You Yet?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A hair transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp, a good donor area, good general health and realistic expectations. Published guidance on surgical candidacy also identifies situations where surgery should be delayed or avoided.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="When surgery is usually a good fit and when to wait" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Usually a good fit</th><th>Usually better to wait or reconsider</th></tr></thead>
+            <tbody>
+                <tr><td>Patterned hair loss at the hairline, temples or mid-scalp</td><td>Diffuse thinning across the whole scalp, including the donor area</td></tr>
+                <tr><td>Dense, stable hair at the back and sides of the head</td><td>A weak or thinning donor area</td></tr>
+                <tr><td>Hair loss that has slowed or is being treated medically</td><td>Rapid, ongoing hair loss that has not yet been assessed</td></tr>
+                <tr><td>Age 25 or over, with a predictable pattern</td><td>Under 25, when future hair loss is harder to predict</td></tr>
+                <tr><td>Healthy scalp</td><td>Active scalp conditions or scarring alopecia that need diagnosis first</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          If you are not yet a candidate, medical treatment comes first. Understanding the cause of your <a href="<?= base_url('hair-loss') ?>">hair loss</a> is always the first step, and surgery can be planned later when the pattern is clearer.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Hair Transplant Cost for Morinda Patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+        </p>
+        <ul class="iht-steps iht-steps--plain">
+          <li>
+            <h3>FUE: ₹40 to ₹70 per graft</h3>
+            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
+          </li>
+          <li>
+            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
+            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
+          </li>
+          <li>
+            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
+            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
+          </li>
+        </ul>
+        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
@@ -203,7 +276,7 @@
           </table>
         </div>
         <p class="cs-text">
-          For a detailed explanation of how pricing works, see the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
         </p>
 
       </div>
@@ -215,7 +288,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">How Many Grafts Will You Need?</h2>
+    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -227,23 +300,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your graft requirement depends on your stage of hair loss, the size of the area, your hair characteristics and the strength of your donor area. The guide below shows commonly used total graft ranges for a complete restoration by Norwood stage. Larger totals are often planned across two sessions.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Norwood stage</th><th>Typical area treated</th><th>Estimated total grafts</th></tr></thead>
-            <tbody>
-                <tr><td>Stage 2A to 3</td><td>Hairline and temples</td><td>1,400 to 2,400</td></tr>
-                <tr><td>Stage 3 vertex</td><td>Hairline and crown</td><td>1,800 to 3,200</td></tr>
-                <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
-                <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
-                <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
-                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>3,200 to 6,400</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="cs-text">
-          These figures are a general guide. For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>, and your surgeon will confirm the exact plan after examining your scalp.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -255,7 +312,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">What Your Hair Transplant Cost Includes</h2>
+    <h2 class="results-title">Recovery Timeline</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -266,104 +323,12 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan showing your graft count, technique and follow-up schedule, so you know exactly what you are paying for before treatment begins.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">No-Cost EMI Options for Morinda Patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          A hair transplant is a long-term investment, and you do not need to pay for it all at once. No-cost EMI options are available through Bajaj Finance and other finance providers, so you can spread the cost into easy monthly instalments. Our team explains eligibility and the documents needed during your consultation.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Choosing a Hair Transplant Clinic in Morinda: Checks and Red Flags</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text"><strong>Questions to ask every clinic:</strong></p>
-        <ul class="feature-list">
-          <li>Who plans your hairline and performs the key surgical steps?</li>
-          <li>Is your graft count and per-graft rate given in writing?</li>
-          <li>How many grafts can your donor area safely give, now and in future?</li>
-          <li>What follow-up care is included over the first 12 months?</li>
-          <li>Are results shown with graft counts and timelines, not just photographs?</li>
-        </ul>
-        <p class="cs-text"><strong>Red flags to watch for:</strong></p>
-        <ul class="feature-list">
-          <li>A price quoted over the phone without any assessment of your scalp or donor area</li>
-          <li>A very low per-graft rate with no written breakdown of what is included</li>
-          <li>No clear answer about who performs the surgery</li>
-          <li>Unusually high graft numbers promised in a single session without a donor assessment</li>
-          <li>Guarantees of full density or a fixed result</li>
-          <li>Pressure to book on the same day with a time-limited discount</li>
-        </ul>
-        <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery. At IHT, every one of these questions is answered in your consultation, and you leave with a written graft plan and cost.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Recovery at Home in Morinda</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Most of your recovery happens comfortably at home. You travel back to Morinda after your procedure, and your follow-up reviews can be done by video where suitable.
-        </p>
         <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
-                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually; aftercare instructions to follow at home</td></tr>
-                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; this is expected and the follicles remain in place</td></tr>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
                 <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
                 <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
                 <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
@@ -380,10 +345,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Your Visit to IHT Ludhiana</h2>
+    <h2 class="results-title">Getting from Morinda to IHT Ludhiana</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -395,17 +360,21 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Morinda have their procedure at IHT's <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana clinics</a>, open Monday to Sunday, 10:30 am to 6:30 pm. Ludhiana is about 65 to 70 km from Morinda, around one to one and a half hours by road.
+          Ludhiana is about 65 to 70 km from Morinda, usually one to one and a half hours by road. Several trains a day also run from New Morinda Junction to Ludhiana. With both IHT clinics opening at 10:30 am, a morning departure from Morinda leaves plenty of time for a relaxed start.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinics in Ludhiana for Morinda patients" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Travel options from Morinda to Ludhiana" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
             <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
+                <tr><td>Car or taxi</td><td>1 to 1.5 hours</td><td>Most comfortable on procedure day; arrange for someone else to drive you home</td></tr>
+                <tr><td>Train</td><td>About 1.5 hours</td><td>From New Morinda Junction; arrange a car from Ludhiana station</td></tr>
+                <tr><td>Bus</td><td>Around 1.5 to 2 hours</td><td>Frequent on the Chandigarh to Ludhiana road</td></tr>
             </tbody>
           </table>
         </div>
+        <p class="cs-text">
+          Patients from Kurali, Kharar and <a href="<?= base_url('hair-transplant-in-mohali') ?>">Mohali</a> often travel along the same corridor.
+        </p>
 
       </div>
     </div>
@@ -413,7 +382,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your Surgical Team</h2>
@@ -428,7 +397,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. The same clinical standards apply whether you live in Ludhiana or travel from Morinda.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -443,14 +412,6 @@
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <p class="cs-text"><strong>What this means for your treatment:</strong></p>
-        <ul class="feature-list">
-          <li>The cause of your hair loss is diagnosed before surgery is recommended</li>
-          <li>Your hairline is designed to suit your face, age and future hair loss</li>
-          <li>Your donor area is protected, with grafts planned for the long term</li>
-          <li>Your graft plan, technique and cost are explained clearly before treatment</li>
-          <li>Your progress is reviewed at set points over the first 12 months</li>
-        </ul>
 
       </div>
     </div>
@@ -486,6 +447,56 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
+          <span>Where do Morinda patients have their hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Morinda patients are treated at IHT's two Ludhiana clinics, in Sarabha Nagar and South City, about 65 to 70 km away or one to one and a half hours by road.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is 2,000 grafts enough for a receding hairline?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          For many people with a receding hairline and temples (around Norwood 3), 1,400 to 2,400 grafts is a commonly used range. Your surgeon confirms the number after checking your donor area and the size of the area to be covered.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many hairs are there in 2,000 grafts?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Each graft is a follicular unit of one to four hairs, so 2,000 grafts usually carry several thousand hairs. This is why careful harvesting and handling matter as much as the graft count.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Am I too young for a hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Surgeons are generally cautious under the age of 25, because the final extent of hair loss is harder to predict. Medical treatment and a clear diagnosis usually come first.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who should perform my hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician. Ask every clinic who will perform each step of your procedure.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
           <span>How much do 2,000 grafts cost?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
@@ -496,61 +507,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where do Morinda patients have their hair transplant at IHT?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Patients from Morinda are treated at IHT's Ludhiana clinics, about 65 to 70 km away, around one to one and a half hours by road.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I start with a video consultation from Morinda?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I go back to Morinda on the same day?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. A hair transplant at IHT is a day procedure, so you can return home to Morinda on the same day.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How many visits will I need?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Most patients need only one or two visits in total. Follow-up reviews can be done by video from Morinda where suitable.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Is EMI available for a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
           Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>What does the hair transplant cost include?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved.
         </div>
       </article>
 
@@ -584,6 +545,9 @@
       <div class="cs-content">
         <p class="cs-text"><strong>Medical references</strong></p>
         <ul class="feature-list">
+          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
+          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
+          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
           <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
         </ul>
       </div>
@@ -612,7 +576,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-morinda#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-morinda",
       "name": "Hair Transplant Cost in Morinda: Per-Graft Price | IHT",
-      "description": "Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, results and how to plan treatment with IHT.",
+      "description": "Hair transplant cost for Morinda patients: per-graft rates, cost by graft count, no-cost EMI, best time to plan and travel to IHT.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -669,6 +633,46 @@
         },
         {
           "@type": "Question",
+          "name": "Where do Morinda patients have their hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Morinda patients are treated at IHT's two Ludhiana clinics, in Sarabha Nagar and South City, about 65 to 70 km away or one to one and a half hours by road."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is 2,000 grafts enough for a receding hairline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For many people with a receding hairline and temples (around Norwood 3), 1,400 to 2,400 grafts is a commonly used range. Your surgeon confirms the number after checking your donor area and the size of the area to be covered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many hairs are there in 2,000 grafts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each graft is a follicular unit of one to four hairs, so 2,000 grafts usually carry several thousand hairs. This is why careful harvesting and handling matter as much as the graft count."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Am I too young for a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Surgeons are generally cautious under the age of 25, because the final extent of hair loss is harder to predict. Medical treatment and a clear diagnosis usually come first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who should perform my hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician. Ask every clinic who will perform each step of your procedure."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much do 2,000 grafts cost?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -677,50 +681,10 @@
         },
         {
           "@type": "Question",
-          "name": "Where do Morinda patients have their hair transplant at IHT?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Patients from Morinda are treated at IHT's Ludhiana clinics, about 65 to 70 km away, around one to one and a half hours by road."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I start with a video consultation from Morinda?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. You can begin with a video consultation from home, share photographs of your scalp and receive an initial graft estimate before you travel."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I go back to Morinda on the same day?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. A hair transplant at IHT is a day procedure, so you can return home to Morinda on the same day."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many visits will I need?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Most patients need only one or two visits in total. Follow-up reviews can be done by video from Morinda where suitable."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Is EMI available for a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What does the hair transplant cost include?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The quoted cost covers the surgery, including the surgeon's fees, operation theatre charges and the medication involved."
           }
         },
         {
