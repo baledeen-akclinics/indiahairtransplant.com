@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Chandigarh, a hair transplant at IHT typically costs between ₹40,000 and ₹4,50,000, depending on the number of grafts (usually 1,000 to 5,500) and the technique, at about ₹40 to ₹120 per graft. Tricity patients are treated at IHT's Ludhiana clinics, about two hours away, with care led by ISHRS Past President Dr Kapil Dua. No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Chandigarh, a hair transplant at IHT typically costs between ₹40,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Chandigarh and the Tricity plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
