@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> For patients from Chandigarh, a hair transplant at IHT typically costs between ₹40,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Chandigarh and the Tricity plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> For patients from Chandigarh, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. Patients from Chandigarh and the Tricity plan their hair transplant at IHT's Ludhiana clinics, about two hours away, where treatment is led by Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
         </p>
       </div>
     </div>
@@ -117,7 +117,7 @@
                 <tr><td>Procedure</td><td>Day procedure under local anaesthesia; home the same day</td></tr>
                 <tr><td>Visits needed</td><td>One to two in total</td></tr>
                 <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12, by video where suitable</td></tr>
-                <tr><td>Indicative cost</td><td>₹40,000 to ₹4,50,000, depending on grafts and technique</td></tr>
+                <tr><td>Indicative cost</td><td>₹50,000 to ₹4,50,000, depending on grafts and technique</td></tr>
                 <tr><td>Payment</td><td>No-cost EMI through Bajaj Finance and other finance providers</td></tr>
                 <tr><td>Final result</td><td>Hairline and mid-scalp in 9 to 12 months; crown up to 12 months</td></tr>
             </tbody>
@@ -157,7 +157,7 @@
             <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
           </li>
           <li>
-            <h3>Unshaven FUE: ₹60 to ₹120 per graft</h3>
+            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
             <p>Grafts are extracted and implanted without shaving the head, making it a discreet option for working professionals who want to keep their appearance during recovery.</p>
           </li>
         </ul>
@@ -192,7 +192,7 @@
           <table class="iht-cost-table">
             <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
             <tbody>
-                <tr><td>1,000 to 1,500</td><td>₹40,000</td><td>₹1,20,000</td><td>1</td></tr>
+                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
                 <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
                 <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
                 <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
@@ -434,7 +434,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          For Chandigarh patients treated at IHT, indicative costs range from about ₹40,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120.
+          For Chandigarh patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120.
         </div>
       </article>
 
@@ -539,7 +539,7 @@
     <aside class="faq-author faq-author--ak">
       <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> Dr. Kapil Dua, ABHRS Diplomate, ISHRS Past President</p>
         <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
       </div>
     </aside>
@@ -608,7 +608,7 @@
           "name": "How much does a hair transplant cost in Chandigarh?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For Chandigarh patients treated at IHT, indicative costs range from about ₹40,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120."
+            "text": "For Chandigarh patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120."
           }
         },
         {
