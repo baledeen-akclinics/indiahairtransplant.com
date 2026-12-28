@@ -235,25 +235,37 @@ function iht_latest_posts(array $posts, int $limit = 8): array {
  * Render a blog card HTML string
  */
 if (! function_exists('iht_render_card')) {
-function iht_render_card(array $p, string $extra_class = ''): string {
+function iht_render_card(array $p, string $extra_class = '', string $cat_label = ''): string {
   $dt = htmlspecialchars(
-    strtolower(strip_tags($p['title']) . ' ' . $p['tag'] . ' ' . $p['category_slug']),
+    strtolower(html_entity_decode(strip_tags($p['title'] . ' ' . $p['desc'] . ' ' . $p['tag']), ENT_QUOTES) . ' ' . $p['category_slug']),
     ENT_QUOTES
   );
-  $href  = htmlspecialchars(base_url(ltrim($p['slug'], '/')), ENT_QUOTES);
-  $img   = htmlspecialchars(base_url(ltrim($p['img'], '/')), ENT_QUOTES);
-  $alt   = htmlspecialchars($p['alt'], ENT_QUOTES);
-  $class = $extra_class ? ' ' . $extra_class : '';
+  $href   = htmlspecialchars(base_url(ltrim($p['slug'], '/')), ENT_QUOTES);
+  $img    = htmlspecialchars(base_url(ltrim($p['img'], '/')), ENT_QUOTES);
+  $alt    = htmlspecialchars($p['alt'], ENT_QUOTES);
+  $class  = $extra_class ? ' ' . $extra_class : '';
+  $badge  = $cat_label !== '' ? $cat_label : $p['tag'];
+  $author = $p['author'] ?? 'IHT Medical Team';
+  $ts     = strtotime(str_replace(',', '', $p['date']));
+  $iso    = $ts ? date('Y-m-d', $ts) : '';
   return '
-      <article class="blog-card' . $class . '" data-title="' . $dt . '">
-        <a class="card-thumb" href="' . $href . '">
-          <img loading="lazy" width="640" height="400" src="' . $img . '" alt="' . $alt . '" />
-          <span class="card-tag">' . $p['tag'] . '</span>
+      <article class="jr-card' . $class . '" data-title="' . $dt . '">
+        <a class="jr-thumb" href="' . $href . '" tabindex="-1" aria-hidden="true">
+          <img loading="lazy" width="640" height="400" src="' . $img . '" alt="' . $alt . '">
+          <span class="jr-badge">' . $badge . '</span>
         </a>
-        <div class="card-body">
-          <h3><a href="' . $href . '">' . $p['title'] . '</a></h3>
-          <p class="card-meta"><span>' . $p['read_time'] . '</span><span>&bull;</span><span>' . $p['date'] . '</span></p>
-          <p class="card-desc">' . $p['desc'] . '</p>
+        <div class="jr-body">
+          <p class="jr-meta">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z"/></svg><time datetime="' . $iso . '">' . $p['date'] . '</time></span>
+            <span class="jr-dot" aria-hidden="true">&bull;</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm1-13h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg>' . $p['read_time'] . '</span>
+          </p>
+          <h2 class="jr-title"><a href="' . $href . '">' . $p['title'] . '</a></h2>
+          <p class="jr-desc">' . $p['desc'] . '</p>
+          <div class="jr-foot">
+            <span class="jr-author">By ' . $author . '</span>
+            <a class="jr-read" href="' . $href . '" aria-label="Read: ' . htmlspecialchars(html_entity_decode(strip_tags($p['title']), ENT_QUOTES), ENT_QUOTES) . '">Read article <span aria-hidden="true">&rarr;</span></a>
+          </div>
         </div>
       </article>';
 }

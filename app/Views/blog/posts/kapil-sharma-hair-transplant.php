@@ -1,7 +1,11 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap">
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=1') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -511,6 +515,6 @@
 
 </div><!-- /blog-single-page -->
 
-<script defer src="<?= base_url('assets/blog-single.js') ?>"></script>
+<script defer src="<?= base_url('assets/blog-single.js?v=2') ?>"></script>
 
 <?= $this->endSection() ?>

@@ -20,6 +20,8 @@
   btn.addEventListener('click', function () {
     setState(btn.getAttribute('aria-expanded') !== 'true');
   });
+  /* On narrow screens the contents box sits above the article: start it collapsed. */
+  if (window.matchMedia && window.matchMedia('(max-width: 1240px)').matches) setState(false);
 })();
 
 /* TOC ACTIVE HIGHLIGHT */
