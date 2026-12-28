@@ -2,7 +2,7 @@
 
 <?= $this->section('styles') ?>
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
-<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=3') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -662,6 +662,6 @@
 
 </div><!-- /blog-single-page -->
 
-<script defer src="<?= base_url('assets/blog-single.js?v=2') ?>"></script>
+<script defer src="<?= base_url('assets/blog-single.js?v=3') ?>"></script>
 
 <?= $this->endSection() ?>
