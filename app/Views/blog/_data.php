@@ -158,6 +158,18 @@ $iht_categories = [
 
 $iht_posts = [
 
+  [
+    'slug'          => '/blog/am-i-a-good-candidate-for-a-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Am I a Good Candidate for a Hair Transplant?',
+    'desc'          => 'Your donor hair, the cause and stability of your hair loss, your health and your expectations decide suitability. Here is what surgeons check.',
+    'img'           => '/assets/images/blog/am-i-a-good-candidate-for-a-hair-transplant.webp',
+    'alt'           => 'Man reading a leaflet about hair transplant suitability',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 28, 2026',
+    'read_time'     => '7 min read',
+  ],
+
     [
     'slug'          => '/blog/kapil-sharma-hair-transplant',
     'category_slug' => 'results-and-case-studies',
