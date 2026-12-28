@@ -1,11 +1,8 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap">
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
-<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=1') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=2') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -37,7 +34,7 @@
     "@type": "Person",
     "name": "Dr. Kapil Dua",
     "url": "https://indiahairtransplant.com/about-us",
-    "jobTitle": "Chairman & Chief Hair Transplant Surgeon, IHT"
+    "jobTitle": "Chief Hair Transplant Surgeon, IHT"
   },
   "publisher": {
     "@type": "Organization",
@@ -185,7 +182,7 @@
               </div>
               <div class="row">
                 <span class="label">Medically reviewed by:</span>
-                <span><a href="<?= base_url('about-us') ?>">Dr. Kapil Dua</a> (MBBS, MS) &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT</span>
+                <span><a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a> (MBBS, MS, Past President ISHRS, ABHRS) - Chief Hair Transplant Surgeon, IHT</span>
               </div>
               <div class="row">
                 <span class="label">Published</span>
@@ -277,7 +274,7 @@
                 The minimum standard for a hair transplant surgeon in India is an MBBS with a postgraduate qualification in surgery or dermatology. Membership of the International Society of Hair Restoration Surgery (ISHRS) signals that the surgeon follows internationally reviewed protocols and participates in ongoing clinical education. ISHRS membership can be confirmed independently at ishrs.org &mdash; do not rely solely on clinic marketing material.
               </p>
               <p>
-                Dr. Kapil Dua, Chairman and Chief Hair Transplant Surgeon at IHT, holds MBBS and MS qualifications and has served as Past President of the ISHRS &mdash; the first Indian surgeon to hold this position. His credentials and clinical background are available on the <a href="<?= base_url('about-us') ?>">IHT about page</a>.
+                Dr. Kapil Dua, Chief Hair Transplant Surgeon at IHT, holds MBBS and MS qualifications and has served as Past President of the ISHRS &mdash; the first Indian surgeon to hold this position. His credentials and clinical background are available on the <a href="<?= base_url('about-us') ?>">IHT about page</a>.
               </p>
 
               <h3>What does post-operative care involve?</h3>
@@ -613,38 +610,12 @@
 
               </div><!-- /bs-faq-list -->
 
-              <!-- FINAL CTA BANNER -->
-              <div class="bs-cta-banner">
-                <h2>Considering a Hair Transplant in Delhi?</h2>
-                <p>Our surgical team provides honest, detailed assessments &mdash; covering your hair loss stage, donor suitability, graft estimate, and realistic outcomes &mdash; before any procedure is planned.</p>
-                <div class="bs-cta-btns">
-                  <button data-popup="consult" class="iht-popup-btn btn-primary" style="display:inline-flex;align-items:center;height:44px;padding:0 26px;border-radius:99px;font:700 14px/1 Inter,system-ui,sans-serif;background:#f59e0b;color:#fff;border:0;cursor:pointer;">
-                    Book a Delhi Consultation
-                  </button>
-                  <a href="/hair-transplant-cost" class="btn-outline">View Cost Guide</a>
-                </div>
-                <div class="bs-cta-pills">
-                  <span>&#10003; Surgeon-Performed Procedures</span>
-                  <span>&#10003; FUE, Unshaven FUE &amp; FUT Available</span>
-                  <span>&#10003; Delhi &bull; Gurgaon &bull; Noida</span>
-                </div>
-              </div>
+              <?= $this->include('blog/_post_cta') ?>
 
             </section>
 
           </div><!-- /bs-article-body -->
 
-          <!-- REVIEWER CARD -->
-          <div class="bs-article-body" style="padding-top:0;">
-            <div class="bs-reviewer-card">
-              <img src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT" width="56" height="56" loading="lazy" />
-              <div class="bs-reviewer-meta">
-                <p><strong>Reviewed by: Dr. Kapil Dua</strong></p>
-                <p>MBBS, MS &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT</p>
-                <p><strong>Updated on:</strong> July 09, 2026</p>
-              </div>
-            </div>
-          </div>
 
         </article>
 

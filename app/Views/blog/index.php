@@ -7,10 +7,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&display=swap">
-<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=1') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=2') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
