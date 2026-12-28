@@ -2,7 +2,7 @@
 
 <?= $this->section('styles') ?>
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
-<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=3') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=4') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
