@@ -221,7 +221,7 @@
 
             <section id="checks" data-toc>
               <h2>What does a surgeon check before saying yes?</h2>
-              <p>Five things: the cause of your hair loss, how much hair you have lost, how stable that loss is, the strength of your donor area, and your general health and expectations. A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="noopener noreferrer">2021 review in the Indian Journal of Plastic Surgery</a> sets out a very similar checklist for deciding surgical candidacy.</p>
+              <p>Five things: the cause of your hair loss, how much hair you have lost, how stable that loss is, the strength of your donor area, and your general health and expectations.</p>
               <div class="bs-table-wrap">
                 <table class="bs-table">
                   <thead>
@@ -276,8 +276,8 @@
 
             <section id="stability" data-toc>
               <h2>Have you lost enough hair, and has the loss slowed down?</h2>
-              <p>A transplant gives the most benefit where the thinning is clearly visible. The same review suggests surgeons generally consider surgery once more than half of the original density in an area has gone. If your thinning is still early, medicines such as <a href="<?= base_url('minoxidil-for-hair-loss') ?>">minoxidil</a> may protect the hair you have, and surgery can be revisited later.</p>
-              <p>Stability matters because a transplant does not stop the rest of your hair from thinning. If your hair loss is moving quickly, the review recommends six to twelve months of medical treatment first, followed by a reassessment. Planning around that future loss is part of what makes a result look natural ten years later, not just ten months later.</p>
+              <p>A transplant gives the most benefit where the thinning is clearly visible. Surgeons generally consider surgery once more than half of the original density in an area has gone. If your thinning is still early, medicines such as <a href="<?= base_url('minoxidil-for-hair-loss') ?>">minoxidil</a> may protect the hair you have, and surgery can be revisited later.</p>
+              <p>Stability matters because a transplant does not stop the rest of your hair from thinning. If your hair loss is moving quickly, six to twelve months of medical treatment first, followed by a reassessment, usually gives a clearer picture. Planning around that future loss is part of what makes a result look natural ten years later, not just ten months later.</p>
             </section>
 
             <section id="donor" data-toc>
@@ -288,7 +288,7 @@
 
             <section id="age" data-toc>
               <h2>Does your age decide it?</h2>
-              <p>No. Age by itself does not decide suitability. What it changes is how predictable your hair loss is. Men in their late teens and early twenties often lose hair quickly, and the final pattern is hard to judge. The <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="noopener noreferrer">American Academy of Dermatology</a> notes that men in their twenties may be asked to wait and start a hair loss medicine first. A hairline placed too low too early can look out of place as loss continues behind it.</p>
+              <p>No. Age by itself does not decide suitability. What it changes is how predictable your hair loss is. Men in their late teens and early twenties often lose hair quickly, and the final pattern is hard to judge. Men in their twenties are often asked to wait and start a hair loss medicine first. A hairline placed too low too early can look out of place as loss continues behind it.</p>
               <p>Being older is not a barrier if your health is good and your hair loss has settled.</p>
             </section>
 
@@ -379,8 +379,8 @@
 
               <h3>References</h3>
               <ul class="bs-refs">
-                <li>True RH. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="noopener noreferrer">Is Every Patient of Hair Loss a Candidate for Hair Transplant? Deciding Surgical Candidacy in Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 435&ndash;440.</li>
-                <li>American Academy of Dermatology. <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="noopener noreferrer">Hair loss: hair transplant</a>.</li>
+                <li>True RH. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="nofollow noopener noreferrer">Is Every Patient of Hair Loss a Candidate for Hair Transplant? Deciding Surgical Candidacy in Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 435&ndash;440.</li>
+                <li>American Academy of Dermatology. <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="nofollow noopener noreferrer">Hair loss: hair transplant</a>.</li>
               </ul>
 
             </section><!-- /faqs -->
