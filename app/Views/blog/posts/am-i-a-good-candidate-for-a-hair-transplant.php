@@ -294,7 +294,7 @@
 
             <section id="women" data-toc>
               <h2>Can women be good candidates?</h2>
-              <p>Yes, when the thinning follows a pattern, such as along the parting, and the donor hair is stable. Thinning that spreads evenly across the whole scalp is harder to treat with surgery, so a doctor will usually look for other causes first. Our guide to <a href="<?= base_url('female-hair-transplant') ?>">female hair transplant</a> explains how the assessment differs for women.</p>
+              <p>Yes, when the thinning follows a pattern, such as along the parting, and the donor hair is stable. Thinning that spreads evenly across the whole scalp is harder to treat with surgery, so a doctor will usually look for other causes first before recommending a <a href="<?= base_url('female-hair-transplant') ?>">female hair transplant</a>.</p>
             </section>
 
             <section id="health" data-toc>
@@ -319,7 +319,7 @@
                 <li>Treatments you have tried, for how long, and what changed</li>
                 <li>Your health conditions and current medicines</li>
               </ul>
-              <p>You can also compare your hairline and crown with the illustrations in our <a href="<?= base_url('hair-loss-assessment') ?>">Norwood scale guide</a> before you speak to a doctor.</p>
+              <p>It also helps to compare your hairline and crown against the stages of the <a href="<?= base_url('hair-loss-assessment') ?>">Norwood scale</a> before you speak to a doctor.</p>
             </section>
 
             <section id="faqs" data-toc>
