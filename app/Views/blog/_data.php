@@ -214,7 +214,7 @@ $iht_posts = [
     'img'           => '/assets/images/blog/am-i-a-good-candidate-for-a-hair-transplant.webp',
     'alt'           => 'Man reading a leaflet about hair transplant suitability',
     'tag'           => 'Hair Transplant',
-    'date'          => 'Dec 28, 2026',
+    'date'          => 'Dec 29, 2026',
     'read_time'     => '8 min read',
   ],
 
@@ -222,11 +222,12 @@ $iht_posts = [
     'slug'          => '/blog/kapil-sharma-hair-transplant',
     'category_slug' => 'results-and-case-studies',
     'title'         => 'Kapil Sharma Hair Transplant: His Hairline Journey and What It Tells Us',
-    'desc'          => 'From thinning frontal hairline to noticeably fuller hair &mdash; what does Kapil Sharma\'s visible transformation tell us about hair restoration options in India?',
+    'desc'          => 'From a thinning frontal hairline to noticeably fuller hair: what Kapil Sharma\'s visible transformation suggests about hair restoration options in India.',
     'img'           => '/assets/images/blog/kapil-sharma-hair-transplant.webp',
     'alt'           => 'Kapil Sharma hair transplant hairline journey',
     'tag'           => 'Celebrity',
     'date'          => 'Jul 10, 2026',
+    'modified'      => 'Dec 29, 2026',
     'read_time'     => '8 min read',
   ],
 

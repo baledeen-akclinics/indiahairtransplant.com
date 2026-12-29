@@ -96,7 +96,8 @@
     <div class="benefits-grid benefits-grid--three">
 
       <article class="benefit-card">
-        <figure class="benefit-media benefit-media--plain">
+        <figure class="benefit-media">
+          <img loading="lazy" src="<?= base_url('assets/images/patchy-alopecia-areata.webp') ?>" alt="Patchy alopecia areata bald patches">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Patchy Alopecia Areata</span>
           </figcaption>
@@ -109,7 +110,8 @@
       </article>
 
       <article class="benefit-card">
-        <figure class="benefit-media benefit-media--plain">
+        <figure class="benefit-media">
+          <img loading="lazy" src="<?= base_url('assets/images/alopecia-totalis.webp') ?>" alt="Complete scalp hair loss alopecia totalis">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Alopecia Totalis</span>
           </figcaption>
@@ -122,7 +124,8 @@
       </article>
 
       <article class="benefit-card">
-        <figure class="benefit-media benefit-media--plain">
+        <figure class="benefit-media">
+          <img loading="lazy" src="<?= base_url('assets/images/alopecia-universalis.webp') ?>" alt="Full body hair loss alopecia universalis">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Alopecia Universalis</span>
           </figcaption>

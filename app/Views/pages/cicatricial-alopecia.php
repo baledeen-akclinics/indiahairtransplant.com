@@ -91,7 +91,11 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/scarring-alopecia-symptoms.webp') ?>" alt="Early signs and symptoms of scarring cicatricial alopecia">
+      </div>
 
       <div class="cs-content">
 

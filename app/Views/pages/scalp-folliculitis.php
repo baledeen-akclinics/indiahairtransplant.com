@@ -99,7 +99,11 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap cs-wrap--text">
+      <div class="cs-wrap">
+
+        <div class="cs-img">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-symptoms.webp') ?>" alt="Common symptoms of scalp folliculitis including bumps and pustules around hair follicles">
+        </div>
 
         <div class="cs-content">
 
@@ -174,7 +178,11 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap cs-wrap--text">
+      <div class="cs-wrap">
+
+        <div class="cs-img">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-risk-groups.webp') ?>" alt="People more likely to develop scalp folliculitis">
+        </div>
 
         <div class="cs-content">
 
@@ -288,7 +296,11 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap cs-wrap--text">
+      <div class="cs-wrap">
+
+        <div class="cs-img">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-hair-loss.webp') ?>" alt="Scalp folliculitis causing inflammation and temporary hair shedding">
+        </div>
 
         <div class="cs-content">
 
@@ -509,7 +521,7 @@
   <section class="iht-cta-strip">
     <div class="container iht-cta-wrap">
       <p class="iht-cta-text">
-        👉 Experiencing scalp bumps, itching, or inflamed follicles? Speak with our scalp specialists for a professional evaluation and personalised treatment guidance.
+        Experiencing scalp bumps, itching, or inflamed follicles? Speak with our scalp specialists for a professional evaluation and personalised treatment guidance.
       </p>
       <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
     </div>
@@ -707,9 +719,9 @@
     },
     {
       "@type": "ImageObject",
-      "url": "https://indiahairtransplant.com/assets/images/og-default.jpg",
-      "width": 1200,
-      "height": 630,
+      "url": "https://indiahairtransplant.com/assets/images/scalp-folliculitis-symptoms.webp",
+      "width": 533,
+      "height": 610,
       "@id": "https://indiahairtransplant.com/scalp-folliculitis#primaryimage"
     },
     {

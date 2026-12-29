@@ -92,7 +92,11 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/traction-alopecia-symptoms.webp') ?>" alt="Early signs and symptoms of traction alopecia">
+      </div>
 
       <div class="cs-content">
 
@@ -247,7 +251,11 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/traction-alopecia-treatment.webp') ?>" alt="Treatment options for traction alopecia">
+      </div>
 
       <div class="cs-content">
 

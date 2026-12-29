@@ -14,7 +14,7 @@
   "headline": "Kapil Sharma Hair Transplant: His Hairline Journey and What It Tells Us",
   "description": "From thinning frontal hairline to noticeably fuller hair &mdash; Kapil Sharma's transformation has sparked curiosity for years. We examine what his hairline journey reveals about hair restoration options available in India.",
   "datePublished": "2026-07-10",
-  "dateModified": "2026-07-10",
+  "dateModified": "2026-12-29",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://indiahairtransplant.com/blog/kapil-sharma-hair-transplant"
@@ -168,7 +168,7 @@
                 <time itemprop="datePublished" datetime="2026-07-10">Jul 10, 2026</time>
                 &nbsp;&bull;&nbsp;
                 <span class="label">Updated</span>
-                <time itemprop="dateModified" datetime="2026-07-10">Jul 10, 2026</time>
+                <time itemprop="dateModified" datetime="2026-12-29">Dec 29, 2026</time>
               </div>
             </div>
 

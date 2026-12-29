@@ -94,7 +94,11 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-loss-candidate.webp') ?>" alt="Ideal candidate for Low-Level Laser Therapy (LLLT)">
+      </div>
 
       <div class="cs-content">
 
@@ -202,7 +206,11 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-growth-timeline.webp') ?>" alt="Low Level Laser Therapy results timeline for hair growth">
+      </div>
 
       <div class="cs-content">
 
@@ -334,7 +342,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
+          Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>

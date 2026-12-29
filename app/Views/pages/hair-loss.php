@@ -334,7 +334,11 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap cs-wrap--text">
+    <div class="cs-wrap">
+
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/causes-of-hair-loss.webp') ?>" alt="Common causes of hair loss affecting hair follicles and hair growth">
+      </div>
 
       <div class="cs-content">
         <p class="cs-text">
@@ -553,7 +557,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">
-      👉 Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
+      Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
     </p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>

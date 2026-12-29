@@ -230,9 +230,9 @@
     <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          Looking for the best hair transplant clinic in India? Book a free consultation with our experienced team.
+          Planning a hair transplant in India? Book a consultation with our experienced team.
         </p>
-        <a href="#" data-popup="consult" class="iht-cta-btn" role="button">Book a Free Consultation</a>
+        <a href="#" data-popup="consult" class="iht-cta-btn" role="button">Book a Consultation</a>
       </div>
     </section>
 
@@ -730,7 +730,7 @@
         "@type": "MedicalClinic",
         "name": "IHT Clinic",
         "url": "https://indiahairtransplant.com/",
-        "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
+        "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
         "telephone": "+91-9780983427",
 
         "address": {

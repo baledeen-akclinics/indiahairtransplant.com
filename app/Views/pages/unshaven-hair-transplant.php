@@ -537,7 +537,7 @@
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">
-      👉 Speak with our hair transplant experts to check your eligibility for an Unshaven FUE hair transplant and understand the best treatment plan for you.
+      Speak with our hair transplant experts to check your eligibility for an Unshaven FUE hair transplant and understand the best treatment plan for you.
     </p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>

@@ -529,7 +529,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Schedule a personalised consultation with our hair transplant specialists to understand your suitability, treatment plan, and expected outcomes.
+          Schedule a personalised consultation with our hair transplant specialists to understand your suitability, treatment plan, and expected outcomes.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -631,7 +631,7 @@
       "@type": "Organization",
       "name": "IHT India Hair Transplant",
       "url": "https://indiahairtransplant.com/",
-      "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
+      "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
       "telephone": "+91-9780983427"
     },
     {

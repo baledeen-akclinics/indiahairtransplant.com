@@ -535,7 +535,9 @@ switch ($url) {
         }
         $metaHtml  = '<title>Hair Transplant Clinic in India | IHT Clinics</title>';
         $metaHtml .= '<meta name="description" content="Doctor-led hair transplant clinic in India offering FUE and Bio-FUE procedures with personalised planning and experienced surgeons.">';
-        $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/" />';
+        // Self-referencing canonical: a page without its own case above must
+        // never declare itself a copy of the homepage.
+        $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/' . ($url === null ? '' : htmlspecialchars($url, ENT_QUOTES, 'UTF-8')) . '" />';
         break;
 }
 

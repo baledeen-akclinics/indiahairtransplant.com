@@ -13,8 +13,8 @@
   "@type": "BlogPosting",
   "headline": "Am I a Good Candidate for a Hair Transplant?",
   "description": "Your donor hair, the cause and stability of your hair loss, your health and your expectations decide suitability. Here is what surgeons check.",
-  "datePublished": "2026-12-28",
-  "dateModified": "2026-12-28",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://indiahairtransplant.com/blog/am-i-a-good-candidate-for-a-hair-transplant"
@@ -179,10 +179,10 @@
               </div>
               <div class="row">
                 <span class="label">Published</span>
-                <time itemprop="datePublished" datetime="2026-12-28">Dec 28, 2026</time>
+                <time itemprop="datePublished" datetime="2026-12-29">Dec 29, 2026</time>
                 &nbsp;&bull;&nbsp;
                 <span class="label">Updated</span>
-                <time itemprop="dateModified" datetime="2026-12-28">Dec 28, 2026</time>
+                <time itemprop="dateModified" datetime="2026-12-29">Dec 29, 2026</time>
               </div>
             </div><!-- /bs-author-lines -->
 

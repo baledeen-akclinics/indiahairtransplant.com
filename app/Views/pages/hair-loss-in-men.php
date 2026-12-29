@@ -295,7 +295,7 @@ Hair loss in men can develop due to several underlying factors. While genetic pr
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/genetic-hair-loss.png') ?>" alt="Genetic hair loss cause">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-hair-loss.webp') ?>" alt="Doctor examining inherited crown thinning on a man's scalp">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Genetic Predisposition</span>
           </figcaption>

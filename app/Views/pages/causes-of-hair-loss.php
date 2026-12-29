@@ -682,7 +682,7 @@
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">
-      👉 Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
+      Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
     </p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>

@@ -103,7 +103,6 @@
               <ul class="feature-list">
                 <li>Receding hairline or visible bald patches</li>
                 <li><a href="<?= base_url('androgenetic-alopecia') ?>">Androgenetic alopecia</a> (male or female pattern hair loss)</li>
-                <li><a href="<?= base_url('telogen-effluvium') ?>">Telogen effluvium</a> (in selected, stable cases)</li>
                 <li><a href="<?= base_url('cicatricial-alopecia') ?>">Scarring alopecia</a> (cicatricial alopecia), after medical evaluation</li>
                 <li><a href="<?= base_url('traction-alopecia') ?>">Traction alopecia</a></li>
                 <li>A stable and adequate donor area</li>
@@ -129,7 +128,7 @@
 <!-- <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Book a consultation with our experienced hair transplant surgeons to discuss your hair loss concerns and available treatment options.
+          Book a consultation with our experienced hair transplant surgeons to discuss your hair loss concerns and available treatment options.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -461,7 +460,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Looking for the best hair transplant clinic in India? Call now to book a free consultation with our experienced team.
+          Planning a hair transplant in India? Call now to book a consultation with our experienced team.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -623,7 +622,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
       "@type": "Organization",
       "name": "IHT India Hair Transplant",
       "url": "https://indiahairtransplant.com/",
-      "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
+      "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
       "telephone": "+91-9780983427"
     },
 

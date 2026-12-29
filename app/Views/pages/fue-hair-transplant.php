@@ -114,7 +114,7 @@
         </p>
 
         <p class="cs-text">
-          FUE is commonly considered for individuals between the age group of 25 to 60 years, as hair loss patterns are usually more established during this period, allowing clearer assessment and surgical planning. However, age alone does not decide eligibility.
+          FUE is commonly considered for individuals between the age group of 25 to 65 years, as hair loss patterns are usually more established during this period, allowing clearer assessment and surgical planning. However, age alone does not decide eligibility.
         </p>
 
         <p class="cs-text">
@@ -824,7 +824,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
+          Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
