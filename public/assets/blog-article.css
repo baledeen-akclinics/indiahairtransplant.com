@@ -463,3 +463,4 @@
 .blog-single-page .bs-quick-answer p { margin: 0; }
 .blog-single-page .bs-refs { margin-top: 8px; padding-left: 20px; }
 .blog-single-page .bs-refs li { font-size: 14px; line-height: 1.6; margin-bottom: 6px; color: #4a5468; }
+.blog-single-page .bs-faq-list + h2 { margin-top: 44px; }

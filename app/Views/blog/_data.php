@@ -159,6 +159,18 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/hair-transplant-while-still-losing-hair',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Can You Get a Hair Transplant While Still Losing Hair?',
+    'desc'          => 'Yes, most people are still losing some hair when they have a transplant. Learn when it is safe, how native hair is protected and when to wait.',
+    'img'           => '/assets/images/blog/hair-transplant-while-still-losing-hair.webp',
+    'alt'           => 'Man checking his thinning hair in a mirror while planning a hair transplant',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/right-age-for-hair-transplant',
     'category_slug' => 'hair-transplant',
     'title'         => 'What Is the Right Age for a Hair Transplant?',
