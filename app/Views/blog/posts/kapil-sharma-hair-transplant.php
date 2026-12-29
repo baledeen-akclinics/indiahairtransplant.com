@@ -2,6 +2,7 @@
 
 <?= $this->section('styles') ?>
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=4') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -33,7 +34,7 @@
     "@type": "Person",
     "name": "Dr. Kapil Dua",
     "url": "https://indiahairtransplant.com/about-us",
-    "jobTitle": "Chairman & Chief Hair Transplant Surgeon, IHT"
+    "jobTitle": "Chief Hair Transplant Surgeon, IHT"
   },
   "publisher": {
     "@type": "Organization",
@@ -160,7 +161,7 @@
               </div>
               <div class="row">
                 <span class="label">Medically reviewed by:</span>
-                <span><a href="<?= base_url('about-us') ?>">Dr. Kapil Dua</a> (MBBS, MS) &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT</span>
+                <span><a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a> (MBBS, MS, Past President ISHRS, ABHRS) - Chief Hair Transplant Surgeon, IHT</span>
               </div>
               <div class="row">
                 <span class="label">Published</span>
@@ -472,36 +473,12 @@
 
               </div><!-- /bs-faq-list -->
 
-              <div class="bs-cta-banner">
-                <h2>Inspired by the Transformation? Start with a Consultation.</h2>
-                <p>Celebrity results should prompt a conversation with a surgeon, not an immediate decision. Our team will assess your hair loss stage, donor area, and realistic options &mdash; and give you an honest picture of what is achievable for your specific case.</p>
-                <div class="bs-cta-btns">
-                  <button data-popup="consult" class="iht-popup-btn btn-primary" style="display:inline-flex;align-items:center;height:44px;padding:0 26px;border-radius:99px;font:700 14px/1 Inter,system-ui,sans-serif;background:#f59e0b;color:#fff;border:0;cursor:pointer;">
-                    Book a Consultation
-                  </button>
-                  <a href="/hair-transplant-cost" class="btn-outline">View Cost Guide</a>
-                </div>
-                <div class="bs-cta-pills">
-                  <span>&#10003; Surgeon-Performed Procedures</span>
-                  <span>&#10003; FUE, FUT &amp; Non-Surgical Options</span>
-                  <span>&#10003; Delhi &bull; Ludhiana &bull; Bangalore</span>
-                </div>
-              </div>
+              <?= $this->include('blog/_post_cta') ?>
 
             </section>
 
           </div><!-- /bs-article-body -->
 
-          <div class="bs-article-body" style="padding-top:0;">
-            <div class="bs-reviewer-card">
-              <img src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT" width="56" height="56" loading="lazy" />
-              <div class="bs-reviewer-meta">
-                <p><strong>Reviewed by: Dr. Kapil Dua</strong></p>
-                <p>MBBS, MS &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT</p>
-                <p><strong>Updated on:</strong> July 10, 2026</p>
-              </div>
-            </div>
-          </div>
 
         </article>
 
@@ -511,6 +488,6 @@
 
 </div><!-- /blog-single-page -->
 
-<script defer src="<?= base_url('assets/blog-single.js') ?>"></script>
+<script defer src="<?= base_url('assets/blog-single.js?v=3') ?>"></script>
 
 <?= $this->endSection() ?>

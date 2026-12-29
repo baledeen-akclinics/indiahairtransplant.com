@@ -2,6 +2,7 @@
 
 <?= $this->section('styles') ?>
 <link rel="stylesheet" href="<?= base_url('assets/blog-single.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-article.css?v=4') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -27,20 +28,15 @@
     "height": 525
   },
   "author": {
-    "@type": "Person",
-    "name": "Dr. Kapil Dua",
-    "url": "https://indiahairtransplant.com/about-us",
-    "jobTitle": "Chairman & Chief Hair Transplant Surgeon",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "India Hair Transplant (IHT)",
-      "url": "https://indiahairtransplant.com"
-    }
+    "@type": "Organization",
+    "name": "IHT Medical Team",
+    "url": "https://indiahairtransplant.com"
   },
   "reviewedBy": {
     "@type": "Person",
     "name": "Dr. Aman Dua",
-    "url": "https://indiahairtransplant.com/about-us",
+    "url": "https://indiahairtransplant.com/dr-aman-dua",
+    "description": "MBBS, MD, Past President AHRS India",
     "jobTitle": "Co-Founder & Dermatologist, IHT"
   },
   "publisher": {
@@ -189,13 +185,13 @@
             <div class="bs-author-lines" aria-label="Authorship">
               <div class="row">
                 <span class="label">Written by:</span>
-                <span itemprop="author" itemscope itemtype="https://schema.org/Person">
-                  <a href="<?= base_url('about-us') ?>" itemprop="url"><span itemprop="name">Dr. Kapil Dua</span></a> (MBBS, MS)
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization">
+                  <span itemprop="name">IHT Medical Team</span>
                 </span>
               </div>
               <div class="row">
                 <span class="label">Medically reviewed by:</span>
-                <span><a href="<?= base_url('about-us') ?>">Dr. Aman Dua</a> (MBBS, MD) &amp; IHT Medical Team</span>
+                <span><a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a> (MBBS, MD, Past President AHRS India)</span>
               </div>
               <div class="row">
                 <span class="label">Published</span>
@@ -517,14 +513,14 @@
               <h2>A Word from Our Surgeon</h2>
 
               <div class="bs-expert-card">
-                <img src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr. Kapil Dua, Chairman and Chief Hair Transplant Surgeon at IHT India" width="80" height="80" loading="lazy" />
+                <img src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr. Kapil Dua, Chief Hair Transplant Surgeon at IHT India" width="80" height="80" loading="lazy" />
                 <div>
                   <blockquote>
                     <p>&ldquo;Shock loss is influenced by how well the scalp heals in the days immediately after surgery. While it cannot always be prevented completely, following the right aftercare can help reduce unnecessary irritation, support healing, and make the shedding phase easier to manage.
                     Pre-surgery counselling about shock loss is a standard part of every IHT consultation, not something discussed only with first-time patients or high-graft cases. Patients are clearly informed about the shedding phase, expected recovery timeline, and aftercare steps so they know what is normal and when to contact the clinic. This helps set realistic expectations and supports both patient comfort and clinical outcomes.&rdquo;</p>
                   </blockquote>
                   <span class="bs-expert-name">Dr. Kapil Dua</span>
-                  <span class="bs-expert-qual">MBBS, MS &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT<br>Past President, ISHRS (USA) &nbsp;|&nbsp; Member, AAHRS (Asia) &nbsp;|&nbsp; Member, AHRS (India)</span>
+                  <span class="bs-expert-qual">MBBS, MS &mdash; Chief Hair Transplant Surgeon, IHT<br>Past President, ISHRS (USA) &nbsp;|&nbsp; Member, AAHRS (Asia) &nbsp;|&nbsp; Member, AHRS (India)</span>
                 </div>
               </div>
 
@@ -626,38 +622,12 @@
 
               </div><!-- /bs-faq-list -->
 
-              <!-- FINAL CTA BANNER -->
-              <div class="bs-cta-banner">
-                <h2>Have Questions About Your Hair Transplant?</h2>
-                <p>Our surgical team provides honest assessments of your hair loss stage, donor suitability, and realistic outcomes &mdash; no pressure, no sales pitch. Just a thorough medical consultation.</p>
-                <div class="bs-cta-btns">
-                  <button data-popup="consult" class="iht-popup-btn btn-primary" style="display:inline-flex;align-items:center;height:44px;padding:0 26px;border-radius:99px;font:700 14px/1 Inter,system-ui,sans-serif;background:#f59e0b;color:#fff;border:0;cursor:pointer;">
-                    Book Consultation
-                  </button>
-                  <a href="/hair-transplant-cost" class="btn-outline">View Hair Transplant Cost</a>
-                </div>
-                <div class="bs-cta-pills">
-                  <span>&#10003; Doctor-Performed Procedures</span>
-                  <span>&#10003; <a href="/fue-hair-transplant" style="color:rgba(255,255,255,.65);">FUE</a>, <a href="/unshaven-hair-transplant" style="color:rgba(255,255,255,.65);">Unshaven FUE</a> &amp; <a href="/fut-hair-transplant" style="color:rgba(255,255,255,.65);">FUT</a> Available</span>
-                  <span>&#10003; Delhi &bull; Ludhiana &bull; Bangalore</span>
-                </div>
-              </div>
+              <?= $this->include('blog/_post_cta') ?>
 
             </section><!-- /faqs -->
 
           </div><!-- /bs-article-body -->
 
-          <!-- REVIEWER CARD — separate bs-article-body block, exact template pattern -->
-          <div class="bs-article-body" style="padding-top:0;">
-            <div class="bs-reviewer-card">
-              <img src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT" width="56" height="56" loading="lazy" />
-              <div class="bs-reviewer-meta">
-                <p><strong>Reviewed by: Dr. Kapil Dua</strong></p>
-                <p>MBBS, MS &mdash; Chairman &amp; Chief Hair Transplant Surgeon, IHT</p>
-                <p><strong>Updated on:</strong> June 17, 2026</p>
-              </div>
-            </div>
-          </div>
 
         </article><!-- /bs-article -->
 
@@ -667,6 +637,6 @@
 
 </div><!-- /blog-single-page -->
 
-<script defer src="<?= base_url('assets/blog-single.js') ?>"></script>
+<script defer src="<?= base_url('assets/blog-single.js?v=3') ?>"></script>
 
 <?= $this->endSection() ?>
