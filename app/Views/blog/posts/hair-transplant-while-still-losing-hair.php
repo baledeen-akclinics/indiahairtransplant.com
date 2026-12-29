@@ -217,7 +217,7 @@
 
             <section id="stop-hair-loss" data-toc>
               <h2>Will a hair transplant stop my hair loss?</h2>
-              <p>No. A transplant restores coverage where hair has already been lost, but it does not change the biology of the hair that remains. It helps to think of hair loss in two parts: the hair you have already lost, which surgery restores, and the hair still at risk, which treatment protects. A result only lasts when both are looked after, which is why doctors often <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="noopener noreferrer">recommend hair loss medicine after a transplant</a> to keep the new hairline looking full.</p>
+              <p>No. A transplant restores coverage where hair has already been lost, but it does not change the biology of the hair that remains. It helps to think of hair loss in two parts: the hair you have already lost, which surgery restores, and the hair still at risk, which treatment protects. A result only lasts when both are looked after, which is why doctors often recommend hair loss medicine after a transplant to keep the new hairline looking full.</p>
             </section>
 
             <section id="when-to-wait" data-toc>
@@ -353,8 +353,8 @@
 
               <h3>References</h3>
               <ul class="bs-refs">
-                <li>Sattur SS, Sattur IS. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719956/" target="_blank" rel="noopener noreferrer">Pharmacological Management of Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 422–434.</li>
-                <li>American Academy of Dermatology. <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="noopener noreferrer">Hair loss: hair transplant</a>.</li>
+                <li>Sattur SS, Sattur IS. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719956/" target="_blank" rel="nofollow noopener noreferrer">Pharmacological Management of Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 422–434.</li>
+                <li>American Academy of Dermatology. <a href="https://www.aad.org/public/diseases/hair-loss/treatment/transplant" target="_blank" rel="nofollow noopener noreferrer">Hair loss: hair transplant</a>.</li>
               </ul>
 
             </section><!-- /faqs -->
