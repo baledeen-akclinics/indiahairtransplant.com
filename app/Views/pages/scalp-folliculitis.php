@@ -603,20 +603,151 @@
 
 </div>
 
+<!-- Footer File Include -->
+
+
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
-      "url": "https://indiahairtransplant.com/scalp-folliculitis",
-      "isPartOf": {
-        "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-kapil-dua#person",
+      "name": "Dr. Kapil Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+      "description": "MBBS, MS",
+      "url": "https://indiahairtransplant.com/dr-kapil-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-kapil-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
       }
     },
     {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#webpage",
+      "url": "https://indiahairtransplant.com/scalp-folliculitis",
+      "name": "Scalp Folliculitis: Causes, Symptoms, Hair Loss & Treatment",
+      "description": "Scalp folliculitis causes, symptoms and treatment. Learn how early diagnosis and good scalp care reduce inflammation and support healthy hair growth.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Folliculitis"
+      },
+      "datePublished": "2026-03-17",
+      "dateModified": "2026-03-17",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-kapil-dua#person"
+      },
+      "lastReviewed": "2026-03-17"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#webpage"
+      },
+      "headline": "Scalp Folliculitis: Causes, Symptoms and Treatment",
+      "description": "Scalp folliculitis causes, symptoms and treatment. Learn how early diagnosis and good scalp care reduce inflammation and support healthy hair growth.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#primaryimage"
+      },
+      "datePublished": "2026-03-17",
+      "dateModified": "2026-03-17",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Folliculitis"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/og-default.jpg",
+      "width": 1200,
+      "height": 630,
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss",
+          "item": "https://indiahairtransplant.com/hair-loss"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hair & Scalp Conditions",
+          "item": "#"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Scalp Folliculitis",
+          "item": "https://indiahairtransplant.com/scalp-folliculitis"
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis#webpage"
+      },
       "mainEntity": [
         {
           "@type": "Question",
@@ -667,46 +798,6 @@
           }
         }
       ]
-    }
-  ]
-}
-</script>
-
-<!-- Footer File Include -->
-
-
-<!-- JSON-LD: Article (added Dec 2026) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://indiahairtransplant.com/scalp-folliculitis#article",
-      "headline": "Scalp Folliculitis: Causes, Symptoms, Hair Loss & Treatment",
-      "description": "Scalp folliculitis causes, symptoms and treatment. Learn how early diagnosis and good scalp care reduce inflammation and support healthy hair growth.",
-      "url": "https://indiahairtransplant.com/scalp-folliculitis",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://indiahairtransplant.com/scalp-folliculitis"
-      },
-      "inLanguage": "en-IN",
-      "author": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
-        }
-      },
-      "dateModified": "2026-03-17",
-      "image": "https://indiahairtransplant.com/assets/images/og-default.jpg"
     }
   ]
 }

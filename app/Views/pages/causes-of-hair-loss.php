@@ -15,7 +15,7 @@
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="<?= base_url() ?>">Home</a>
         <span class="sep">›</span>
-        <span aria-current="page">causes of Hair Loss</span>
+        <span aria-current="page">Causes of Hair Loss</span>
       </nav>
 
       <h1 class="page-title">Hair Loss Causes</h1>
@@ -784,20 +784,91 @@
 <!-- Footer File Include -->
 
 
-<!-- JSON-LD: Article (added Dec 2026) -->
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-kapil-dua#person",
+      "name": "Dr. Kapil Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+      "description": "MBBS, MS",
+      "url": "https://indiahairtransplant.com/dr-kapil-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-kapil-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage",
+      "url": "https://indiahairtransplant.com/causes-of-hair-loss",
+      "name": "Causes of Hair Loss | Genetic, Hormonal & Medical Factors | IHT",
+      "description": "The main causes of hair loss, including genetics, hormonal changes, stress, nutritional deficiencies and underlying medical conditions, explained.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Hair loss"
+      },
+      "datePublished": "2026-03-14",
+      "dateModified": "2026-03-14",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-kapil-dua#person"
+      },
+      "lastReviewed": "2026-03-14"
+    },
+    {
       "@type": "Article",
       "@id": "https://indiahairtransplant.com/causes-of-hair-loss#article",
-      "headline": "Causes of Hair Loss | Genetic, Hormonal & Medical Factors",
-      "description": "The main causes of hair loss, including genetics, hormonal changes, stress, nutritional deficiencies and underlying medical conditions, explained.",
-      "url": "https://indiahairtransplant.com/causes-of-hair-loss",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage"
+      },
       "mainEntityOfPage": {
         "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage"
       },
+      "headline": "Causes of Hair Loss: Genetic, Hormonal and Medical Factors",
+      "description": "The main causes of hair loss, including genetics, hormonal changes, stress, nutritional deficiencies and underlying medical conditions, explained.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#primaryimage"
+      },
+      "datePublished": "2026-03-14",
+      "dateModified": "2026-03-14",
       "inLanguage": "en-IN",
       "author": {
         "@type": "Organization",
@@ -805,29 +876,94 @@
         "url": "https://indiahairtransplant.com/"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
-        }
+        "@id": "https://indiahairtransplant.com/#organization"
       },
-      "image": "https://indiahairtransplant.com/assets/images/permanent-solution-for-baldness.png",
-      "dateModified": "2026-03-14"
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Hair loss"
+      }
     },
     {
-      "@type": "MedicalWebPage",
-      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage",
-      "url": "https://indiahairtransplant.com/causes-of-hair-loss",
-      "name": "Causes of Hair Loss | Genetic, Hormonal & Medical Factors",
-      "inLanguage": "en-IN",
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "\">Dr. Kapil Dua",
-        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/permanent-solution-for-baldness.png",
+      "width": 800,
+      "height": 533,
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Causes of Hair Loss",
+          "item": "https://indiahairtransplant.com/causes-of-hair-loss"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage"
       },
-      "lastReviewed": "2026-03-14"
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the most common causes of hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hair loss can occur due to several factors including genetic predisposition, hormonal changes, nutritional deficiencies, stress, medical conditions, and certain lifestyle habits. In many individuals, hair loss develops due to a combination of these factors rather than a single cause."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is hair loss always caused by genetics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, hair loss is not always genetic. While hereditary hair loss (androgenetic alopecia) is one of the most common causes, hair thinning can also occur due to hormonal imbalance, stress, nutritional deficiencies, certain medical conditions, medications, or scalp disorders."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can stress cause hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, physical or emotional stress can affect the hair growth cycle and trigger increased hair shedding. In some cases, stress may cause more hair follicles to enter the resting phase, leading to noticeable hair fall after a few weeks or months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I identify the cause of my hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Identifying the cause of hair loss usually involves evaluating factors such as hair loss pattern, medical history, lifestyle habits, and scalp health. A clinical assessment by a hair specialist or dermatologist can help determine the underlying cause and guide appropriate treatment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can nutritional deficiencies lead to hair thinning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, deficiencies in nutrients such as iron, vitamin D, vitamin B12, protein, and zinc can weaken hair follicles and contribute to increased hair shedding or slower hair growth. Maintaining a balanced diet is important for healthy hair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I consult a doctor for hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is advisable to consult a doctor if you experience sudden or excessive hair fall, patchy hair loss, scalp irritation, or gradual thinning that continues over time. Early evaluation can help identify the cause and prevent further progression."
+          }
+        }
+      ]
     }
   ]
 }

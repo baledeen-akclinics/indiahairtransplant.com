@@ -575,10 +575,48 @@
 
 </div>
 
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-kapil-dua#person",
+      "name": "Dr. Kapil Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+      "description": "MBBS, MS",
+      "url": "https://indiahairtransplant.com/dr-kapil-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-kapil-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
     {
       "@type": "MedicalWebPage",
       "@id": "https://indiahairtransplant.com/telogen-effluvium#webpage",
@@ -587,16 +625,13 @@
       "description": "Sudden heavy hair shedding after illness, stress or childbirth? Learn how telogen effluvium works, how long it lasts, tests doctors use, and what helps.",
       "inLanguage": "en-IN",
       "isPartOf": {
-        "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/",
-        "name": "India Hair Transplant (IHT)"
+        "@id": "https://indiahairtransplant.com/#website"
       },
-      "dateModified": "2026-12-10",
-      "reviewedBy": {
-        "@type": "Person",
-        "name": "Dr. Kapil Dua",
-        "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
-        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#primaryimage"
       },
       "about": {
         "@type": "MedicalCondition",
@@ -611,10 +646,54 @@
             "name": "Hair thinning"
           }
         ]
+      },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-10",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-kapil-dua#person"
+      },
+      "lastReviewed": "2026-12-10"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/telogen-effluvium#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#webpage"
+      },
+      "headline": "Telogen Effluvium: Causes and Treatment",
+      "description": "Sudden heavy hair shedding after illness, stress or childbirth? Learn how telogen effluvium works, how long it lasts, tests doctors use, and what helps.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#primaryimage"
+      },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-10",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Telogen effluvium"
       }
     },
     {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/hair-loss-symptoms-women.png",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/telogen-effluvium#primaryimage"
+    },
+    {
       "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/telogen-effluvium#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -638,6 +717,10 @@
     },
     {
       "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/telogen-effluvium#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/telogen-effluvium#webpage"
+      },
       "mainEntity": [
         {
           "@type": "Question",
@@ -696,44 +779,6 @@
           }
         }
       ]
-    }
-  ]
-}
-</script>
-
-
-<!-- JSON-LD: Article (added Dec 2026) -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Article",
-      "@id": "https://indiahairtransplant.com/telogen-effluvium#article",
-      "headline": "Telogen Effluvium: Causes, Shedding Timeline & Recovery",
-      "description": "Sudden heavy hair shedding after illness, stress or childbirth? Learn how telogen effluvium works, how long it lasts, tests doctors use, and what helps.",
-      "url": "https://indiahairtransplant.com/telogen-effluvium",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://indiahairtransplant.com/telogen-effluvium"
-      },
-      "inLanguage": "en-IN",
-      "author": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
-        }
-      },
-      "image": "https://indiahairtransplant.com/assets/images/hair-loss-symptoms-women.png",
-      "dateModified": "2026-12-10"
     }
   ]
 }

@@ -528,21 +528,74 @@
 <!-- Footer File Include -->
 
 
-<!-- JSON-LD: Article (added Dec 2026) -->
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#webpage",
+      "url": "https://indiahairtransplant.com/minoxidil-for-hair-loss",
+      "name": "Minoxidil for Hair Loss | Dosage, Benefits & How It Works | IHT",
+      "description": "How minoxidil works for hair loss, the formulations available, expected results, and why correct diagnosis and dosage matter for safe outcomes.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#primaryimage"
+      },
+      "about": {
+        "@type": "Drug",
+        "name": "Minoxidil"
+      },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-11"
+    },
+    {
       "@type": "Article",
       "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#article",
-      "headline": "Minoxidil for Hair Loss | Dosage, Benefits & How It Works",
-      "description": "How minoxidil works for hair loss, the formulations available, expected results, and why correct diagnosis and dosage matter for safe outcomes.",
-      "url": "https://indiahairtransplant.com/minoxidil-for-hair-loss",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss"
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#webpage"
       },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#webpage"
+      },
+      "headline": "Minoxidil for Hair Loss: Dosage, Benefits and How It Works",
+      "description": "How minoxidil works for hair loss, the formulations available, expected results, and why correct diagnosis and dosage matter for safe outcomes.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#primaryimage"
+      },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-11",
       "inLanguage": "en-IN",
       "author": {
         "@type": "Organization",
@@ -550,15 +603,116 @@
         "url": "https://indiahairtransplant.com/"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
-        }
+        "@id": "https://indiahairtransplant.com/#organization"
       },
-      "image": "https://indiahairtransplant.com/assets/images/minoxidil-treatment.png"
+      "about": {
+        "@type": "Drug",
+        "name": "Minoxidil"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/minoxidil-treatment.png",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss Treatments",
+          "item": "#"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Minoxidil for Hair Loss",
+          "item": "https://indiahairtransplant.com/minoxidil-for-hair-loss"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is an ideal candidate for minoxidil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Minoxidil works best for early male pattern baldness, female pattern thinning, crown thinning, diffuse hair loss, and gradual density reduction where follicles are still active."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is minoxidil a steroid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Minoxidil is not a steroid. It is a clinically approved medication for hair loss that was initially developed to treat high blood pressure."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the popular minoxidil brands in India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rogaine® is the internationally recognised trademark name for minoxidil. In India, minoxidil is available under several brand names including Mintop, Tugain, Morr-F, Hairjoy, Coverit, and others."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the common side effects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Minoxidil is generally safe under medical supervision, though some individuals may experience mild side effects. Topical Minoxidil: Scalp irritation or dryness Temporary shedding in early weeks Oral Minoxidil: Mild fluid retention Increased heart rate (rare) Excess body hair growth Most side effects are manageable with correct dosage and regular follow-up."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can minoxidil be used after a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Minoxidil hair regrowth treatment is often used as supportive therapy after hair transplant surgery to preserve existing hair and maintain density under medical guidance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if I miss a dose of minoxidil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If you miss a dose, take it at the next scheduled time. Do not apply or consume a double dose. Occasional misses may not significantly affect results, but consistent missed doses can reduce effectiveness."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long should minoxidil be used?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Long-term use is usually advised for genetic hair loss to sustain results. Stopping treatment may gradually reverse improvements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I consult a dermatologist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Consult a dermatologist if you experience: Rapid or sudden hair loss Persistent scalp irritation No improvement after 4–6 months Symptoms such as swelling or palpitations (oral minoxidil)"
+          }
+        }
+      ]
     }
   ]
 }

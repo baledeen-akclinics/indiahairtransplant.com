@@ -401,21 +401,74 @@
 </div>
 
 
-<!-- JSON-LD: Article (added Dec 2026) -->
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/alopecia-areata#webpage",
+      "url": "https://indiahairtransplant.com/alopecia-areata",
+      "name": "Alopecia Areata: Causes, Symptoms, Patchy Hair Loss & Treatment",
+      "description": "Alopecia areata is an autoimmune condition that causes patchy hair loss. Learn the causes, early signs, diagnosis and treatment options for regrowth.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/alopecia-areata#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/alopecia-areata#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Alopecia areata"
+      },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-29"
+    },
+    {
       "@type": "Article",
       "@id": "https://indiahairtransplant.com/alopecia-areata#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/alopecia-areata#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/alopecia-areata#webpage"
+      },
       "headline": "Alopecia Areata: Causes, Symptoms, Patchy Hair Loss & Treatment",
       "description": "Alopecia areata is an autoimmune condition that causes patchy hair loss. Learn the causes, early signs, diagnosis and treatment options for regrowth.",
-      "url": "https://indiahairtransplant.com/alopecia-areata",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://indiahairtransplant.com/alopecia-areata"
+      "image": {
+        "@id": "https://indiahairtransplant.com/alopecia-areata#primaryimage"
       },
+      "datePublished": "2026-07-28",
+      "dateModified": "2026-12-29",
       "inLanguage": "en-IN",
       "author": {
         "@type": "Organization",
@@ -423,15 +476,43 @@
         "url": "https://indiahairtransplant.com/"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
-        }
+        "@id": "https://indiahairtransplant.com/#organization"
       },
-      "image": "https://indiahairtransplant.com/assets/images/medical-conditions-hair-loss.png"
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Alopecia areata"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/medical-conditions-hair-loss.png",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/alopecia-areata#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/alopecia-areata#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss",
+          "item": "https://indiahairtransplant.com/hair-loss"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Alopecia Areata",
+          "item": "https://indiahairtransplant.com/alopecia-areata"
+        }
+      ]
     }
   ]
 }
