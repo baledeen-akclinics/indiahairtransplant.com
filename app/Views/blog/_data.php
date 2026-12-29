@@ -131,7 +131,7 @@ $iht_categories = [
     'label'      => 'Results &amp; Recovery',
     'title'      => 'Hair Transplant Results &amp; Before After | IHT Blog',
     'desc'       => 'Honest articles on hair transplant results — what to expect at 3, 6, and 12 months, graft survival rates, success factors, and how to evaluate clinic outcomes.',
-    'canonical'  => 'https://indiahairtransplant.com/blog/results-recovery/',
+    'canonical'  => 'https://indiahairtransplant.com/blog/results-and-case-studies/',
     'heading'    => 'Results &amp; Recovery',
     'subheading' => 'Setting realistic expectations is part of a successful hair transplant. These articles explain what results look like over time and what factors most influence the final outcome.',
   ],

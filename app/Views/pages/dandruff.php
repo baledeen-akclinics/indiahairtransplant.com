@@ -646,4 +646,42 @@
 
 <!-- Footer File Include -->
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/dandruff#article",
+      "headline": "Dandruff: Causes, Symptoms, Hair Fall & Treatment",
+      "description": "Dandruff causes, symptoms and treatment options. Learn how a proper scalp evaluation helps manage flakes, itching, hair fall and overall scalp health.",
+      "url": "https://indiahairtransplant.com/dandruff",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/dandruff"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/dandruff-symptoms.webp",
+      "dateModified": "2026-03-17"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>

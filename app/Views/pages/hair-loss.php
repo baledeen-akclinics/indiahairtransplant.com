@@ -334,11 +334,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/causes-of-hair-loss.png') ?>" alt="Common causes of hair loss affecting hair follicles and hair growth">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
         <p class="cs-text">
@@ -483,7 +479,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/can-hair-loss-be-reversed.png') ?>" alt="Can hair loss be reversed with proper diagnosis and treatment">
+        <img loading="lazy" src="<?= base_url('assets/images/androgenetic-alopecia-early-signs.png') ?>" alt="Can hair loss be reversed with proper diagnosis and treatment">
       </div>
 
       <div class="cs-content">

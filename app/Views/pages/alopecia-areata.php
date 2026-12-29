@@ -96,8 +96,7 @@
     <div class="benefits-grid benefits-grid--three">
 
       <article class="benefit-card">
-        <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/patchy-alopecia-areata.jpg') ?>" alt="Patchy alopecia areata bald patches">
+        <figure class="benefit-media benefit-media--plain">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Patchy Alopecia Areata</span>
           </figcaption>
@@ -110,8 +109,7 @@
       </article>
 
       <article class="benefit-card">
-        <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/alopecia-totalis.jpg') ?>" alt="Complete scalp hair loss alopecia totalis">
+        <figure class="benefit-media benefit-media--plain">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Alopecia Totalis</span>
           </figcaption>
@@ -124,8 +122,7 @@
       </article>
 
       <article class="benefit-card">
-        <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/alopecia-universalis.jpg') ?>" alt="Full body hair loss alopecia universalis">
+        <figure class="benefit-media benefit-media--plain">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Alopecia Universalis</span>
           </figcaption>
@@ -185,7 +182,7 @@
       <div class="cs-wrap">
 
         <div class="cs-img">
-          <img loading="lazy" src="<?= base_url('assets/images/alopecia-areata-symptoms.webp') ?>" alt="Early signs of alopecia areata including round bald patches">
+          <img loading="lazy" src="<?= base_url('assets/images/medical-conditions-hair-loss.png') ?>" alt="Early signs of alopecia areata including round bald patches">
         </div>
 
         <div class="cs-content">
@@ -402,5 +399,42 @@
   </div>
 </section>
 </div>
+
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/alopecia-areata#article",
+      "headline": "Alopecia Areata: Causes, Symptoms, Patchy Hair Loss & Treatment",
+      "description": "Alopecia areata is an autoimmune condition that causes patchy hair loss. Learn the causes, early signs, diagnosis and treatment options for regrowth.",
+      "url": "https://indiahairtransplant.com/alopecia-areata",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/alopecia-areata"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/medical-conditions-hair-loss.png"
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

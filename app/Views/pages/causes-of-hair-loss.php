@@ -602,7 +602,7 @@
       <a href="<?= base_url('minoxidil-for-hair-loss') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.png') ?>" alt="Hair loss medication treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.svg') ?>" alt="Hair loss medication treatment">
           </span>
           <figcaption class="svc-title">
             Hair Loss<br>Medication
@@ -616,7 +616,7 @@
       <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
+            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.svg') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
@@ -630,7 +630,7 @@
       <a href="<?= base_url('prp-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.png') ?>" alt="PRP hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.svg') ?>" alt="PRP hair treatment">
           </span>
           <figcaption class="svc-title">
             PRP Hair<br>Treatment
@@ -644,7 +644,7 @@
       <a href="<?= base_url('gfc-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.png') ?>" alt="GFC hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.svg') ?>" alt="GFC hair treatment">
           </span>
           <figcaption class="svc-title">
             GFC Hair<br>Treatment
@@ -782,5 +782,55 @@
 </div>
 
 <!-- Footer File Include -->
+
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#article",
+      "headline": "Causes of Hair Loss | Genetic, Hormonal & Medical Factors",
+      "description": "The main causes of hair loss, including genetics, hormonal changes, stress, nutritional deficiencies and underlying medical conditions, explained.",
+      "url": "https://indiahairtransplant.com/causes-of-hair-loss",
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/permanent-solution-for-baldness.png",
+      "dateModified": "2026-03-14"
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/causes-of-hair-loss#webpage",
+      "url": "https://indiahairtransplant.com/causes-of-hair-loss",
+      "name": "Causes of Hair Loss | Genetic, Hormonal & Medical Factors",
+      "inLanguage": "en-IN",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "\">Dr. Kapil Dua",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "lastReviewed": "2026-03-14"
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

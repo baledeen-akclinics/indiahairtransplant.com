@@ -715,4 +715,42 @@
 }
 </script>
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/seborrheic-dermatitis#article",
+      "headline": "Seborrheic Dermatitis: Scalp Flakes, Hair Loss & Treatment",
+      "description": "Seborrheic dermatitis causes greasy, itchy scalp flakes. Learn its triggers, whether it causes hair loss, how it differs from dandruff, and treatment.",
+      "url": "https://indiahairtransplant.com/seborrheic-dermatitis",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/seborrheic-dermatitis"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/seborrheic-dermatitis-symptoms.png",
+      "dateModified": "2026-12-10"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>

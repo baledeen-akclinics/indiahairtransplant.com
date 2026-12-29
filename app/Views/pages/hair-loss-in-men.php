@@ -309,7 +309,7 @@ The most common cause of hair loss in men. Inherited sensitivity of hair follicl
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/hormonal-hair-loss.png') ?>" alt="Hormonal hair loss factors">
+          <img loading="lazy" src="<?= base_url('assets/images/androgenetic-alopecia-early-signs.png') ?>" alt="Doctor examining hormone-related hair thinning on a man's scalp">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Hormonal Factors</span>
           </figcaption>
@@ -323,7 +323,7 @@ Hormonal influences, particularly sensitivity to DHT, can shorten the hair growt
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/stress-lifestyle-hair-loss.png') ?>" alt="Stress and lifestyle hair loss">
+          <img loading="lazy" src="<?= base_url('assets/images/permanent-solution-for-baldness.png') ?>" alt="Man checking his thinning hair in the mirror, stress and lifestyle hair loss">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Stress & Lifestyle</span>
           </figcaption>
@@ -337,7 +337,7 @@ Chronic stress, poor sleep, smoking, and unhealthy lifestyle habits can disrupt 
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/nutritional-deficiency-hair-loss.png') ?>" alt="Nutritional deficiency hair loss">
+          <img loading="lazy" src="<?= base_url('assets/images/diet.png') ?>" alt="Man choosing a healthy meal over junk food, nutrition and hair loss">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Nutritional Deficiencies</span>
           </figcaption>
@@ -424,7 +424,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('minoxidil-for-hair-loss') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.png') ?>" alt="Hair loss medication treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.svg') ?>" alt="Hair loss medication treatment">
           </span>
           <figcaption class="svc-title">
             Hair Loss<br>Medication
@@ -438,7 +438,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
+            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.svg') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
@@ -452,7 +452,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('prp-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.png') ?>" alt="PRP hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.svg') ?>" alt="PRP hair treatment">
           </span>
           <figcaption class="svc-title">
             PRP Hair<br>Treatment
@@ -466,7 +466,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('gfc-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.png') ?>" alt="GFC hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.svg') ?>" alt="GFC hair treatment">
           </span>
           <figcaption class="svc-title">
             GFC Hair<br>Treatment
@@ -611,5 +611,55 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
 </div>
 
 <!-- Footer File Include -->
+
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#article",
+      "headline": "Hair Loss in Men: Causes, Male Pattern Baldness & Treatment Options",
+      "description": "Causes of hair loss in men, including male pattern baldness, early signs to watch for, and treatments such as medication, PRP and hair transplant.",
+      "url": "https://indiahairtransplant.com/hair-loss-in-men",
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/hair-loss-symptoms-men.png",
+      "dateModified": "2026-03-14"
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage",
+      "url": "https://indiahairtransplant.com/hair-loss-in-men",
+      "name": "Hair Loss in Men: Causes, Male Pattern Baldness & Treatment Options",
+      "inLanguage": "en-IN",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "\">Dr. Kapil Dua",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "lastReviewed": "2026-03-14"
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

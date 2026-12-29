@@ -60,7 +60,7 @@
       <div class="cs-wrap">
 
         <div class="cs-img">
-          <img loading="lazy" src="<?= base_url('assets/images/hair-loss-symptoms-women.webp') ?>" alt="Common symptoms of hair loss in women including widening part line and diffuse thinning">
+          <img loading="lazy" src="<?= base_url('assets/images/hair-loss-symptoms-women.png') ?>" alt="Common symptoms of hair loss in women including widening part line and diffuse thinning">
         </div>
 
         <div class="cs-content">
@@ -295,7 +295,7 @@
 
         <article class="benefit-card">
           <figure class="benefit-media">
-            <img loading="lazy" src="<?= base_url('assets/images/genetic-hair-loss-women.png') ?>" alt="Genetic hair loss in women">
+            <img loading="lazy" src="<?= base_url('assets/images/genetic-hair-loss.png') ?>" alt="Genetic hair loss in women">
             <figcaption class="benefit-ribbon">
               <span class="ribbon-title">Genetic Predisposition</span>
             </figcaption>
@@ -309,7 +309,7 @@
 
         <article class="benefit-card">
           <figure class="benefit-media">
-            <img loading="lazy" src="<?= base_url('assets/images/hormonal-hair-loss-women.png') ?>" alt="Hormonal hair loss in women">
+            <img loading="lazy" src="<?= base_url('assets/images/is-androgenetic-alopecia-permanent.png') ?>" alt="Hormonal hair loss in women">
             <figcaption class="benefit-ribbon">
               <span class="ribbon-title">Hormonal Changes</span>
             </figcaption>
@@ -323,7 +323,7 @@
 
         <article class="benefit-card">
           <figure class="benefit-media">
-            <img loading="lazy" src="<?= base_url('assets/images/stress-lifestyle-hair-loss-women.png') ?>" alt="Stress and lifestyle hair loss in women">
+            <img loading="lazy" src="<?= base_url('assets/images/stress-and-lifestyle-factors.png') ?>" alt="Stress and lifestyle hair loss in women">
             <figcaption class="benefit-ribbon">
               <span class="ribbon-title">Stress & Lifestyle</span>
             </figcaption>
@@ -337,7 +337,7 @@
 
         <article class="benefit-card">
           <figure class="benefit-media">
-            <img loading="lazy" src="<?= base_url('assets/images/nutritional-deficiency-hair-loss-women.png') ?>" alt="Nutritional deficiency hair loss in women">
+            <img loading="lazy" src="<?= base_url('assets/images/nutritional-deficiencies-hair-loss.png') ?>" alt="Nutritional deficiency hair loss in women">
             <figcaption class="benefit-ribbon">
               <span class="ribbon-title">Nutritional Deficiencies</span>
             </figcaption>
@@ -519,7 +519,7 @@
             <a href="<?= base_url('minoxidil-for-hair-loss') ?>" class="svc-link">
               <div class="svc-card">
                 <span class="svc-ico">
-                  <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.png') ?>" alt="Medical hair loss treatment for women">
+                  <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.svg') ?>" alt="Medical hair loss treatment for women">
                 </span>
                 <figcaption class="svc-title">
                   Hair Loss<br>Medication
@@ -532,7 +532,7 @@
             <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
               <div class="svc-card">
                 <span class="svc-ico">
-                  <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy for women">
+                  <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.svg') ?>" alt="LLLT hair therapy for women">
                 </span>
                 <figcaption class="svc-title">
                   LLLT Hair<br>Therapy
@@ -545,7 +545,7 @@
             <a href="<?= base_url('prp-hair-treatment') ?>" class="svc-link">
               <div class="svc-card">
                 <span class="svc-ico">
-                  <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.png') ?>" alt="PRP hair treatment for women">
+                  <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.svg') ?>" alt="PRP hair treatment for women">
                 </span>
                 <figcaption class="svc-title">
                   PRP Hair<br>Treatment
@@ -558,7 +558,7 @@
             <a href="<?= base_url('gfc-hair-treatment') ?>" class="svc-link">
               <div class="svc-card">
                 <span class="svc-ico">
-                  <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.png') ?>" alt="GFC hair treatment for women">
+                  <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.svg') ?>" alt="GFC hair treatment for women">
                 </span>
                 <figcaption class="svc-title">
                   GFC Hair<br>Treatment

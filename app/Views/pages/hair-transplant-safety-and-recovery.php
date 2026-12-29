@@ -580,4 +580,54 @@
 
 <!-- Footer File Include -->
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#article",
+      "headline": "Hair Transplant Safety & Recovery Guide",
+      "description": "Learn how surgical safety standards and structured post-operative recovery care at IHT support predictable healing and long-term hair transplant results.",
+      "url": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery",
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/safety-and-recovery-at-iht.png",
+      "dateModified": "2026-01-29"
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage",
+      "url": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery",
+      "name": "Hair Transplant Safety & Recovery Guide",
+      "inLanguage": "en-IN",
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "\">Dr. Kapil Dua",
+        "url": "https://indiahairtransplant.com/dr-kapil-dua"
+      },
+      "lastReviewed": "2026-01-29"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>

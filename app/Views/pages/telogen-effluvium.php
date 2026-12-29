@@ -701,4 +701,42 @@
 }
 </script>
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/telogen-effluvium#article",
+      "headline": "Telogen Effluvium: Causes, Shedding Timeline & Recovery",
+      "description": "Sudden heavy hair shedding after illness, stress or childbirth? Learn how telogen effluvium works, how long it lasts, tests doctors use, and what helps.",
+      "url": "https://indiahairtransplant.com/telogen-effluvium",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/telogen-effluvium"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/hair-loss-symptoms-women.png",
+      "dateModified": "2026-12-10"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>

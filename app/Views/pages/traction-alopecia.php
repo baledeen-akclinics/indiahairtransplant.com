@@ -92,11 +92,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/traction-alopecia-symptoms.png') ?>" alt="Early signs and symptoms of traction alopecia">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 
@@ -166,7 +162,7 @@
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/traction-alopecia-consult.png') ?>" alt="When to consult a specialist for traction alopecia">
+        <img loading="lazy" src="<?= base_url('assets/images/hair-loss-consultation-women.png') ?>" alt="When to consult a specialist for traction alopecia">
       </div>
 
       <div class="cs-content">
@@ -251,11 +247,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/traction-alopecia-treatment.png') ?>" alt="Treatment options for traction alopecia">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 

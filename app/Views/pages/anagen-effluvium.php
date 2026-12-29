@@ -99,11 +99,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/anagen-effluvium-symptoms.png') ?>" alt="Early signs and symptoms of anagen effluvium">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 
@@ -177,11 +173,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/anagen-effluvium-men-women.png') ?>" alt="Anagen effluvium in men and women differences">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 

@@ -99,11 +99,7 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap">
-
-        <div class="cs-img">
-          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-symptoms.webp') ?>" alt="Common symptoms of scalp folliculitis including bumps and pustules around hair follicles">
-        </div>
+      <div class="cs-wrap cs-wrap--text">
 
         <div class="cs-content">
 
@@ -178,11 +174,7 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap">
-
-        <div class="cs-img">
-          <img loading="lazy" src="<?= base_url('assets/images/who-is-more-likely-to-develop-scalp-folliculitis.webp') ?>" alt="People more likely to develop scalp folliculitis">
-        </div>
+      <div class="cs-wrap cs-wrap--text">
 
         <div class="cs-content">
 
@@ -296,11 +288,7 @@
         <span class="line"></span>
       </div>
 
-      <div class="cs-wrap">
-
-        <div class="cs-img">
-          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-hair-loss.webp') ?>" alt="Scalp folliculitis causing inflammation and temporary hair shedding">
-        </div>
+      <div class="cs-wrap cs-wrap--text">
 
         <div class="cs-content">
 
@@ -685,5 +673,43 @@
 </script>
 
 <!-- Footer File Include -->
+
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/scalp-folliculitis#article",
+      "headline": "Scalp Folliculitis: Causes, Symptoms, Hair Loss & Treatment",
+      "description": "Scalp folliculitis causes, symptoms and treatment. Learn how early diagnosis and good scalp care reduce inflammation and support healthy hair growth.",
+      "url": "https://indiahairtransplant.com/scalp-folliculitis",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/scalp-folliculitis"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "dateModified": "2026-03-17",
+      "image": "https://indiahairtransplant.com/assets/images/og-default.jpg"
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

@@ -527,4 +527,41 @@
 
 <!-- Footer File Include -->
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#article",
+      "headline": "Minoxidil for Hair Loss | Dosage, Benefits & How It Works",
+      "description": "How minoxidil works for hair loss, the formulations available, expected results, and why correct diagnosis and dosage matter for safe outcomes.",
+      "url": "https://indiahairtransplant.com/minoxidil-for-hair-loss",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/minoxidil-treatment.png"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>

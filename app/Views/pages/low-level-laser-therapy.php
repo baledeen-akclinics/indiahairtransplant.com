@@ -94,11 +94,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-loss-candidate.png') ?>" alt="Ideal candidate for Low-Level Laser Therapy (LLLT)">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 
@@ -206,11 +202,7 @@
       <span class="line"></span>
     </div>
 
-    <div class="cs-wrap">
-
-      <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-growth-timeline.png') ?>" alt="Low Level Laser Therapy results timeline for hair growth">
-      </div>
+    <div class="cs-wrap cs-wrap--text">
 
       <div class="cs-content">
 

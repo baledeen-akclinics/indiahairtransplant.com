@@ -542,4 +542,42 @@
 }
 </script>
 
+
+<!-- JSON-LD: Article (added Dec 2026) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/scalp-psoriasis#article",
+      "headline": "Scalp Psoriasis: Symptoms, Hair Loss & Treatment Options",
+      "description": "Scalp psoriasis causes thick, silvery scale, itching and sometimes temporary hair loss. Learn the signs, how it differs from dandruff, and treatments.",
+      "url": "https://indiahairtransplant.com/scalp-psoriasis",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://indiahairtransplant.com/scalp-psoriasis"
+      },
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://indiahairtransplant.com/assets/images/iht-logo.png"
+        }
+      },
+      "image": "https://indiahairtransplant.com/assets/images/scalp-psoriasis-symptoms.webp",
+      "dateModified": "2026-12-10"
+    }
+  ]
+}
+</script>
+
 <?= $this->endSection() ?>
