@@ -211,7 +211,7 @@
 
             <section id="why-age" data-toc>
               <h2>Why does age matter so much in hair transplant planning?</h2>
-              <p>Pattern hair loss, or <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a>, keeps progressing, while a transplant is permanent. A plan made at 22 has to still work at 45, so the surgeon needs a reasonable idea of where your hair loss is heading. The earlier hair loss starts, the harder it is to predict where it will stop. Fast hair loss in the late teens often keeps going well into the twenties and thirties. A <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="noopener noreferrer">2021 review of surgical candidacy in the Indian Journal of Plastic Surgery</a> makes the same point: a single session is rarely enough over a lifetime, so planning has to look decades ahead.</p>
+              <p>Pattern hair loss, or <a href="<?= base_url('androgenetic-alopecia') ?>">androgenetic alopecia</a>, keeps progressing, while a transplant is permanent. A plan made at 22 has to still work at 45, so the surgeon needs a reasonable idea of where your hair loss is heading. The earlier hair loss starts, the harder it is to predict where it will stop. Fast hair loss in the late teens often keeps going well into the twenties and thirties. A single session is rarely enough over a lifetime, so planning has to look decades ahead.</p>
               <p>Donor hair is a fixed budget. Most people have around 5,500 to 6,000 grafts available from the scalp over a lifetime, depending on their donor density. Every graft used to lower the hairline at 23 is one that cannot cover the crown at 40, which is why spending that reserve too early can limit your options later.</p>
             </section>
 
@@ -370,9 +370,9 @@
 
               <h3>References</h3>
               <ul class="bs-refs">
-                <li>True RH. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="noopener noreferrer">Is Every Patient of Hair Loss a Candidate for Hair Transplant? Deciding Surgical Candidacy in Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 435&ndash;440.</li>
-                <li>International Society of Hair Restoration Surgery. <a href="https://ishrs.org/article/young-male-hair-loss" target="_blank" rel="noopener noreferrer">Young male hair loss: is hair transplantation the answer?</a></li>
-                <li>International Society of Hair Restoration Surgery. <a href="https://fightthefight.ishrs.org/pc/" target="_blank" rel="noopener noreferrer">2025 Practice Census results</a>.</li>
+                <li>True RH. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975/" target="_blank" rel="nofollow noopener noreferrer">Is Every Patient of Hair Loss a Candidate for Hair Transplant? Deciding Surgical Candidacy in Pattern Hair Loss</a>. Indian Journal of Plastic Surgery, 2021; 54(4): 435&ndash;440.</li>
+                <li>International Society of Hair Restoration Surgery. <a href="https://ishrs.org/article/young-male-hair-loss" target="_blank" rel="nofollow noopener noreferrer">Young male hair loss: is hair transplantation the answer?</a></li>
+                <li>International Society of Hair Restoration Surgery. <a href="https://fightthefight.ishrs.org/pc/" target="_blank" rel="nofollow noopener noreferrer">2025 Practice Census results</a>.</li>
               </ul>
 
             </section><!-- /faqs -->
