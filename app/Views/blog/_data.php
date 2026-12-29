@@ -159,6 +159,18 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/medicines-prp-or-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Medicines, PRP or Hair Transplant: Which Should Come First?',
+    'desc'          => 'Not sure whether to start with medicines, PRP or a hair transplant? See what each one does, who it suits and how they work best together.',
+    'img'           => '/assets/images/blog/medicines-prp-or-hair-transplant.webp',
+    'alt'           => 'Medicines, PRP and hair transplant compared as hair loss treatment options',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/hair-transplant-for-advanced-baldness',
     'category_slug' => 'hair-transplant',
     'title'         => 'Hair Transplant for Advanced Baldness (Norwood 6 and 7)',
