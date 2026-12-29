@@ -410,9 +410,10 @@
 
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> December 10, 2026</p>
       </div>
     </aside>
@@ -451,13 +452,13 @@
     },
     {
       "@type": "Person",
-      "@id": "https://indiahairtransplant.com/dr-kapil-dua#person",
-      "name": "Dr. Kapil Dua",
+      "@id": "https://indiahairtransplant.com/dr-aman-dua#person",
+      "name": "Dr. Aman Dua",
       "honorificPrefix": "Dr.",
-      "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
-      "description": "MBBS, MS",
-      "url": "https://indiahairtransplant.com/dr-kapil-dua",
-      "image": "https://indiahairtransplant.com/assets/images/dr-kapil-dua.webp",
+      "jobTitle": "Dermatologist and Hair Restoration Specialist",
+      "description": "MBBS, MD, Past President AHRS India",
+      "url": "https://indiahairtransplant.com/dr-aman-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-aman-dua.webp",
       "worksFor": {
         "@id": "https://indiahairtransplant.com/#organization"
       }
@@ -499,7 +500,7 @@
       "datePublished": "2026-07-28",
       "dateModified": "2026-12-10",
       "reviewedBy": {
-        "@id": "https://indiahairtransplant.com/dr-kapil-dua#person"
+        "@id": "https://indiahairtransplant.com/dr-aman-dua#person"
       },
       "lastReviewed": "2026-12-10"
     },
