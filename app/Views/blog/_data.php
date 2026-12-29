@@ -159,7 +159,21 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/is-hair-transplant-painful',
+    'meta_title'    => 'Is a Hair Transplant Painful? During and After Surgery',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Is a Hair Transplant Painful? What You Feel During and After Surgery',
+    'desc'          => 'Worried a hair transplant will hurt? See how local anaesthesia works, what you feel during surgery and how much discomfort to expect afterwards.',
+    'img'           => '/assets/images/blog/is-hair-transplant-painful.webp',
+    'alt'           => 'Surgeon marking the hairline before a hair transplant under local anaesthesia',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/medicines-prp-or-hair-transplant',
+    'meta_title'    => 'Medicines, PRP or Hair Transplant: What Comes First? | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Medicines, PRP or Hair Transplant: Which Should Come First?',
     'desc'          => 'Not sure whether to start with medicines, PRP or a hair transplant? See what each one does, who it suits and how they work best together.',
@@ -172,6 +186,7 @@ $iht_posts = [
 
   [
     'slug'          => '/blog/hair-transplant-for-advanced-baldness',
+    'meta_title'    => 'Hair Transplant for Norwood 6 and 7 Baldness | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Hair Transplant for Advanced Baldness (Norwood 6 and 7)',
     'desc'          => 'Yes, a hair transplant is often possible at Norwood 6 or 7. See how surgeons plan limited donor hair, how many sessions it takes and what to expect.',
@@ -184,6 +199,7 @@ $iht_posts = [
 
   [
     'slug'          => '/blog/hair-transplant-while-still-losing-hair',
+    'meta_title'    => 'Can You Get a Hair Transplant While Losing Hair? | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Can You Get a Hair Transplant While Still Losing Hair?',
     'desc'          => 'Yes, most people are still losing some hair when they have a transplant. Learn when it is safe, how native hair is protected and when to wait.',

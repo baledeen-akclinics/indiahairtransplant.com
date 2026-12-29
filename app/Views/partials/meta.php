@@ -527,7 +527,7 @@ switch ($url) {
             })('/' . $url);
             if ($ihtBlogPost !== null) {
                 $e = static fn ($s) => htmlspecialchars(html_entity_decode($s, ENT_QUOTES, 'UTF-8'), ENT_QUOTES, 'UTF-8');
-                $metaHtml  = '<title>' . $e($ihtBlogPost['title']) . '</title>';
+                $metaHtml  = '<title>' . $e($ihtBlogPost['meta_title'] ?? $ihtBlogPost['title']) . '</title>';
                 $metaHtml .= '<meta name="description" content="' . $e($ihtBlogPost['desc']) . '">';
                 $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com' . $e($ihtBlogPost['slug']) . '" />';
                 break;
