@@ -189,7 +189,7 @@
             <!-- Badges -->
             <div class="bs-meta-badges">
               <span class="bs-badge"><span class="dot"></span>Hair Transplant</span>
-              <span class="bs-badge"><span class="dot"></span>7 min read</span>
+              <span class="bs-badge"><span class="dot"></span>8 min read</span>
               <span class="bs-badge"><span class="dot"></span>Medically Reviewed</span>
             </div>
 

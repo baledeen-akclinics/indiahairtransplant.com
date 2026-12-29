@@ -205,7 +205,7 @@
             <!-- Badges -->
             <div class="bs-meta-badges">
               <span class="bs-badge"><span class="dot"></span>Recovery &amp; Aftercare</span>
-              <span class="bs-badge"><span class="dot"></span>10 min read</span>
+              <span class="bs-badge"><span class="dot"></span>13 min read</span>
               <span class="bs-badge"><span class="dot"></span>Medically Reviewed</span>
             </div>
 

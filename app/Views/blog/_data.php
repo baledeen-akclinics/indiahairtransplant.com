@@ -167,7 +167,7 @@ $iht_posts = [
     'alt'           => 'Top view of a man with Norwood 6 to 7 advanced baldness',
     'tag'           => 'Hair Transplant',
     'date'          => 'Dec 29, 2026',
-    'read_time'     => '7 min read',
+    'read_time'     => '8 min read',
   ],
 
   [
@@ -191,7 +191,7 @@ $iht_posts = [
     'alt'           => 'Young man thinking about the right age for a hair transplant',
     'tag'           => 'Hair Transplant',
     'date'          => 'Dec 29, 2026',
-    'read_time'     => '7 min read',
+    'read_time'     => '8 min read',
   ],
 
   [
@@ -203,7 +203,7 @@ $iht_posts = [
     'alt'           => 'Man reading a leaflet about hair transplant suitability',
     'tag'           => 'Hair Transplant',
     'date'          => 'Dec 28, 2026',
-    'read_time'     => '7 min read',
+    'read_time'     => '8 min read',
   ],
 
     [
@@ -239,7 +239,7 @@ $iht_posts = [
     'alt'           => 'Man at gym touching scalp after hair transplant recovery',
     'tag'           => 'Recovery &amp; Aftercare',
     'date'          => 'Jun 20, 2026',
-    'read_time'     => '9 min read',
+    'read_time'     => '14 min read',
   ],
   
     [
@@ -251,7 +251,7 @@ $iht_posts = [
     'alt'           => 'Scalp showing temporary hair shedding after hair transplant surgery',
     'tag'           => 'Recovery &amp; Aftercare',
     'date'          => 'Jun 17, 2026',
-    'read_time'     => '10 min read',
+    'read_time'     => '13 min read',
   ],
 
 ]; // end $iht_posts
