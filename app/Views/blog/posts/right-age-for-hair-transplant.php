@@ -207,7 +207,7 @@
               <p>There is no single right age for a hair transplant. What matters is whether your hair loss pattern is clear enough to plan around. For most men that means waiting until the mid-twenties or later, and surgery is rarely advised before 21. Being older is not a barrier if your health is good and your donor hair is strong.</p>
             </div>
 
-            <p>The best age for a hair transplant is not a number on a form. It depends on how stable your hair loss is, the quality of your donor area and what you expect the result to look like. Age matters because it changes how much of your future hair loss can be predicted. If you are still working out whether surgery suits you at all, start with our guide on <a href="<?= base_url('blog/am-i-a-good-candidate-for-a-hair-transplant') ?>">whether you are a good candidate for a hair transplant</a>.</p>
+            <p>The best age for a hair transplant is not a number on a form. It depends on how stable your hair loss is, the quality of your donor area and what you expect the result to look like. Age matters because it changes how much of your future hair loss can be predicted. Age is also only one part of deciding <a href="<?= base_url('blog/am-i-a-good-candidate-for-a-hair-transplant') ?>">whether you are a good candidate for a hair transplant</a>, alongside donor hair, health and expectations.</p>
 
             <section id="why-age" data-toc>
               <h2>Why does age matter so much in hair transplant planning?</h2>
@@ -265,7 +265,7 @@
                 <li><strong>The pattern is not clear yet.</strong> A surgeon cannot plan around hair loss that has not happened.</li>
                 <li><strong>The hairline has to suit you for life.</strong> A low, flat hairline placed at 22 can look out of place once the hair behind it thins. An age-appropriate hairline looks natural now and still looks natural at 55.</li>
                 <li><strong>Expectations are often set by the past.</strong> Many young men with a receding hairline in their 20s want their teenage hairline back, which is rarely a sensible long-term plan.</li>
-                <li><strong>Medicines can change the picture.</strong> Minoxidil and finasteride can slow hair loss and improve density in thinning follicles, which may also make a later transplant more effective. Our page on <a href="<?= base_url('minoxidil-for-hair-loss') ?>">minoxidil for hair loss</a> explains how it is used.</li>
+                <li><strong>Medicines can change the picture.</strong> <a href="<?= base_url('minoxidil-for-hair-loss') ?>">Minoxidil for hair loss</a>, along with finasteride, can slow thinning and improve density in thinning follicles, which may also make a later transplant more effective.</li>
               </ul>
               <p>Waiting can feel frustrating when hair loss is affecting your confidence, but a hair transplant for young men works best when it is planned around the whole future of their hair, not just the next few years.</p>
             </section>
@@ -286,7 +286,7 @@
                 <li>Avoid expensive "miracle cures" sold online</li>
                 <li>Book a review after about a year, so a surgeon can compare your photos and examination</li>
               </ul>
-              <p>You can also track which stage you are at with our <a href="<?= base_url('hair-loss-assessment') ?>">Norwood scale guide</a>.</p>
+              <p>Noting your stage on the <a href="<?= base_url('hair-loss-assessment') ?>">Norwood scale</a> each time you take photos makes that review even more useful.</p>
             </section>
 
             <section id="evaluation" data-toc>
@@ -300,7 +300,7 @@
                 <li>Your general health and any medicines you take</li>
                 <li>What you expect the result to look like</li>
               </ul>
-              <p>For younger patients, medicines are usually the first course of action. The surgeon will recommend starting treatment and then review your progress over the following months before deciding on surgery. When surgery is the right step, the plan uses grafts responsibly, keeps donor hair in reserve and places an age-appropriate hairline that will still suit you as you get older. Our <a href="<?= base_url('male-hair-transplant') ?>">male hair transplant</a> page explains this planning approach in more detail.</p>
+              <p>For younger patients, medicines are usually the first course of action. The surgeon will recommend starting treatment and then review your progress over the following months before deciding on surgery. When surgery is the right step, the plan uses grafts responsibly, keeps donor hair in reserve and places an age-appropriate hairline that will still suit you as you get older, the same principle behind every <a href="<?= base_url('male-hair-transplant') ?>">male hair transplant</a> at IHT Clinic.</p>
             </section>
 
             <section id="faqs" data-toc>
