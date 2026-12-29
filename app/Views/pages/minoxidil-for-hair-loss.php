@@ -510,17 +510,14 @@
 </section>
 
 <section>
-
-  <aside class="faq-author faq-author--ak">
-    <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua - Hair Transplant Surgeon">
-
-    <div class="fa-meta">
-      <p class="fa-row"><strong>Medically Reviewed by:</strong> Dr. Kapil Dua</p>
-      <p class="fa-row">MBBS, MS (General Surgery) – Chairman &amp; Chief Hair Transplant Surgeon, IHT</p>
-      <p class="fa-row"><strong>Last Updated:</strong> February 21, 2026</p>
-    </div>
-  </aside>
-
+    <aside class="faq-author faq-author--ak">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
+      <div class="fa-meta">
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
+        <p class="fa-row"><strong>Updated on:</strong> February 21, 2026</p>
+      </div>
+    </aside>
 </section>
 
 </div>
@@ -558,6 +555,19 @@
       "inLanguage": "en-IN"
     },
     {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-aman-dua#person",
+      "name": "Dr. Aman Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Dermatologist and Hair Restoration Specialist",
+      "description": "MBBS, MD, Past President AHRS India",
+      "url": "https://indiahairtransplant.com/dr-aman-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-aman-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
+    {
       "@type": "MedicalWebPage",
       "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#webpage",
       "url": "https://indiahairtransplant.com/minoxidil-for-hair-loss",
@@ -577,8 +587,12 @@
         "@type": "Drug",
         "name": "Minoxidil"
       },
-      "datePublished": "2026-07-28",
-      "dateModified": "2026-12-11"
+      "datePublished": "2026-02-21",
+      "dateModified": "2026-02-21",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-aman-dua#person"
+      },
+      "lastReviewed": "2026-02-21"
     },
     {
       "@type": "Article",
@@ -594,8 +608,8 @@
       "image": {
         "@id": "https://indiahairtransplant.com/minoxidil-for-hair-loss#primaryimage"
       },
-      "datePublished": "2026-07-28",
-      "dateModified": "2026-12-11",
+      "datePublished": "2026-02-21",
+      "dateModified": "2026-02-21",
       "inLanguage": "en-IN",
       "author": {
         "@type": "Organization",

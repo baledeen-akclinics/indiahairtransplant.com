@@ -348,7 +348,7 @@
             <section id="cost" data-toc>
               <h2>Hair Transplant Cost in Delhi: What the Price Range Reflects</h2>
               <p>
-                Hair transplant procedures in Delhi are priced across a wide range, from approximately INR 60,000 to 4,50,000 or more for a complete procedure. This gap does not primarily reflect location or clinic size. It reflects differences in surgeon qualification, extent of surgeon involvement, graft care standards, and what the quoted figure actually includes.
+                Hair transplant procedures in Delhi are priced across a wide range, from approximately INR 50,000 to 4,50,000 or more for a complete procedure. This gap does not primarily reflect location or clinic size. It reflects differences in surgeon qualification, extent of surgeon involvement, graft care standards, and what the quoted figure actually includes.
               </p>
 
               <div class="bs-info-grid">

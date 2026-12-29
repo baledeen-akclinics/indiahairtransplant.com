@@ -89,7 +89,7 @@
       "name": "What is the cost of a hair transplant in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 60,000 to Rs 2,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your case."
+        "text": "Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 50,000 to Rs 4,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your case."
       }
     }
   ]
@@ -456,7 +456,7 @@
                     <i class="bs-faq-ico" aria-hidden="true"></i>
                   </button>
                   <div class="bs-faq-a" hidden itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-                    <p itemprop="text">Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 60,000 to Rs 2,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your specific case.</p>
+                    <p itemprop="text">Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 50,000 to Rs 4,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your specific case.</p>
                   </div>
                 </article>
 

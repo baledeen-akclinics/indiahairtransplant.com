@@ -401,6 +401,18 @@
     </div>
   </div>
 </section>
+
+<section>
+    <aside class="faq-author faq-author--ak">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
+      <div class="fa-meta">
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 29, 2026</p>
+      </div>
+    </aside>
+</section>
+
 </div>
 
 
@@ -434,6 +446,19 @@
       "inLanguage": "en-IN"
     },
     {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-aman-dua#person",
+      "name": "Dr. Aman Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Dermatologist and Hair Restoration Specialist",
+      "description": "MBBS, MD, Past President AHRS India",
+      "url": "https://indiahairtransplant.com/dr-aman-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-aman-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
+    {
       "@type": "MedicalWebPage",
       "@id": "https://indiahairtransplant.com/alopecia-areata#webpage",
       "url": "https://indiahairtransplant.com/alopecia-areata",
@@ -454,7 +479,11 @@
         "name": "Alopecia areata"
       },
       "datePublished": "2026-07-28",
-      "dateModified": "2026-12-29"
+      "dateModified": "2026-12-29",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-aman-dua#person"
+      },
+      "lastReviewed": "2026-12-29"
     },
     {
       "@type": "Article",

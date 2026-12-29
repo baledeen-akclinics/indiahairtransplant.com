@@ -371,7 +371,7 @@ Every case begins with a detailed assessment of hair loss severity, donor area s
       <div class="cs-content">
 
         <p class="cs-text">
-         On average, the hair transplant cost in India ranges from Rs. 60,000 to Rs. 4,50,000 and largely depends on multiple medical factors assessed during a detailed clinical evaluation. These include the extent of hair loss, graft requirement, donor area strength, scalp condition, technique selected, and long-term hair loss planning.
+         On average, the hair transplant cost in India ranges from Rs. 50,000 to Rs. 4,50,000 and largely depends on multiple medical factors assessed during a detailed clinical evaluation. These include the extent of hair loss, graft requirement, donor area strength, scalp condition, technique selected, and long-term hair loss planning.
         </p>
 
         <p class="cs-text">
