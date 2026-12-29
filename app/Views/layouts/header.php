@@ -278,7 +278,7 @@
         <a class="mitem" href="#"><span class="label">Hairline Reconstruction</span></a>
         <a class="mitem" href="#"><span class="label">Failed Hair Transplant Correction</span></a>
         <a class="mitem" href="#"><span class="label">Afro Hair Transplant</span></a>
-        <a class="mitem" href="#"><span class="label">Body Hair Transplant</span></a>
+        <a class="mitem" href="<?= base_url('body-hair-transplant') ?>"><span class="label">Body Hair Transplant</span></a>
       </div>
 
       <!-- HT Cost & Planning -->
@@ -312,6 +312,7 @@
         <button class="expander" type="button" aria-label="Expand Hair Loss" aria-expanded="false">▾</button>
       </div>
       <div class="msub">
+        <a class="mitem" href="<?= base_url('hair-loss') ?>"><span class="label">Overview</span></a>
         <div class="mitem mhas-sub">
           <span class="label">Hair &amp; Scalp Conditions</span>
           <button class="expander" type="button" aria-label="Expand Hair &amp; Scalp Conditions" aria-expanded="false">▾</button>
@@ -432,7 +433,7 @@
         </div>
       </div>
 
-      <a class="mitem" href="#"><span class="label">Blog</span></a>
+      <a class="mitem" href="<?= base_url('blog/') ?>"><span class="label">Blog</span></a>
       <a class="mitem" href="<?= base_url('contact-us') ?>"><span class="label">Contact Us</span></a>
     </nav>
   </aside>
