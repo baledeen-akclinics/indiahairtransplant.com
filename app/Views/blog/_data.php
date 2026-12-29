@@ -158,6 +158,66 @@ $iht_categories = [
 
 $iht_posts = [
 
+  [
+    'slug'          => '/blog/medicines-prp-or-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Medicines, PRP or Hair Transplant: Which Should Come First?',
+    'desc'          => 'Not sure whether to start with medicines, PRP or a hair transplant? See what each one does, who it suits and how they work best together.',
+    'img'           => '/assets/images/blog/medicines-prp-or-hair-transplant.webp',
+    'alt'           => 'Medicines, PRP and hair transplant compared as hair loss treatment options',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
+    'slug'          => '/blog/hair-transplant-for-advanced-baldness',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Hair Transplant for Advanced Baldness (Norwood 6 and 7)',
+    'desc'          => 'Yes, a hair transplant is often possible at Norwood 6 or 7. See how surgeons plan limited donor hair, how many sessions it takes and what to expect.',
+    'img'           => '/assets/images/blog/hair-transplant-for-advanced-baldness.webp',
+    'alt'           => 'Top view of a man with Norwood 6 to 7 advanced baldness',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '8 min read',
+  ],
+
+  [
+    'slug'          => '/blog/hair-transplant-while-still-losing-hair',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Can You Get a Hair Transplant While Still Losing Hair?',
+    'desc'          => 'Yes, most people are still losing some hair when they have a transplant. Learn when it is safe, how native hair is protected and when to wait.',
+    'img'           => '/assets/images/blog/hair-transplant-while-still-losing-hair.webp',
+    'alt'           => 'Man checking his thinning hair in a mirror while planning a hair transplant',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
+    'slug'          => '/blog/right-age-for-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'What Is the Right Age for a Hair Transplant?',
+    'desc'          => 'There is no single right age. See how age changes hair transplant planning, from your early 20s to your 60s, and why young men are asked to wait.',
+    'img'           => '/assets/images/blog/right-age-for-hair-transplant.webp',
+    'alt'           => 'Young man thinking about the right age for a hair transplant',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '8 min read',
+  ],
+
+  [
+    'slug'          => '/blog/am-i-a-good-candidate-for-a-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Am I a Good Candidate for a Hair Transplant?',
+    'desc'          => 'Your donor hair, the cause and stability of your hair loss, your health and your expectations decide suitability. Here is what surgeons check.',
+    'img'           => '/assets/images/blog/am-i-a-good-candidate-for-a-hair-transplant.webp',
+    'alt'           => 'Man reading a leaflet about hair transplant suitability',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 28, 2026',
+    'read_time'     => '8 min read',
+  ],
+
     [
     'slug'          => '/blog/kapil-sharma-hair-transplant',
     'category_slug' => 'results-and-case-studies',
@@ -191,7 +251,7 @@ $iht_posts = [
     'alt'           => 'Man at gym touching scalp after hair transplant recovery',
     'tag'           => 'Recovery &amp; Aftercare',
     'date'          => 'Jun 20, 2026',
-    'read_time'     => '9 min read',
+    'read_time'     => '14 min read',
   ],
   
     [
@@ -203,7 +263,7 @@ $iht_posts = [
     'alt'           => 'Scalp showing temporary hair shedding after hair transplant surgery',
     'tag'           => 'Recovery &amp; Aftercare',
     'date'          => 'Jun 17, 2026',
-    'read_time'     => '10 min read',
+    'read_time'     => '13 min read',
   ],
 
 ]; // end $iht_posts
