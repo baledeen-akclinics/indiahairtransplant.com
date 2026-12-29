@@ -336,10 +336,10 @@
 
         <figure class="doc-slide">
           <div class="doc-card">
-            <img loading="lazy" src="<?= base_url('assets/images/dr-sohail.webp') ?>" alt="Dr. Suhail Ahmed">
+            <img loading="lazy" src="<?= base_url('assets/images/dr-gagandeep-singh.webp') ?>" alt="Dr. Gagandeep Singh, Hair Transplant Surgeon, IHT">
             <figcaption class="doc-meta">
-              <span class="doc-name" data-qual="MBBS, MD Dermatalogy, Consultant Dermatologist & Hair Transplant Surgeon">
-                Dr. Suhail Ahmed
+              <span class="doc-name" data-qual="Hair Transplant Surgeon, Member, IADVL">
+                Dr. Gagandeep Singh
               </span>
             </figcaption>
           </div>
