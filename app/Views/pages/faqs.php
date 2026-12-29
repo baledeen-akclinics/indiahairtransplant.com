@@ -198,7 +198,7 @@
           </tr>
           <tr>
             <td style="padding:8px;">Grade 7</td>
-            <td style="padding:8px;">4,500+ (Giga sessions)</td>
+            <td style="padding:8px;">4,500–6,000 (2+ sessions)</td>
           </tr>
         </tbody>
       </table>
