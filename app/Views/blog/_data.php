@@ -159,6 +159,18 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/right-age-for-hair-transplant',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'What Is the Right Age for a Hair Transplant?',
+    'desc'          => 'There is no single right age. See how age changes hair transplant planning, from your early 20s to your 60s, and why young men are asked to wait.',
+    'img'           => '/assets/images/blog/right-age-for-hair-transplant.webp',
+    'alt'           => 'Young man thinking about the right age for a hair transplant',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/am-i-a-good-candidate-for-a-hair-transplant',
     'category_slug' => 'hair-transplant',
     'title'         => 'Am I a Good Candidate for a Hair Transplant?',
