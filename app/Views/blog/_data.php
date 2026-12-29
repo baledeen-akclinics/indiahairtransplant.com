@@ -159,6 +159,18 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/hair-transplant-for-advanced-baldness',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Hair Transplant for Advanced Baldness (Norwood 6 and 7)',
+    'desc'          => 'Yes, a hair transplant is often possible at Norwood 6 or 7. See how surgeons plan limited donor hair, how many sessions it takes and what to expect.',
+    'img'           => '/assets/images/blog/hair-transplant-for-advanced-baldness.webp',
+    'alt'           => 'Top view of a man with Norwood 6 to 7 advanced baldness',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/hair-transplant-while-still-losing-hair',
     'category_slug' => 'hair-transplant',
     'title'         => 'Can You Get a Hair Transplant While Still Losing Hair?',
