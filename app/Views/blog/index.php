@@ -7,7 +7,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=3') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>

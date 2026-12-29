@@ -13,7 +13,7 @@ $total = count(iht_posts_by_category($slug, $iht_posts));
 <!-- Empty category: keep out of the index until it has posts (avoids thin pages competing with service pages) -->
 <meta name="robots" content="noindex, follow">
 <?php endif; ?>
-<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=2') ?>">
+<link rel="stylesheet" href="<?= base_url('assets/blog-journal.css?v=3') ?>">
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>

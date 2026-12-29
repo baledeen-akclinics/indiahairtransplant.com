@@ -312,11 +312,11 @@ function iht_render_card(array $p, string $extra_class = '', string $cat_label =
   return '
       <article class="jr-card' . $class . '" data-title="' . $dt . '">
         <a class="jr-thumb" href="' . $href . '" tabindex="-1" aria-hidden="true">
-          <img loading="lazy" width="640" height="400" src="' . $img . '" alt="' . $alt . '">
-          <span class="jr-badge">' . $badge . '</span>
+          <img loading="lazy" width="640" height="360" src="' . $img . '" alt="' . $alt . '">
         </a>
         <div class="jr-body">
           <p class="jr-meta">
+            <span class="jr-cat">' . $badge . '</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z"/></svg><time datetime="' . $iso . '">' . $p['date'] . '</time></span>
             <span class="jr-dot" aria-hidden="true">&bull;</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm1-13h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg>' . $p['read_time'] . '</span>
