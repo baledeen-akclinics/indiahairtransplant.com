@@ -26,20 +26,16 @@
     "height": 900
   },
   "author": {
-    "@type": "Person",
-    "name": "Dr. Kapil Dua",
-    "url": "https://indiahairtransplant.com/dr-kapil-dua",
-    "jobTitle": "Chief Hair Transplant Surgeon",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "IHT Clinic",
-      "url": "https://indiahairtransplant.com"
-    }
+    "@type": "Organization",
+    "name": "IHT Medical Team",
+    "url": "https://indiahairtransplant.com"
   },
   "reviewedBy": {
     "@type": "Person",
-    "name": "Dr. Aman Dua",
-    "url": "https://indiahairtransplant.com/dr-aman-dua"
+    "name": "Dr. Kapil Dua",
+    "url": "https://indiahairtransplant.com/dr-kapil-dua",
+    "jobTitle": "Chief Hair Transplant Surgeon, IHT",
+    "description": "MBBS, MS, Past President ISHRS, ABHRS"
   },
   "publisher": {
     "@type": "Organization",
@@ -163,13 +159,13 @@
             <div class="bs-author-lines" aria-label="Authorship">
               <div class="row">
                 <span class="label">Written by:</span>
-                <span itemprop="author" itemscope itemtype="https://schema.org/Person">
-                  <a href="<?= base_url('dr-kapil-dua') ?>" itemprop="url"><span itemprop="name">Dr. Kapil Dua</span></a> (MBBS, MS, Past President ISHRS, ABHRS) - Chief Hair Transplant Surgeon, IHT
+                <span itemprop="author" itemscope itemtype="https://schema.org/Organization">
+                  <span itemprop="name">IHT Medical Team</span>
                 </span>
               </div>
               <div class="row">
                 <span class="label">Medically reviewed by:</span>
-                <span><a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a> (MBBS, MD) &amp; IHT Medical Team</span>
+                <span><a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a> (MBBS, MS, Past President ISHRS, ABHRS) - Chief Hair Transplant Surgeon, IHT</span>
               </div>
               <div class="row">
                 <span class="label">Published</span>
