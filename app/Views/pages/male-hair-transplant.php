@@ -431,7 +431,7 @@
         </p>
 
         <p class="cs-text">
-          In general, the average cost of male hair transplant procedures in India may range from Rs. 60,000 to Rs. 4,50,000, depending on the number of grafts required, the technique used, and overall case complexity.
+          In general, the average cost of male hair transplant procedures in India may range from Rs. 50,000 to Rs. 4,50,000, depending on the number of grafts required, the technique used, and overall case complexity.
         </p>
 
         <p class="cs-text">
@@ -529,7 +529,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Schedule a personalised consultation with our hair transplant specialists to understand your suitability, treatment plan, and expected outcomes.
+          Schedule a personalised consultation with our hair transplant specialists to understand your suitability, treatment plan, and expected outcomes.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -597,7 +597,7 @@
       <i class="faq-ico" aria-hidden="true"></i>
     </button>
     <div class="faq-a" hidden="">
-      The hair transplant cost for men in India varies based on factors such as the number of grafts required, technique used, and overall surgical planning. On average, the cost may range from Rs. 60,000 to Rs. 4,50,000, depending on individual clinical requirements.
+      The hair transplant cost for men in India varies based on factors such as the number of grafts required, technique used, and overall surgical planning. On average, the cost may range from Rs. 50,000 to Rs. 4,50,000, depending on individual clinical requirements.
     </div>
   </article>
 
@@ -631,7 +631,7 @@
       "@type": "Organization",
       "name": "IHT India Hair Transplant",
       "url": "https://indiahairtransplant.com/",
-      "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
+      "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
       "telephone": "+91-9780983427"
     },
     {
@@ -716,7 +716,7 @@
           "name": "How much does a hair transplant cost for men in India?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The hair transplant cost for men in India varies based on factors such as the number of grafts required, technique used, and overall surgical planning. On average, the cost may range from Rs. 60,000 to Rs. 4,50,000, depending on individual clinical requirements."
+            "text": "The hair transplant cost for men in India varies based on factors such as the number of grafts required, technique used, and overall surgical planning. On average, the cost may range from Rs. 50,000 to Rs. 4,50,000, depending on individual clinical requirements."
           }
         }
       ]

@@ -14,7 +14,7 @@
   "headline": "Kapil Sharma Hair Transplant: His Hairline Journey and What It Tells Us",
   "description": "From thinning frontal hairline to noticeably fuller hair &mdash; Kapil Sharma's transformation has sparked curiosity for years. We examine what his hairline journey reveals about hair restoration options available in India.",
   "datePublished": "2026-07-10",
-  "dateModified": "2026-07-10",
+  "dateModified": "2026-12-29",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://indiahairtransplant.com/blog/kapil-sharma-hair-transplant"
@@ -89,7 +89,7 @@
       "name": "What is the cost of a hair transplant in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 60,000 to Rs 2,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your case."
+        "text": "Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 50,000 to Rs 4,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your case."
       }
     }
   ]
@@ -168,7 +168,7 @@
                 <time itemprop="datePublished" datetime="2026-07-10">Jul 10, 2026</time>
                 &nbsp;&bull;&nbsp;
                 <span class="label">Updated</span>
-                <time itemprop="dateModified" datetime="2026-07-10">Jul 10, 2026</time>
+                <time itemprop="dateModified" datetime="2026-12-29">Dec 29, 2026</time>
               </div>
             </div>
 
@@ -456,7 +456,7 @@
                     <i class="bs-faq-ico" aria-hidden="true"></i>
                   </button>
                   <div class="bs-faq-a" hidden itemprop="acceptedAnswer" itemscope itemtype="https://schema.org/Answer">
-                    <p itemprop="text">Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 60,000 to Rs 2,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your specific case.</p>
+                    <p itemprop="text">Hair transplant cost in India depends on graft requirement, technique used, surgeon experience, and clinic standards. The total cost may range from approximately Rs 50,000 to Rs 4,50,000 or more depending on the extent of hair loss and the procedure planned. An accurate estimate requires a proper consultation to determine the exact graft count needed for your specific case.</p>
                   </div>
                 </article>
 

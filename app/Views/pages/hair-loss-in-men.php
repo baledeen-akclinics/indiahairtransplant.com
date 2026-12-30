@@ -295,7 +295,7 @@ Hair loss in men can develop due to several underlying factors. While genetic pr
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/genetic-hair-loss.png') ?>" alt="Genetic hair loss cause">
+          <img loading="lazy" src="<?= base_url('assets/images/scalp-folliculitis-hair-loss.webp') ?>" alt="Doctor examining inherited crown thinning on a man's scalp">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Genetic Predisposition</span>
           </figcaption>
@@ -309,7 +309,7 @@ The most common cause of hair loss in men. Inherited sensitivity of hair follicl
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/hormonal-hair-loss.png') ?>" alt="Hormonal hair loss factors">
+          <img loading="lazy" src="<?= base_url('assets/images/androgenetic-alopecia-early-signs.png') ?>" alt="Doctor examining hormone-related hair thinning on a man's scalp">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Hormonal Factors</span>
           </figcaption>
@@ -323,7 +323,7 @@ Hormonal influences, particularly sensitivity to DHT, can shorten the hair growt
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/stress-lifestyle-hair-loss.png') ?>" alt="Stress and lifestyle hair loss">
+          <img loading="lazy" src="<?= base_url('assets/images/permanent-solution-for-baldness.png') ?>" alt="Man checking his thinning hair in the mirror, stress and lifestyle hair loss">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Stress & Lifestyle</span>
           </figcaption>
@@ -337,7 +337,7 @@ Chronic stress, poor sleep, smoking, and unhealthy lifestyle habits can disrupt 
 
       <article class="benefit-card">
         <figure class="benefit-media">
-          <img loading="lazy" src="<?= base_url('assets/images/nutritional-deficiency-hair-loss.png') ?>" alt="Nutritional deficiency hair loss">
+          <img loading="lazy" src="<?= base_url('assets/images/diet.png') ?>" alt="Man choosing a healthy meal over junk food, nutrition and hair loss">
           <figcaption class="benefit-ribbon">
             <span class="ribbon-title">Nutritional Deficiencies</span>
           </figcaption>
@@ -424,7 +424,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('minoxidil-for-hair-loss') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.png') ?>" alt="Hair loss medication treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/hair-loss-medication.svg') ?>" alt="Hair loss medication treatment">
           </span>
           <figcaption class="svc-title">
             Hair Loss<br>Medication
@@ -438,7 +438,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('low-level-laser-therapy') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.png') ?>" alt="LLLT hair therapy">
+            <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-therapy.svg') ?>" alt="LLLT hair therapy">
           </span>
           <figcaption class="svc-title">
             LLLT Hair<br>Therapy
@@ -452,7 +452,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('prp-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.png') ?>" alt="PRP hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/prp-hair-treatment.svg') ?>" alt="PRP hair treatment">
           </span>
           <figcaption class="svc-title">
             PRP Hair<br>Treatment
@@ -466,7 +466,7 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
       <a href="<?= base_url('gfc-hair-treatment') ?>" class="svc-link">
         <div class="svc-card">
           <span class="svc-ico">
-            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.png') ?>" alt="GFC hair treatment">
+            <img loading="lazy" src="<?= base_url('assets/images/gfc-hair-treatment.svg') ?>" alt="GFC hair treatment">
           </span>
           <figcaption class="svc-title">
             GFC Hair<br>Treatment
@@ -598,10 +598,10 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
 
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> March 14, 2026</p>
       </div>
     </aside>
@@ -611,5 +611,191 @@ Lack of essential nutrients such as protein, iron, and vitamins can weaken hair 
 </div>
 
 <!-- Footer File Include -->
+
+
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-aman-dua#person",
+      "name": "Dr. Aman Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Dermatologist and Hair Restoration Specialist",
+      "description": "MBBS, MD, Past President AHRS India",
+      "url": "https://indiahairtransplant.com/dr-aman-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-aman-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage",
+      "url": "https://indiahairtransplant.com/hair-loss-in-men",
+      "name": "Hair Loss in Men: Causes, Male Pattern Baldness & Treatment Options",
+      "description": "Causes of hair loss in men, including male pattern baldness, early signs to watch for, and treatments such as medication, PRP and hair transplant.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Male pattern hair loss"
+      },
+      "datePublished": "2026-03-14",
+      "dateModified": "2026-03-14",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-aman-dua#person"
+      },
+      "lastReviewed": "2026-03-14"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage"
+      },
+      "headline": "Hair Loss in Men: Causes, Male Pattern Baldness & Treatment Options",
+      "description": "Causes of hair loss in men, including male pattern baldness, early signs to watch for, and treatments such as medication, PRP and hair transplant.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#primaryimage"
+      },
+      "datePublished": "2026-03-14",
+      "dateModified": "2026-03-14",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Male pattern hair loss"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/hair-loss-symptoms-men.png",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss in Men",
+          "item": "https://indiahairtransplant.com/hair-loss-in-men"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/hair-loss-in-men#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/hair-loss-in-men#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When is a hair transplant recommended by doctors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hair transplant is generally recommended when hair loss has progressed to a stage where medical treatments alone are not enough to restore visible density. Doctors usually advise it after assessing the pattern of hair loss, donor area strength, and long-term hair restoration goals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does frequent shampooing increase hair fall?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Shampooing does not cause hair loss. It only removes hair that has already completed its growth cycle. Using the right shampoo and maintaining good scalp hygiene can help support scalp health."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can hair loss affect beard or body hair?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Male pattern baldness mainly affects the scalp. Beard and body hair are usually not affected in the same way, as they respond differently to hormonal changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is thinning hair the same as baldness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. Thinning refers to reduced hair density, which may be stabilised or improved depending on the cause. Baldness usually indicates more advanced loss with significantly reduced follicular activity in that area."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can wearing helmets, caps, or turbans cause hair loss?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Headwear does not cause genetic hair loss. However, poor hygiene, sweat build-up, or prolonged tight traction may contribute to scalp irritation or hair breakage in some cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the best hair loss treatment for males?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The best hair loss treatment depends on the cause, stage, and pattern of hair loss. In the early stages, doctors may recommend medications, LLLT, exosome therapy, PRP, or GFC to help control hair fall and support regrowth. For advanced or stable baldness, a hair transplant may be advised as part of a personalised treatment plan."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

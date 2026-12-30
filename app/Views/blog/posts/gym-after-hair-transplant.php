@@ -478,9 +478,9 @@
                   </p>
                 </div>
                 <img loading="lazy"
-                  src="<?= base_url('assets/images/blog/hair-transplant-aftercare-iht.webp') ?>"
+                  src="<?= base_url('assets/images/safety-and-recovery-at-iht.png') ?>"
                   alt="Post hair transplant scalp care at IHT India clinic"
-                  class="bs-content-img" width="420" height="300" loading="lazy" />
+                  class="bs-content-img" width="533" height="610" loading="lazy" />
               </div>
 
               <h3>Practical strategies for Indian patients</h3>

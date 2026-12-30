@@ -34,7 +34,7 @@ echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
     $raw  = ltrim($post['slug'], '/');
     $path = (strpos($raw, 'blog/') === 0) ? $raw : 'blog/' . $raw;
     $loc  = $base . '/' . $path;
-    $mod  = iht_to_w3c($post['date']);
+    $mod  = iht_to_w3c($post['modified'] ?? $post['date']);
   ?>
   <url>
     <loc><?= htmlspecialchars($loc) ?></loc>

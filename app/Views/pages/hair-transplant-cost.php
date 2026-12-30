@@ -44,7 +44,7 @@
         
          <p class="cs-text"> For patients planning to undergo a hair transplant in India, one of the first questions is how much the procedure costs. Many want to understand how pricing is calculated, what the treatment cost includes, and why hair transplant prices can vary across clinics. </p>
          <p class="cs-text"> In India, hair transplant cost depends on several factors such as the extent of hair loss, the number of grafts required, the technique used, and the level of medical expertise involved in planning and performing the procedure. </p>
-         <p class="cs-text"> The average cost of a <strong>hair transplant in India generally ranges from Rs. 60,000 to Rs. 4,50,000 or more</strong>, depending on case complexity and treatment approach. Compared to many Western countries, where hair transplant procedures are significantly more expensive due to higher healthcare and operational costs, India offers access to modern techniques and experienced medical care at a comparatively lower cost. </p>
+         <p class="cs-text"> The average cost of a <strong>hair transplant in India generally ranges from Rs. 50,000 to Rs. 4,50,000 or more</strong>, depending on case complexity and treatment approach. Compared to many Western countries, where hair transplant procedures are significantly more expensive due to higher healthcare and operational costs, India offers access to modern techniques and experienced medical care at a comparatively lower cost. </p>
          <p class="cs-text"> At India Hair Transplant (IHT), <a href="<?= base_url('hair-transplant') ?>">hair transplant procedures</a> are managed by experienced surgeons, with costs planned to balance medical quality and affordability. Each treatment is carefully planned based on individual hair loss patterns and graft requirements, using advanced techniques to deliver natural-looking results, making hair transplant in India accessible at an affordable cost without compromising safety or outcomes. </p>
 
 
@@ -169,7 +169,7 @@
     <tbody>
       <tr>
         <td><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a></td>
-        <td>Rs. 80,000</td>
+        <td>Rs. 50,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
       <tr>
@@ -179,7 +179,7 @@
       </tr>
       <tr>
         <td><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a></td>
-        <td>Rs. 80,000</td>
+        <td>Rs. 50,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
       <tr>
@@ -189,7 +189,7 @@
       </tr>
       <tr>
         <td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></td>
-        <td>Rs. 60,000</td>
+        <td>Rs. 50,000</td>
         <td>Rs. 3,00,000+</td>
       </tr>
     </tbody>
@@ -364,7 +364,7 @@
             <tbody>
               <tr>
                 <td>India</td>
-                <td>Rs. 60,000</td>
+                <td>Rs. 50,000</td>
                 <td>Rs. 4,50,000</td>
               </tr>
               <tr>

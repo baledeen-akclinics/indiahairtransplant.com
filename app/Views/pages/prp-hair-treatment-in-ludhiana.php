@@ -423,10 +423,10 @@
 
   <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua, medical reviewer">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Authored by:</strong> IHT Medical Team</p>
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> November 28, 2026</p>
       </div>
     </aside>
@@ -456,7 +456,8 @@
       },
       "reviewedBy": {
         "@type": "Person",
-        "name": "Dr. Kapil Dua"
+        "name": "Dr. Aman Dua",
+        "url": "https://indiahairtransplant.com/dr-aman-dua"
       },
       "lastReviewed": "2026-11-28"
     },

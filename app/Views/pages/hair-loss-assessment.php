@@ -464,7 +464,7 @@
           <span class="nw-card-stage nw-s7">Stage 7</span>
           <h3 class="nw-card-title">Extensive Baldness</h3>
           <p class="nw-card-desc">Only a horseshoe fringe of hair remains along the sides and back. This is the most advanced form of male pattern baldness. Multi-session planning often required.</p>
-          <span class="nw-card-grafts">Grafts: 5,000 &ndash; 7,000+</span>
+          <span class="nw-card-grafts">Grafts: 4,500 &ndash; 6,000</span>
         </div>
 
         <div class="nw-card" style="border-color:#fcd34d;background:#fffbf0">
@@ -573,7 +573,7 @@
             <tr><td>Stage 4</td><td>2,000 &ndash; 3,000 grafts</td><td>1 Session</td><td>Rs. 80,000 &ndash; Rs. 2,20,000</td></tr>
             <tr><td>Stage 5</td><td>2,800 &ndash; 3,500 grafts</td><td>1&ndash;2 Sessions</td><td>Rs. 1,10,000 &ndash; Rs. 2,80,000</td></tr>
             <tr><td>Stage 6</td><td>3,500 &ndash; 5,000 grafts</td><td>2 Sessions</td><td>Rs. 1,30,000 &ndash; Rs. 4,00,000</td></tr>
-            <tr><td>Stage 7</td><td>5,000 &ndash; 7,000+ grafts</td><td>2+ Sessions</td><td>Rs. 1,70,000 &ndash; Rs. 4,50,000+</td></tr>
+            <tr><td>Stage 7</td><td>4,500 &ndash; 6,000 grafts</td><td>2+ Sessions</td><td>Rs. 1,70,000 &ndash; Rs. 4,50,000+</td></tr>
           </tbody>
         </table>
       </div>
@@ -842,7 +842,7 @@
       desc:'Your answers suggest the most advanced stage of male pattern baldness, with only a horseshoe fringe of hair remaining. Surgical restoration is possible but requires careful planning around donor supply, realistic density expectations, and staged sessions.',
       cards:[
         {label:'Surgical Plan', title:'Staged FUE or FUT Sessions', text:'Multiple sessions may be required for full coverage. Our surgeons design a plan around your donor density and coverage priorities.'},
-        {label:'Grafts Estimate', title:'5,000 &ndash; 7,000+ Grafts', text:'Cost estimate: Rs. 1,70,000 &ndash; Rs. 4,50,000+ across planned sessions.'}
+        {label:'Grafts Estimate', title:'4,500 &ndash; 6,000 Grafts', text:'Cost estimate: Rs. 1,70,000 &ndash; Rs. 4,50,000+ across planned sessions.'}
       ]
     }
   };

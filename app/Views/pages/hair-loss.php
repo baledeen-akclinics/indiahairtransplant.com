@@ -337,7 +337,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/causes-of-hair-loss.png') ?>" alt="Common causes of hair loss affecting hair follicles and hair growth">
+        <img loading="lazy" src="<?= base_url('assets/images/causes-of-hair-loss.webp') ?>" alt="Common causes of hair loss affecting hair follicles and hair growth">
       </div>
 
       <div class="cs-content">
@@ -483,7 +483,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/can-hair-loss-be-reversed.png') ?>" alt="Can hair loss be reversed with proper diagnosis and treatment">
+        <img loading="lazy" src="<?= base_url('assets/images/androgenetic-alopecia-early-signs.png') ?>" alt="Can hair loss be reversed with proper diagnosis and treatment">
       </div>
 
       <div class="cs-content">
@@ -557,7 +557,7 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">
-      👉 Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
+      Consult our hair specialists to evaluate your hair loss and discover the most suitable treatment plan for your condition.
     </p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
@@ -632,10 +632,10 @@ Several hair and scalp conditions can cause hair loss by affecting the health of
 
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> March 14, 2026</p>
       </div>
     </aside>

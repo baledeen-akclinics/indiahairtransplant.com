@@ -429,7 +429,7 @@
           </button>
 
           <button type="button" class="hcc2-nw-btn" data-stage="7"
-            data-grafts="5,000 &ndash; 7,000+"
+            data-grafts="4,500 &ndash; 6,000"
             data-sessions="2+ Sessions"
             data-desc="<strong>Stage 7 &ndash; Extensive baldness.</strong> Only a horseshoe fringe of hair remains. Multi-session staged planning is essential for this grade."
             onclick="hcc2NW(this)" aria-pressed="false">
@@ -616,12 +616,12 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Stage 1 &ndash; 2</td><td>800 &ndash; 1,200</td><td>35,000 &ndash; 70,000</td><td>50,000 &ndash; 1,00,000</td><td>1</td></tr>
+            <tr><td>Stage 1 &ndash; 2</td><td>800 &ndash; 1,200</td><td>50,000 &ndash; 70,000</td><td>50,000 &ndash; 1,00,000</td><td>1</td></tr>
             <tr><td>Stage 3</td><td>1,200 &ndash; 2,000</td><td>55,000 &ndash; 1,00,000</td><td>70,000 &ndash; 1,60,000</td><td>1</td></tr>
             <tr><td>Stage 4</td><td>2,000 &ndash; 3,000</td><td>80,000 &ndash; 1,40,000</td><td>1,00,000 &ndash; 2,20,000</td><td>1</td></tr>
             <tr><td>Stage 5</td><td>2,800 &ndash; 3,500</td><td>1,00,000 &ndash; 1,70,000</td><td>1,20,000 &ndash; 2,80,000</td><td>1 &ndash; 2</td></tr>
             <tr><td>Stage 6</td><td>3,500 &ndash; 5,000</td><td>1,30,000 &ndash; 2,20,000</td><td>1,50,000 &ndash; 4,00,000</td><td>2</td></tr>
-            <tr><td>Stage 7</td><td>5,000 &ndash; 7,000+</td><td>1,70,000 &ndash; 3,00,000</td><td>2,00,000 &ndash; 4,50,000+</td><td>2+</td></tr>
+            <tr><td>Stage 7</td><td>4,500 &ndash; 6,000</td><td>1,70,000 &ndash; 3,00,000</td><td>2,00,000 &ndash; 4,50,000+</td><td>2+</td></tr>
           </tbody>
         </table>
       </div>
@@ -647,7 +647,7 @@
           <div class="hcc2-flag">&#127470;&#127475;</div>
           <p class="hcc2-country">India (IHT Clinics)</p>
           <p class="hcc2-c-price">Rs. 40 &ndash; 150 / graft</p>
-          <p class="hcc2-c-desc">Full procedure from Rs. 60,000 to Rs. 4,50,000+. Surgeon-led. Transparent graft pricing across Delhi, Ludhiana, and Bangalore.</p>
+          <p class="hcc2-c-desc">Full procedure from Rs. 50,000 to Rs. 4,50,000+. Surgeon-led. Transparent graft pricing across Delhi, Ludhiana, and Bangalore.</p>
           <span class="hcc2-badge badge-best">Best value</span>
         </div>
         <div class="hcc2-compare-card">
@@ -801,13 +801,13 @@ var selTech  = '';
 var selCity  = '';
 
 var stageData = {
-  '1-2':    {grafts:'800 &ndash; 1,200 grafts',    sessions:'1',   futMin:35000, futMax:70000,  fueMin:50000,  fueMax:100000},
+  '1-2':    {grafts:'800 &ndash; 1,200 grafts',    sessions:'1',   futMin:50000, futMax:70000,  fueMin:50000,  fueMax:100000},
   '3':      {grafts:'1,200 &ndash; 2,000 grafts',  sessions:'1',   futMin:55000, futMax:100000, fueMin:70000,  fueMax:160000},
   '4':      {grafts:'2,000 &ndash; 3,000 grafts',  sessions:'1',   futMin:80000, futMax:140000, fueMin:100000, fueMax:220000},
   '5':      {grafts:'2,800 &ndash; 3,500 grafts',  sessions:'1 &ndash; 2', futMin:100000,futMax:170000, fueMin:120000, fueMax:280000},
   '6':      {grafts:'3,500 &ndash; 5,000 grafts',  sessions:'2',   futMin:130000,futMax:220000, fueMin:150000, fueMax:400000},
-  '7':      {grafts:'5,000 &ndash; 7,000+ grafts', sessions:'2+',  futMin:170000,futMax:300000, fueMin:200000, fueMax:450000},
-  'unknown':{grafts:'Assessment needed',            sessions:'TBD', futMin:60000, futMax:450000, fueMin:80000,  fueMax:450000}
+  '7':      {grafts:'4,500 &ndash; 6,000 grafts', sessions:'2+',  futMin:170000,futMax:300000, fueMin:200000, fueMax:450000},
+  'unknown':{grafts:'Assessment needed',            sessions:'TBD', futMin:50000, futMax:450000, fueMin:50000,  fueMax:450000}
 };
 var cityMult  = {delhi:1.15, ludhiana:1.0, bangalore:1.15};
 var techMult  = {fue:1.0, unshaven:1.2, fut:0.70};

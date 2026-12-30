@@ -156,7 +156,7 @@
             <div class="iht-form-group">
               <label class="iht-form-label" for="cf_grade">Hair Loss Stage</label>
               <select class="iht-form-input iht-select" id="cf_grade" name="grade">
-                <option value="">Not sure — need doctor's advice</option>
+                <option value="">Not sure, need doctor's advice</option>
                 <option value="early">Early thinning</option>
                 <option value="moderate">Visible thinning / hairline recession</option>
                 <option value="advanced">Advanced hair loss</option>

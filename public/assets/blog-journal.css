@@ -219,7 +219,7 @@
 .jr-thumb {
   position: relative;
   display: block;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
   background: #efe9df;
 }
@@ -247,6 +247,16 @@
   color: var(--jr-navy);
 }
 
+.jr-meta .jr-dot { display: none; }
+
+.jr-meta .jr-cat {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #fbf1e3;
+  color: var(--jr-navy);
+  font-weight: 600;
+}
+
 .jr-body {
   display: flex;
   flex-direction: column;
@@ -258,7 +268,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px 12px;
   margin: 0 0 12px;
   font-size: 12.5px;
   color: var(--jr-muted);

@@ -457,7 +457,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
+          Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -579,5 +579,207 @@
 </div>
 
 <!-- Footer File Include -->
+
+
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-kapil-dua#person",
+      "name": "Dr. Kapil Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
+      "description": "MBBS, MS",
+      "url": "https://indiahairtransplant.com/dr-kapil-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-kapil-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      }
+    },
+    {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage",
+      "url": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery",
+      "name": "Hair Transplant Safety & Recovery Guide | IHT Clinic",
+      "description": "Learn how surgical safety standards and structured post-operative recovery care at IHT support predictable healing and long-term hair transplant results.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Hair transplant surgery"
+      },
+      "datePublished": "2026-01-29",
+      "dateModified": "2026-01-29",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-kapil-dua#person"
+      },
+      "lastReviewed": "2026-01-29"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage"
+      },
+      "headline": "Post Hair Transplant Recovery",
+      "description": "Learn how surgical safety standards and structured post-operative recovery care at IHT support predictable healing and long-term hair transplant results.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#primaryimage"
+      },
+      "datePublished": "2026-01-29",
+      "dateModified": "2026-01-29",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "about": {
+        "@type": "MedicalProcedure",
+        "name": "Hair transplant surgery"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/safety-and-recovery-at-iht.png",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Transplant Safety & Recovery",
+          "item": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/hair-transplant-safety-and-recovery#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is hair transplant surgery safe?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hair transplant surgery is considered safe when performed under proper medical supervision using sterile OT-grade facilities and surgeon-led techniques. Safety depends on correct pre-operative planning, controlled graft extraction and implantation, and structured post-operative care."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to recover after a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Initial healing usually takes about 7–10 days. Most surface recovery is complete within one month, while new hair growth typically begins around 3 months. Final results develop gradually and are usually visible between 9 to 12 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is pain common after a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hair transplant surgery is performed under local anaesthesia, so pain during the procedure is minimal. Mild soreness, tightness, or discomfort may occur after surgery and usually settles within a few days with prescribed medication."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What precautions should be followed after hair transplant surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Patients are advised to avoid touching or scratching the transplanted area, follow the prescribed wash routine, sleep with the head elevated, and avoid strenuous activity, smoking, and alcohol during the initial recovery period."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is hair shedding after transplant normal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Temporary shedding of transplanted hair within the first few weeks is normal and part of the natural hair growth cycle. New hair growth usually begins after 3 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I contact my surgeon after a hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You should contact your surgeon if you notice increasing pain, persistent swelling, discharge, bleeding, fever, or any signs of infection. Timely medical review helps prevent complications and protects graft survival."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the technique used affect recovery and safety?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Modern techniques such as FUE and Bio-FUE focus on minimal tissue trauma, controlled graft handling, and superficial scalp treatment, which support safer healing and better graft survival."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does choosing the right clinic affect hair transplant recovery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A medically supervised clinic ensures accurate eligibility assessment, experienced surgeon involvement, sterile surgical conditions, and structured post-operative follow-up. These factors directly influence recovery quality and long-term results."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 <?= $this->endSection() ?>

@@ -230,9 +230,9 @@
     <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          Looking for the best hair transplant clinic in India? Book a free consultation with our experienced team.
+          Planning a hair transplant in India? Book a consultation with our experienced team.
         </p>
-        <a href="#" data-popup="consult" class="iht-cta-btn" role="button">Book a Free Consultation</a>
+        <a href="#" data-popup="consult" class="iht-cta-btn" role="button">Book a Consultation</a>
       </div>
     </section>
 
@@ -336,10 +336,10 @@
 
         <figure class="doc-slide">
           <div class="doc-card">
-            <img loading="lazy" src="<?= base_url('assets/images/dr-sohail.webp') ?>" alt="Dr. Suhail Ahmed">
+            <img loading="lazy" src="<?= base_url('assets/images/dr-gagandeep-singh.webp') ?>" alt="Dr. Gagandeep Singh, Hair Transplant Surgeon, IHT">
             <figcaption class="doc-meta">
-              <span class="doc-name" data-qual="MBBS, MD Dermatalogy, Consultant Dermatologist & Hair Transplant Surgeon">
-                Dr. Suhail Ahmed
+              <span class="doc-name" data-qual="Hair Transplant Surgeon, Member, IADVL">
+                Dr. Gagandeep Singh
               </span>
             </figcaption>
           </div>
@@ -609,7 +609,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden>
-          <a href="<?= base_url('hair-transplant-cost') ?>">Hair transplant cost in India</a> typically ranges from Rs. 60,000 to Rs. 4,50,000 but the final cost varies based on graft count, technique (FUE/Bio-FUE), surgeon expertise, and OT standard. A precise estimate is possible only after evaluating hair loss pattern and donor area strength.
+          <a href="<?= base_url('hair-transplant-cost') ?>">Hair transplant cost in India</a> typically ranges from Rs. 50,000 to Rs. 4,50,000 but the final cost varies based on graft count, technique (FUE/Bio-FUE), surgeon expertise, and OT standard. A precise estimate is possible only after evaluating hair loss pattern and donor area strength.
         </div>
       </article>
 
@@ -730,7 +730,7 @@
         "@type": "MedicalClinic",
         "name": "IHT Clinic",
         "url": "https://indiahairtransplant.com/",
-        "logo": "https://indiahairtransplant.com/assets/images/main_logo.png",
+        "logo": "https://indiahairtransplant.com/assets/images/iht-logo.png",
         "telephone": "+91-9780983427",
 
         "address": {
@@ -835,7 +835,7 @@
             "name": "How much does a hair transplant cost in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hair transplant cost in India typically ranges from Rs. 60,000 to Rs. 4,50,000 but the final cost varies based on graft count, technique (FUE/Bio-FUE), surgeon expertise, and OT standard. A precise estimate is possible only after evaluating hair loss pattern and donor area strength."
+              "text": "Hair transplant cost in India typically ranges from Rs. 50,000 to Rs. 4,50,000 but the final cost varies based on graft count, technique (FUE/Bio-FUE), surgeon expertise, and OT standard. A precise estimate is possible only after evaluating hair loss pattern and donor area strength."
             }
           },
           {

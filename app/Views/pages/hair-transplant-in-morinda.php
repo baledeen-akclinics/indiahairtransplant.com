@@ -226,7 +226,7 @@
                 <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
                 <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
                 <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
-                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>3,200 to 6,400</td></tr>
+                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>4,500 to 6,000</td></tr>
             </tbody>
           </table>
         </div>

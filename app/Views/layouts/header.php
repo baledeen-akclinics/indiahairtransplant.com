@@ -18,8 +18,8 @@
 
 <!-- FIX 2: CSS loaded asynchronously — removes 710ms render-blocking delay.
      Bug fix also applied: was style.css?=d98 (invalid query string), corrected to style.css?d98 -->
-<link rel="preload" href="<?= base_url('assets/style.css?d103') ?>" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="<?= base_url('assets/style.css?d103') ?>"></noscript>
+<link rel="preload" href="<?= base_url('assets/style.css?d104') ?>" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="<?= base_url('assets/style.css?d104') ?>"></noscript>
 
 <!-- Google tag (gtag.js) — kept async, no change needed -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GCE5B37X39"></script>
@@ -278,7 +278,7 @@
         <a class="mitem" href="#"><span class="label">Hairline Reconstruction</span></a>
         <a class="mitem" href="#"><span class="label">Failed Hair Transplant Correction</span></a>
         <a class="mitem" href="#"><span class="label">Afro Hair Transplant</span></a>
-        <a class="mitem" href="#"><span class="label">Body Hair Transplant</span></a>
+        <a class="mitem" href="<?= base_url('body-hair-transplant') ?>"><span class="label">Body Hair Transplant</span></a>
       </div>
 
       <!-- HT Cost & Planning -->
@@ -312,6 +312,7 @@
         <button class="expander" type="button" aria-label="Expand Hair Loss" aria-expanded="false">▾</button>
       </div>
       <div class="msub">
+        <a class="mitem" href="<?= base_url('hair-loss') ?>"><span class="label">Overview</span></a>
         <div class="mitem mhas-sub">
           <span class="label">Hair &amp; Scalp Conditions</span>
           <button class="expander" type="button" aria-label="Expand Hair &amp; Scalp Conditions" aria-expanded="false">▾</button>
@@ -432,7 +433,7 @@
         </div>
       </div>
 
-      <a class="mitem" href="#"><span class="label">Blog</span></a>
+      <a class="mitem" href="<?= base_url('blog/') ?>"><span class="label">Blog</span></a>
       <a class="mitem" href="<?= base_url('contact-us') ?>"><span class="label">Contact Us</span></a>
     </nav>
   </aside>

@@ -97,7 +97,7 @@
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-loss-candidate.png') ?>" alt="Ideal candidate for Low-Level Laser Therapy (LLLT)">
+        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-loss-candidate.webp') ?>" alt="Ideal candidate for Low-Level Laser Therapy (LLLT)">
       </div>
 
       <div class="cs-content">
@@ -209,7 +209,7 @@
     <div class="cs-wrap">
 
       <div class="cs-img">
-        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-growth-timeline.png') ?>" alt="Low Level Laser Therapy results timeline for hair growth">
+        <img loading="lazy" src="<?= base_url('assets/images/lllt-hair-growth-timeline.webp') ?>" alt="Low Level Laser Therapy results timeline for hair growth">
       </div>
 
       <div class="cs-content">
@@ -342,7 +342,7 @@
 <section class="iht-cta-strip">
       <div class="container iht-cta-wrap">
         <p class="iht-cta-text">
-          👉 Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
+          Book a consultation with our experts to understand whether a hair transplant is the right option for your hair loss.
         </p>
         <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
       </div>
@@ -449,10 +449,10 @@
 
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> January 30, 2026</p>
       </div>
     </aside>

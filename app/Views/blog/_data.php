@@ -131,7 +131,7 @@ $iht_categories = [
     'label'      => 'Results &amp; Recovery',
     'title'      => 'Hair Transplant Results &amp; Before After | IHT Blog',
     'desc'       => 'Honest articles on hair transplant results — what to expect at 3, 6, and 12 months, graft survival rates, success factors, and how to evaluate clinic outcomes.',
-    'canonical'  => 'https://indiahairtransplant.com/blog/results-recovery/',
+    'canonical'  => 'https://indiahairtransplant.com/blog/results-and-case-studies/',
     'heading'    => 'Results &amp; Recovery',
     'subheading' => 'Setting realistic expectations is part of a successful hair transplant. These articles explain what results look like over time and what factors most influence the final outcome.',
   ],
@@ -159,7 +159,21 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/is-hair-transplant-painful',
+    'meta_title'    => 'Is a Hair Transplant Painful? During and After Surgery',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Is a Hair Transplant Painful? What You Feel During and After Surgery',
+    'desc'          => 'Worried a hair transplant will hurt? See how local anaesthesia works, what you feel during surgery and how much discomfort to expect afterwards.',
+    'img'           => '/assets/images/blog/is-hair-transplant-painful.webp',
+    'alt'           => 'Surgeon marking the hairline before a hair transplant under local anaesthesia',
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Dec 29, 2026',
+    'read_time'     => '7 min read',
+  ],
+
+  [
     'slug'          => '/blog/medicines-prp-or-hair-transplant',
+    'meta_title'    => 'Medicines, PRP or Hair Transplant: What Comes First? | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Medicines, PRP or Hair Transplant: Which Should Come First?',
     'desc'          => 'Not sure whether to start with medicines, PRP or a hair transplant? See what each one does, who it suits and how they work best together.',
@@ -172,6 +186,7 @@ $iht_posts = [
 
   [
     'slug'          => '/blog/hair-transplant-for-advanced-baldness',
+    'meta_title'    => 'Hair Transplant for Norwood 6 and 7 Baldness | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Hair Transplant for Advanced Baldness (Norwood 6 and 7)',
     'desc'          => 'Yes, a hair transplant is often possible at Norwood 6 or 7. See how surgeons plan limited donor hair, how many sessions it takes and what to expect.',
@@ -184,6 +199,7 @@ $iht_posts = [
 
   [
     'slug'          => '/blog/hair-transplant-while-still-losing-hair',
+    'meta_title'    => 'Can You Get a Hair Transplant While Losing Hair? | IHT',
     'category_slug' => 'hair-transplant',
     'title'         => 'Can You Get a Hair Transplant While Still Losing Hair?',
     'desc'          => 'Yes, most people are still losing some hair when they have a transplant. Learn when it is safe, how native hair is protected and when to wait.',
@@ -214,7 +230,7 @@ $iht_posts = [
     'img'           => '/assets/images/blog/am-i-a-good-candidate-for-a-hair-transplant.webp',
     'alt'           => 'Man reading a leaflet about hair transplant suitability',
     'tag'           => 'Hair Transplant',
-    'date'          => 'Dec 28, 2026',
+    'date'          => 'Dec 29, 2026',
     'read_time'     => '8 min read',
   ],
 
@@ -222,11 +238,12 @@ $iht_posts = [
     'slug'          => '/blog/kapil-sharma-hair-transplant',
     'category_slug' => 'results-and-case-studies',
     'title'         => 'Kapil Sharma Hair Transplant: His Hairline Journey and What It Tells Us',
-    'desc'          => 'From thinning frontal hairline to noticeably fuller hair &mdash; what does Kapil Sharma\'s visible transformation tell us about hair restoration options in India?',
+    'desc'          => 'From a thinning frontal hairline to noticeably fuller hair: what Kapil Sharma\'s visible transformation suggests about hair restoration options in India.',
     'img'           => '/assets/images/blog/kapil-sharma-hair-transplant.webp',
     'alt'           => 'Kapil Sharma hair transplant hairline journey',
     'tag'           => 'Celebrity',
     'date'          => 'Jul 10, 2026',
+    'modified'      => 'Dec 29, 2026',
     'read_time'     => '8 min read',
   ],
 
@@ -311,11 +328,11 @@ function iht_render_card(array $p, string $extra_class = '', string $cat_label =
   return '
       <article class="jr-card' . $class . '" data-title="' . $dt . '">
         <a class="jr-thumb" href="' . $href . '" tabindex="-1" aria-hidden="true">
-          <img loading="lazy" width="640" height="400" src="' . $img . '" alt="' . $alt . '">
-          <span class="jr-badge">' . $badge . '</span>
+          <img loading="lazy" width="640" height="360" src="' . $img . '" alt="' . $alt . '">
         </a>
         <div class="jr-body">
           <p class="jr-meta">
+            <span class="jr-cat">' . $badge . '</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2H7Zm12 8v10H5V10h14Z"/></svg><time datetime="' . $iso . '">' . $p['date'] . '</time></span>
             <span class="jr-dot" aria-hidden="true">&bull;</span>
             <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm1-13h-2v6l5 3 1-1.7-4-2.3V7Z"/></svg>' . $p['read_time'] . '</span>

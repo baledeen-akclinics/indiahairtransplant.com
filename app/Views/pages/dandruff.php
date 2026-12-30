@@ -493,7 +493,7 @@
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">
-      👉 Struggling with dandruff, itching, or falling flakes? Speak with our scalp specialists for a professional evaluation and personalised scalp care guidance.
+      Struggling with dandruff, itching, or falling flakes? Speak with our scalp specialists for a professional evaluation and personalised scalp care guidance.
     </p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
@@ -571,10 +571,10 @@
 
 <section>
     <aside class="faq-author faq-author--ak">
-      <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua">
+      <img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua-icon.png') ?>" alt="Dr. Aman Dua, Dermatologist">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a></p>
-        <p class="fa-row">MBBS, MS - Chairman &amp; Chief Hair Transplant Surgeon</p>
+        <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-aman-dua') ?>">Dr. Aman Dua</a></p>
+        <p class="fa-row">MBBS, MD, Past President AHRS India</p>
         <p class="fa-row"><strong>Updated on:</strong> March 17, 2026</p>
       </div>
     </aside>
@@ -583,20 +583,151 @@
 
 </div>
 
+<!-- Footer File Include -->
+
+
+
+<!-- JSON-LD: MedicalWebPage, Article, BreadcrumbList, FAQPage, reviewer and publisher -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "WebPage",
-      "url": "https://indiahairtransplant.com/dandruff",
-      "isPartOf": {
-        "@type": "WebSite",
-        "url": "https://indiahairtransplant.com/"
+      "@type": "MedicalOrganization",
+      "@id": "https://indiahairtransplant.com/#organization",
+      "name": "India Hair Transplant (IHT)",
+      "url": "https://indiahairtransplant.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://indiahairtransplant.com/assets/images/iht-logo.png",
+        "width": 584,
+        "height": 164
+      },
+      "telephone": "+91-97809-83427"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://indiahairtransplant.com/#website",
+      "url": "https://indiahairtransplant.com/",
+      "name": "India Hair Transplant (IHT)",
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://indiahairtransplant.com/dr-aman-dua#person",
+      "name": "Dr. Aman Dua",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Dermatologist and Hair Restoration Specialist",
+      "description": "MBBS, MD, Past President AHRS India",
+      "url": "https://indiahairtransplant.com/dr-aman-dua",
+      "image": "https://indiahairtransplant.com/assets/images/dr-aman-dua.webp",
+      "worksFor": {
+        "@id": "https://indiahairtransplant.com/#organization"
       }
     },
     {
+      "@type": "MedicalWebPage",
+      "@id": "https://indiahairtransplant.com/dandruff#webpage",
+      "url": "https://indiahairtransplant.com/dandruff",
+      "name": "Dandruff: Causes, Symptoms, Hair Fall & Treatment",
+      "description": "Dandruff causes, symptoms and treatment options. Learn how a proper scalp evaluation helps manage flakes, itching, hair fall and overall scalp health.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://indiahairtransplant.com/dandruff#breadcrumb"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://indiahairtransplant.com/dandruff#primaryimage"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Dandruff"
+      },
+      "datePublished": "2026-03-17",
+      "dateModified": "2026-03-17",
+      "reviewedBy": {
+        "@id": "https://indiahairtransplant.com/dr-aman-dua#person"
+      },
+      "lastReviewed": "2026-03-17"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://indiahairtransplant.com/dandruff#article",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/dandruff#webpage"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://indiahairtransplant.com/dandruff#webpage"
+      },
+      "headline": "Dandruff: Causes, Symptoms & Treatment",
+      "description": "Dandruff causes, symptoms and treatment options. Learn how a proper scalp evaluation helps manage flakes, itching, hair fall and overall scalp health.",
+      "image": {
+        "@id": "https://indiahairtransplant.com/dandruff#primaryimage"
+      },
+      "datePublished": "2026-03-17",
+      "dateModified": "2026-03-17",
+      "inLanguage": "en-IN",
+      "author": {
+        "@type": "Organization",
+        "name": "India Hair Transplant (IHT)",
+        "url": "https://indiahairtransplant.com/"
+      },
+      "publisher": {
+        "@id": "https://indiahairtransplant.com/#organization"
+      },
+      "about": {
+        "@type": "MedicalCondition",
+        "name": "Dandruff"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "url": "https://indiahairtransplant.com/assets/images/dandruff-symptoms.webp",
+      "width": 533,
+      "height": 610,
+      "@id": "https://indiahairtransplant.com/dandruff#primaryimage"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://indiahairtransplant.com/dandruff#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://indiahairtransplant.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hair Loss",
+          "item": "https://indiahairtransplant.com/hair-loss"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hair & Scalp Conditions",
+          "item": "#"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Dandruff",
+          "item": "https://indiahairtransplant.com/dandruff"
+        }
+      ]
+    },
+    {
       "@type": "FAQPage",
+      "@id": "https://indiahairtransplant.com/dandruff#faq",
+      "isPartOf": {
+        "@id": "https://indiahairtransplant.com/dandruff#webpage"
+      },
       "mainEntity": [
         {
           "@type": "Question",
@@ -643,7 +774,5 @@
   ]
 }
 </script>
-
-<!-- Footer File Include -->
 
 <?= $this->endSection() ?>

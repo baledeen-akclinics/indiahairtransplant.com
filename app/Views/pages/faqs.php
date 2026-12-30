@@ -24,7 +24,7 @@
     <i class="faq-ico" aria-hidden="true"></i>
   </button>
   <div class="faq-a" hidden>
-    A person is generally considered a good candidate for a hair transplant when their hair loss pattern has stabilised, which commonly occurs between 25 and 60 years of age. However, suitability is not decided by age alone.
+    A person is generally considered a good candidate for a hair transplant when their hair loss pattern has stabilised, which commonly occurs between 25 and 65 years of age. However, suitability is not decided by age alone.
     <br><br>
     You may be a suitable candidate if you have:
     <ul>
@@ -198,7 +198,7 @@
           </tr>
           <tr>
             <td style="padding:8px;">Grade 7</td>
-            <td style="padding:8px;">4,500+ (Giga sessions)</td>
+            <td style="padding:8px;">4,500–6,000 (2+ sessions)</td>
           </tr>
         </tbody>
       </table>
