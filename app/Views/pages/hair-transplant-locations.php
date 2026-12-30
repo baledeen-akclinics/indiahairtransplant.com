@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.iht-cards--3{grid-template-columns:repeat(3,minmax(0,1fr))}.iht-about .iht-card{background:#fff;border-radius:12px;padding:18px 20px;border-top:4px solid #F58220;box-shadow:0 2px 10px rgba(15,24,49,.08)}.iht-about .iht-card h3{margin:0 0 6px;font:600 16.5px/1.35 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-cards .iht-card p{margin:0;font-size:14.5px;line-height:1.65;color:#374151!important}.iht-about .iht-card a{color:#d9661a!important}.iht-about .iht-callout{margin:16px 0;padding:14px 18px;border-left:4px solid #F58220;border-radius:8px;background:#fff7ea;color:#0F1831!important;font-size:15px;line-height:1.65}.iht-about .iht-callout a{color:#d9661a!important}.iht-about ol.iht-steps{padding:0!important;margin:16px 0!important}.iht-about ol.iht-steps a{color:#d9661a!important}.iht-docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:20px;margin:18px 0}.iht-about .iht-docs .iht-doc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(15,24,49,.10);display:grid;grid-template-columns:190px 1fr;min-height:240px}.iht-docs .iht-doc-img{background:#f3f4f6;overflow:hidden}.iht-docs .iht-doc-img img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}.iht-docs .iht-doc-body{padding:18px 20px}.iht-about .iht-docs .iht-doc h3{margin:0;font:700 18px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-docs .iht-doc .iht-doc-role{margin:4px 0 10px;color:#d9661a!important;font-weight:600;font-size:14px}.iht-about .iht-docs .iht-doc .iht-doc-body ul{margin:0 0 12px!important;padding-left:18px!important;display:block!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li{color:#374151!important;font-size:14px;line-height:1.6;list-style:disc!important;padding:0!important;margin:0 0 2px!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li::before{content:none!important}.iht-about .iht-docs .iht-doc-link{font-weight:600;color:#d9661a!important;text-decoration:underline}@media (max-width:640px){.iht-docs{grid-template-columns:1fr}.iht-about .iht-docs .iht-doc{grid-template-columns:120px 1fr}}.iht-clinics{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:18px 0}.iht-about .iht-clinic{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,24,49,.08);border-top:4px solid #0F1831}.iht-about .iht-clinic h3{margin:0 0 10px;font:700 17px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-clinic h3 span{display:block;font-weight:600;font-size:14px;color:#d9661a}.iht-about .iht-clinics .iht-clinic p{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:#374151!important}.iht-about .iht-clinic a{color:#0F1831!important}.iht-about .iht-clinic-near{color:#6b7280!important;font-size:13.5px!important}.iht-about a.iht-clinic-btn{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:999px;background:#F58220;color:#fff!important;font-weight:600;font-size:14px;text-decoration:none}@media (max-width:980px){.iht-cards,.iht-cards--3{grid-template-columns:1fr}}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -19,7 +19,7 @@
     </nav>
 
     <h1 class="page-title">Hair Transplant Locations: IHT Clinics and the Cities We Serve</h1>
-    <p class="page-sub">IHT has clinics in Delhi, Ludhiana and Bangalore and treats patients from across India and abroad. Find your nearest clinic and how to plan your visit.</p>
+    <p class="page-sub">Four clinics in three cities, open seven days a week, serving patients from across India and abroad.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -43,7 +43,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          This page lists every IHT clinic and the cities whose patients each one serves. Choose your city below to see travel times, costs and how planning works from where you live.
+          Most IHT patients do not live next door to a clinic. Some drive in from nearby towns, some take a train for the day and many fly in from other states or countries. This page lists every IHT clinic, the cities whose patients each one serves and how a visit is planned from wherever you live.
         </p>
 
       </div>
@@ -69,19 +69,42 @@
       </div>
       <div class="cs-content">
 
-        <div class="iht-table-wrap" role="region" aria-label="Clinic, Address" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
-            <tbody>
-                <tr><td><a href="<?= base_url('hair-transplant-in-delhi') ?>">IHT Clinic, Delhi</a></td><td>M-20, Greater Kailash-I, near M Block Market, New Delhi 110048</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">IHT Clinic, Ludhiana</a> (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana 141001</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore') ?>">IHT Clinic, Bangalore</a></td><td>149, 10th Cross Road, Indiranagar, Bangalore</td></tr>
-            </tbody>
-          </table>
+        <div class="iht-clinics">
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Delhi <span>Greater Kailash-I</span></h3>
+            <p><strong>Address:</strong> M-20, Greater Kailash-I, near M Block Market, New Delhi 110048</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">Nearest metro: Greater Kailash (Magenta Line)</p>
+            <a class="iht-clinic-btn" href="https://www.google.com/maps/dir//AK+Clinics+-+Hair+Transplant+Delhi+-+Best+Hair+Transplant+Clinic+In+Delhi+NCR+M+20,+Hansraj+Gupta+Rd,+near+M+Block+Market,+Greater+Kailash-1,+M+Block,+Greater+Kailash+I,+Greater+Kailash+New+Delhi,+Delhi+110048/@28.5493619,77.2347296,14z/data=!4m5!4m4!1m0!1m2!1m1!1s0x391a83c5cd3f06e9:0x86a558e406078cfd" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Ludhiana <span>Sarabha Nagar</span></h3>
+            <p><strong>Address:</strong> 51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana 141001</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">Central Ludhiana, opposite Kipps Market</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/YVDA7hQoYqQEeLEt7" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Ludhiana <span>South City</span></h3>
+            <p><strong>Address:</strong> 60, Canal Road, South End, Aggar Nagar, Ludhiana</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">On Canal Road, South City</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/dm1sDLoYsLvfBfKB8" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Bangalore <span>Indiranagar</span></h3>
+            <p><strong>Address:</strong> 149, 10th Cross Road, Indiranagar, Bangalore</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">Central Bangalore, Indiranagar</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/qgX83P9UfZ3YUXfo9" target="_blank" rel="noopener">Get directions</a>
+          </article>
         </div>
         <p class="cs-text">
-          Full details for each clinic, including directions and what to expect when you arrive, are on the <a href="<?= base_url('our-clinics') ?>">our clinics</a> page.
+          Photos and full details for each clinic are on the <a href="<?= base_url('our-clinics') ?>">our clinics</a> page.
         </p>
 
       </div>
@@ -93,7 +116,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Which cities does the Delhi clinic serve?</h2>
+    <h2 class="results-title">Which cities does each clinic serve?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -105,8 +128,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Patients from Delhi NCR, western Uttar Pradesh, Uttarakhand and northern Rajasthan usually plan their procedure at the Delhi clinic: <a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a>, <a href="<?= base_url('hair-transplant-in-gurgaon') ?>">Gurgaon</a>, <a href="<?= base_url('hair-transplant-in-meerut') ?>">Meerut</a>, <a href="<?= base_url('hair-transplant-in-agra') ?>">Agra</a>, <a href="<?= base_url('hair-transplant-in-jaipur') ?>">Jaipur</a> and <a href="<?= base_url('hair-transplant-in-kota') ?>">Kota</a>.
+          Patients usually choose the clinic that is easiest to reach. Each city page below explains travel, costs and planning for patients from that city.
         </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Delhi clinic</h3><p><a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a>, <a href="<?= base_url('hair-transplant-in-gurgaon') ?>">Gurgaon</a>, <a href="<?= base_url('hair-transplant-in-ghaziabad') ?>">Ghaziabad</a>, <a href="<?= base_url('hair-transplant-in-meerut') ?>">Meerut</a>, <a href="<?= base_url('hair-transplant-in-agra') ?>">Agra</a>, <a href="<?= base_url('hair-transplant-in-jaipur') ?>">Jaipur</a>, <a href="<?= base_url('hair-transplant-in-kota') ?>">Kota</a>, <a href="<?= base_url('hair-transplant-in-dehradun') ?>">Dehradun</a>, <a href="<?= base_url('hair-transplant-in-haridwar') ?>">Haridwar</a>, <a href="<?= base_url('hair-transplant-in-roorkee') ?>">Roorkee</a>, <a href="<?= base_url('hair-transplant-in-saharanpur') ?>">Saharanpur</a>, <a href="<?= base_url('hair-transplant-in-lucknow') ?>">Lucknow</a>, <a href="<?= base_url('hair-transplant-in-patna') ?>">Patna</a>, <a href="<?= base_url('hair-transplant-in-guwahati') ?>">Guwahati</a>, <a href="<?= base_url('hair-transplant-in-ahmedabad') ?>">Ahmedabad</a>, <a href="<?= base_url('hair-transplant-in-surat') ?>">Surat</a> and <a href="<?= base_url('hair-transplant-in-indore') ?>">Indore</a>.</p></div>
+          <div class="iht-card"><h3>Ludhiana clinics</h3><p><a href="<?= base_url('hair-transplant-in-amritsar') ?>">Amritsar</a>, <a href="<?= base_url('hair-transplant-in-jalandhar') ?>">Jalandhar</a>, <a href="<?= base_url('hair-transplant-in-patiala') ?>">Patiala</a>, <a href="<?= base_url('hair-transplant-in-bathinda') ?>">Bathinda</a>, <a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a>, <a href="<?= base_url('hair-transplant-in-mohali') ?>">Mohali</a>, <a href="<?= base_url('hair-transplant-in-panchkula') ?>">Panchkula</a>, <a href="<?= base_url('hair-transplant-in-zirakpur') ?>">Zirakpur</a>, <a href="<?= base_url('hair-transplant-in-morinda') ?>">Morinda</a>, <a href="<?= base_url('hair-transplant-in-fazilka') ?>">Fazilka</a>, <a href="<?= base_url('hair-transplant-in-shri-muktsar-sahib') ?>">Sri Muktsar Sahib</a>, <a href="<?= base_url('hair-transplant-in-sri-ganganagar') ?>">Sri Ganganagar</a> and <a href="<?= base_url('hair-transplant-in-hanumangarh') ?>">Hanumangarh</a>.</p></div>
+          <div class="iht-card"><h3>Bangalore clinic</h3><p>Bangalore and south India, including <a href="<?= base_url('hair-transplant-in-chennai') ?>">Chennai</a>, <a href="<?= base_url('hair-transplant-in-hyderabad') ?>">Hyderabad</a> and <a href="<?= base_url('hair-transplant-in-kochi') ?>">Kochi</a>.</p></div>
+          <div class="iht-card"><h3>From abroad</h3><p>NRIs and overseas patients usually choose the clinic nearest where they land or stay. See <a href="<?= base_url('international-patients') ?>">international patients</a>.</p></div>
+        </div>
 
       </div>
     </div>
@@ -117,7 +146,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Which cities does the Ludhiana clinic serve?</h2>
+    <h2 class="results-title">How does a visit work if you live in another city?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -129,8 +158,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The two Ludhiana clinics serve patients from across Punjab, the Tricity and northern Rajasthan: <a href="<?= base_url('hair-transplant-in-amritsar') ?>">Amritsar</a>, <a href="<?= base_url('hair-transplant-in-jalandhar') ?>">Jalandhar</a>, <a href="<?= base_url('hair-transplant-in-patiala') ?>">Patiala</a>, <a href="<?= base_url('hair-transplant-in-bathinda') ?>">Bathinda</a>, <a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a>, <a href="<?= base_url('hair-transplant-in-mohali') ?>">Mohali</a>, <a href="<?= base_url('hair-transplant-in-panchkula') ?>">Panchkula</a>, <a href="<?= base_url('hair-transplant-in-zirakpur') ?>">Zirakpur</a>, <a href="<?= base_url('hair-transplant-in-morinda') ?>">Morinda</a>, <a href="<?= base_url('hair-transplant-in-fazilka') ?>">Fazilka</a>, <a href="<?= base_url('hair-transplant-in-shri-muktsar-sahib') ?>">Sri Muktsar Sahib</a>, <a href="<?= base_url('hair-transplant-in-sri-ganganagar') ?>">Sri Ganganagar</a> and <a href="<?= base_url('hair-transplant-in-hanumangarh') ?>">Hanumangarh</a>.
+          The process is built so that you travel as little as possible. Most patients follow the same four steps:
         </p>
+        <ol class="iht-steps">
+          <li><h3>Video consultation from home</h3><p>Share clear scalp photos and your medical history. The doctor assesses your hair loss and donor area and tells you whether you need a transplant, medicines or both.</p></li>
+          <li><h3>Plan and quote</h3><p>You receive a graft estimate and written quote, so you can plan travel dates and budget with confidence.</p></li>
+          <li><h3>Procedure day</h3><p>A hair transplant is a day procedure under local anaesthesia. Many outstation patients return home the same day; those travelling further usually stay one or two nights.</p></li>
+          <li><h3>Follow-up by video</h3><p>Check-ups during recovery are done by video, so you do not need to travel again unless the doctor advises it.</p></li>
+        </ol>
 
       </div>
     </div>
@@ -141,7 +176,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Which cities does the Bangalore clinic serve?</h2>
+    <h2 class="results-title">Planning your trip</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -152,42 +187,13 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <p class="cs-text">
-          The Bangalore clinic in Indiranagar serves patients from Bangalore and across south India who prefer to travel within the region.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">How does it work if there is no clinic in your city?</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Most patients who travel to IHT follow the same simple steps:
-        </p>
-        <ul class="feature-list">
-          <li><strong>Video consultation:</strong> share photos and your medical history, and the doctor gives an initial plan and graft estimate.</li>
-          <li><strong>Procedure day:</strong> a hair transplant is a day procedure, so outstation patients can usually return home the same day.</li>
-          <li><strong>Visits:</strong> one or two visits are usually enough in total.</li>
-          <li><strong>Follow-up:</strong> check-ups during recovery can be done by video.</li>
-        </ul>
-        <p class="cs-text">
-          Patients travelling from outside India can read about planning, travel and follow-up for <a href="<?= base_url('international-patients') ?>">international patients</a>.
-        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>By road</h3><p>Patients from nearby cities often drive in on the day. Travel with someone who can drive you home, because you should not drive after the procedure.</p></div>
+          <div class="iht-card"><h3>By train</h3><p>Express trains connect many cities to Delhi, Ludhiana and Bangalore. Arrange a car from the station to the clinic.</p></div>
+          <div class="iht-card"><h3>By air</h3><p>Delhi and Bangalore are well connected by flights from across India. Allow time to reach the clinic from the airport.</p></div>
+          <div class="iht-card"><h3>Where to stay</h3><p>If you are travelling far, one or two nights near the clinic lets you rest before the journey home.</p></div>
+        </div>
+        <div class="iht-callout">Hair transplant at IHT starts from ₹50,000. Your cost depends on the number of grafts and the technique, not on the city you travel from, and no-cost EMI is available.</div>
 
       </div>
     </div>
@@ -197,7 +203,7 @@
 
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
-    <p class="iht-cta-text">To plan your visit, <a href="<?= base_url('contact-us') ?>">book a consultation</a> with IHT Clinic® and tell the team which city you are travelling from.</p>
+    <p class="iht-cta-text">To plan your visit, <a href="<?= base_url('contact-us') ?>">book a consultation</a> and tell the team which city you are travelling from.</p>
     <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
@@ -213,7 +219,47 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Are all IHT clinics open on weekends?</span>
+          <span>Which IHT clinic should I choose?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Choose the one that is easiest for you to reach. All four clinics offer consultations, and the team will confirm where your procedure will be done when you book.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I travel home on the day of my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Many patients do, because a hair transplant is a day procedure. You should not drive yourself home, and patients travelling long distances often prefer to rest one night first.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many times will I need to visit?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Most patients need only one or two visits in total. The consultation and follow-ups can be done by video.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is the cost different in each city?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. Your quote is confirmed in writing after the doctor examines your scalp.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Are the clinics open on weekends?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
@@ -223,21 +269,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is the cost different at each clinic?</span>
+          <span>Can I start with a video consultation?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique rather than the city. Your quote is confirmed after the consultation.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>Can I have my consultation by video and the procedure in person?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          Yes. Many outstation patients start with a video consultation and visit the clinic for the procedure.
+          Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit.
         </div>
       </article>
 
@@ -256,7 +292,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-locations#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-locations",
       "name": "Hair Transplant Locations and Clinics | IHT",
-      "description": "IHT has clinics in Delhi, Ludhiana and Bangalore and treats patients from across India and abroad. Find your nearest clinic and how to plan your visit.",
+      "description": "IHT has clinics in Delhi, Ludhiana and Bangalore and treats patients from across India and abroad. Find your nearest clinic and plan your visit.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -287,7 +323,39 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Are all IHT clinics open on weekends?",
+          "name": "Which IHT clinic should I choose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Choose the one that is easiest for you to reach. All four clinics offer consultations, and the team will confirm where your procedure will be done when you book."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I travel home on the day of my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many patients do, because a hair transplant is a day procedure. You should not drive yourself home, and patients travelling long distances often prefer to rest one night first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many times will I need to visit?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most patients need only one or two visits in total. The consultation and follow-ups can be done by video."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the cost different in each city?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. Your quote is confirmed in writing after the doctor examines your scalp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the clinics open on weekends?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. All four clinics are open Monday to Sunday, 10:30 am to 6:30 pm."
@@ -295,18 +363,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is the cost different at each clinic?",
+          "name": "Can I start with a video consultation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique rather than the city. Your quote is confirmed after the consultation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I have my consultation by video and the procedure in person?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Many outstation patients start with a video consultation and visit the clinic for the procedure."
+            "text": "Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit."
           }
         }
       ]

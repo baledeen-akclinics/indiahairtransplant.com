@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.iht-cards--3{grid-template-columns:repeat(3,minmax(0,1fr))}.iht-about .iht-card{background:#fff;border-radius:12px;padding:18px 20px;border-top:4px solid #F58220;box-shadow:0 2px 10px rgba(15,24,49,.08)}.iht-about .iht-card h3{margin:0 0 6px;font:600 16.5px/1.35 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-cards .iht-card p{margin:0;font-size:14.5px;line-height:1.65;color:#374151!important}.iht-about .iht-card a{color:#d9661a!important}.iht-about .iht-callout{margin:16px 0;padding:14px 18px;border-left:4px solid #F58220;border-radius:8px;background:#fff7ea;color:#0F1831!important;font-size:15px;line-height:1.65}.iht-about .iht-callout a{color:#d9661a!important}.iht-about ol.iht-steps{padding:0!important;margin:16px 0!important}.iht-about ol.iht-steps a{color:#d9661a!important}.iht-docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:20px;margin:18px 0}.iht-about .iht-docs .iht-doc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(15,24,49,.10);display:grid;grid-template-columns:190px 1fr;min-height:240px}.iht-docs .iht-doc-img{background:#f3f4f6;overflow:hidden}.iht-docs .iht-doc-img img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}.iht-docs .iht-doc-body{padding:18px 20px}.iht-about .iht-docs .iht-doc h3{margin:0;font:700 18px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-docs .iht-doc .iht-doc-role{margin:4px 0 10px;color:#d9661a!important;font-weight:600;font-size:14px}.iht-about .iht-docs .iht-doc .iht-doc-body ul{margin:0 0 12px!important;padding-left:18px!important;display:block!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li{color:#374151!important;font-size:14px;line-height:1.6;list-style:disc!important;padding:0!important;margin:0 0 2px!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li::before{content:none!important}.iht-about .iht-docs .iht-doc-link{font-weight:600;color:#d9661a!important;text-decoration:underline}@media (max-width:640px){.iht-docs{grid-template-columns:1fr}.iht-about .iht-docs .iht-doc{grid-template-columns:120px 1fr}}.iht-clinics{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:18px 0}.iht-about .iht-clinic{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,24,49,.08);border-top:4px solid #0F1831}.iht-about .iht-clinic h3{margin:0 0 10px;font:700 17px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-clinic h3 span{display:block;font-weight:600;font-size:14px;color:#d9661a}.iht-about .iht-clinics .iht-clinic p{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:#374151!important}.iht-about .iht-clinic a{color:#0F1831!important}.iht-about .iht-clinic-near{color:#6b7280!important;font-size:13.5px!important}.iht-about a.iht-clinic-btn{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:999px;background:#F58220;color:#fff!important;font-weight:600;font-size:14px;text-decoration:none}@media (max-width:980px){.iht-cards,.iht-cards--3{grid-template-columns:1fr}}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Crown Hair Transplant: Restoring Thinning at the Vertex</h1>
-    <p class="page-sub">Thinning at the crown? See how a crown hair transplant is planned at IHT, who is suitable, how many grafts it may need and how long growth takes.</p>
+    <p class="page-sub">Careful planning for the swirl, the density and your long-term donor supply.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -45,7 +45,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Thinning at the crown is often noticed late, usually in a photo or a mirror at a barber's. It is a common part of male pattern hair loss, and in some men it is the first area to thin. A transplant can help, but the crown is planned differently from the hairline.
+          Thinning at the crown is often noticed late, usually in a photo or a mirror at the barber. It is a common part of male pattern hair loss, and in some men it is the first area to thin. A transplant can restore coverage, but the crown is planned differently from the hairline, and a good plan looks ahead to how your hair loss will change over the next ten to twenty years.
         </p>
 
       </div>
@@ -67,18 +67,22 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:533/610"><strong>Image needed (Lovepreet)</strong><span>crown-swirl-graft-direction.webp</span><span>533 × 610 px</span><em>Top view of the crown showing the natural swirl and graft direction</em></div>
+        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>crown-swirl-graft-direction.webp</span><span>800 × 600 px</span><em>Top view of the crown showing the natural swirl and graft direction</em></div>
       </div>
       <div class="cs-content">
 
         <p class="cs-text">
-          Three things make the crown more demanding than the front of the scalp:
+          The crown is one of the more demanding areas to restore. Three things shape every crown plan at IHT:
         </p>
         <ul class="feature-list">
-          <li><strong>The swirl:</strong> hair at the crown grows outwards in a circular pattern from a central point, so each graft must follow that direction to look natural.</li>
-          <li><strong>Ongoing loss:</strong> the crown can continue to widen for years, so a transplant has to allow for hair that may be lost later.</li>
-          <li><strong>Donor priorities:</strong> donor hair is limited. For many men the hairline is the higher priority for the face, so the surgeon plans how grafts are shared between the front and the crown over a lifetime.</li>
+          <li><strong>The swirl:</strong> hair at the crown grows outwards in a circular pattern from a central point. Each graft must follow that direction, or the result looks unnatural from above.</li>
+          <li><strong>Ongoing loss:</strong> the crown can continue to widen for years. Grafts placed only in today's bald patch can be left isolated if the hair around them thins later.</li>
+          <li><strong>Donor priorities:</strong> donor hair is limited. For many men the hairline frames the face and is the higher priority, so the surgeon plans how grafts are shared between the front and the crown over a lifetime.</li>
+          <li><strong>Visible scalp:</strong> light passes through thin hair at the crown easily, so density planning matters as much as coverage.</li>
         </ul>
+        <p class="cs-text">
+          This is why crown planning often starts with medical treatment to stabilise the area, and why the surgeon may suggest treating the front first.
+        </p>
 
       </div>
     </div>
@@ -99,12 +103,21 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:533/610"><strong>Image needed (Lovepreet)</strong><span>crown-hair-transplant-candidate.webp</span><span>533 × 610 px</span><em>Who is suitable for a crown transplant: stable loss, healthy donor area, realistic expectations</em></div>
+        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>crown-hair-transplant-candidate.webp</span><span>800 × 600 px</span><em>Who is suitable for a crown transplant: stable loss, healthy donor area, realistic expectations</em></div>
       </div>
       <div class="cs-content">
 
         <p class="cs-text">
-          You may be suitable if your hair loss has been stable for a while, your donor area is healthy and your expectations are realistic. Men in their twenties with active crown thinning are often advised to start with medicines first, because transplanting too early into an area that is still changing can leave an uneven result later. A doctor confirms suitability after a hair analysis test.
+          You may be suitable if:
+        </p>
+        <ul class="feature-list">
+          <li>Your hair loss at the crown has been stable for a while, or is being treated medically</li>
+          <li>Your donor area at the back and sides is dense and healthy</li>
+          <li>You are 25 or over, with a predictable pattern of hair loss</li>
+          <li>Your expectations are realistic about density and long-term change</li>
+        </ul>
+        <p class="cs-text">
+          Men in their twenties with active crown thinning are often advised to start with medicines such as <a href="<?= base_url('finasteride-for-hair-loss') ?>">finasteride</a> first, because transplanting too early into an area that is still changing can leave an uneven result later. A doctor confirms suitability after a hair analysis test.
         </p>
 
       </div>
@@ -128,7 +141,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The number depends on the size of the thinning area, how much native hair is still present and your hair characteristics. The surgeon measures the area at your consultation and gives an estimate. For a first idea by stage of hair loss, use the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">graft calculator</a>.
+          The number depends on the size of the thinning area, how much native hair is still present and your hair characteristics. As a guide, hair loss at the hairline and crown together (Norwood stage 3 vertex) is commonly planned at 1,800 to 3,200 grafts in total, and larger areas need more. The surgeon measures your crown at the consultation and gives a personal estimate. For a first idea, use the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">graft calculator</a>.
         </p>
 
       </div>
@@ -151,8 +164,15 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
+        <ol class="iht-steps">
+          <li><h3>Final design and consent</h3><p>The surgeon reviews the plan with you, marks the area to be treated and takes photographs.</p></li>
+          <li><h3>Local anaesthesia</h3><p>A numbing gel is applied first, then local anaesthetic numbs the donor and recipient areas. After a few minutes of stinging, you feel pressure rather than pain.</p></li>
+          <li><h3>Graft extraction</h3><p>Follicles are removed one at a time from the back and sides of the head, where hair is genetically more resistant to thinning.</p></li>
+          <li><h3>Implantation</h3><p>Grafts are placed in a circular pattern that follows the natural swirl of the crown, with density planned so the scalp does not show through.</p></li>
+          <li><h3>Aftercare briefing</h3><p>Washing, sleeping and medication instructions are explained before you go home the same day.</p></li>
+        </ol>
         <p class="cs-text">
-          The procedure is the same as any FUE or <a href="<?= base_url('bio-fue-hair-transplant') ?>">Bio-FUE</a> transplant: grafts are extracted one at a time under local anaesthesia and placed to follow the crown's natural swirl. It is a day procedure, and most patients go home the same day.
+          The procedure uses FUE or <a href="<?= base_url('bio-fue-hair-transplant') ?>">Bio-FUE</a> and is done as a day procedure, so most patients go home the same day.
         </p>
 
       </div>
@@ -175,14 +195,18 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
+        <p class="cs-text">
+          The crown is often the slowest area to show results. Early growth can look sparse because of the swirl, so patience matters.
+        </p>
         <div class="iht-table-wrap" role="region" aria-label="Time after surgery, What usually happens" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What usually happens</th></tr></thead>
             <tbody>
-                <tr><td>First 2 weeks</td><td>Small crusts form and fall away; the scalp settles</td></tr>
-                <tr><td>Weeks 2 to 8</td><td>Transplanted hairs commonly shed, which is expected</td></tr>
-                <tr><td>Months 3 to 6</td><td>New hairs begin to grow, often fine at first</td></tr>
-                <tr><td>Up to 12 months</td><td>The crown fills in and thickens; it is often the slowest area to mature</td></tr>
+                <tr><td>First 7 to 10 days</td><td>Mild redness and small crusts that settle; first wash at the clinic around day 7</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
+                <tr><td>Months 3 to 4</td><td>New growth begins, often fine and uneven at first</td></tr>
+                <tr><td>Months 6 to 9</td><td>Visible improvement in density and texture</td></tr>
+                <tr><td>Months 9 to 12</td><td>Final result for the hairline and mid-scalp; the crown can take up to 12 months</td></tr>
             </tbody>
           </table>
         </div>
@@ -224,11 +248,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Why does the crown take longer to grow?</span>
+          <span>Why does the crown take longer to show results?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Crown growth is often slower to show, and its circular pattern can make thin early growth look sparse. It usually takes up to 12 months to mature.
+          Crown growth often appears later, and its circular pattern makes thin early growth look sparse. It usually takes up to 12 months to mature.
         </div>
       </article>
 
@@ -238,7 +262,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Often, yes. Medicines help protect the native hair around the transplanted area, which keeps the result looking even.
+          Often, yes. Medicines help protect the native hair around the transplanted area, which keeps the result looking even as you age.
         </div>
       </article>
 
@@ -249,6 +273,26 @@
         </button>
         <div class="faq-a" hidden="">
           Hair transplant at IHT starts from ₹50,000. The cost depends on the number of grafts, which the surgeon confirms after examining your crown. See <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost in India</a>.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How much time off work will I need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Many patients with office jobs return within about one to two weeks, depending on how quickly redness and small crusts settle. Your surgeon advises on timing for your procedure.
         </div>
       </article>
 
@@ -328,10 +372,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why does the crown take longer to grow?",
+          "name": "Why does the crown take longer to show results?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Crown growth is often slower to show, and its circular pattern can make thin early growth look sparse. It usually takes up to 12 months to mature."
+            "text": "Crown growth often appears later, and its circular pattern makes thin early growth look sparse. It usually takes up to 12 months to mature."
           }
         },
         {
@@ -339,7 +383,7 @@
           "name": "Will I need medicines after a crown transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Often, yes. Medicines help protect the native hair around the transplanted area, which keeps the result looking even."
+            "text": "Often, yes. Medicines help protect the native hair around the transplanted area, which keeps the result looking even as you age."
           }
         },
         {
@@ -348,6 +392,22 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Hair transplant at IHT starts from ₹50,000. The cost depends on the number of grafts, which the surgeon confirms after examining your crown. See hair transplant cost in India."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much time off work will I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many patients with office jobs return within about one to two weeks, depending on how quickly redness and small crusts settle. Your surgeon advises on timing for your procedure."
           }
         }
       ]

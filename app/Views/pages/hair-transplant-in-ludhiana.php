@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.iht-cards--3{grid-template-columns:repeat(3,minmax(0,1fr))}.iht-about .iht-card{background:#fff;border-radius:12px;padding:18px 20px;border-top:4px solid #F58220;box-shadow:0 2px 10px rgba(15,24,49,.08)}.iht-about .iht-card h3{margin:0 0 6px;font:600 16.5px/1.35 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-cards .iht-card p{margin:0;font-size:14.5px;line-height:1.65;color:#374151!important}.iht-about .iht-card a{color:#d9661a!important}.iht-about .iht-callout{margin:16px 0;padding:14px 18px;border-left:4px solid #F58220;border-radius:8px;background:#fff7ea;color:#0F1831!important;font-size:15px;line-height:1.65}.iht-about .iht-callout a{color:#d9661a!important}.iht-about ol.iht-steps{padding:0!important;margin:16px 0!important}.iht-about ol.iht-steps a{color:#d9661a!important}.iht-docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:20px;margin:18px 0}.iht-about .iht-docs .iht-doc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(15,24,49,.10);display:grid;grid-template-columns:190px 1fr;min-height:240px}.iht-docs .iht-doc-img{background:#f3f4f6;overflow:hidden}.iht-docs .iht-doc-img img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}.iht-docs .iht-doc-body{padding:18px 20px}.iht-about .iht-docs .iht-doc h3{margin:0;font:700 18px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-docs .iht-doc .iht-doc-role{margin:4px 0 10px;color:#d9661a!important;font-weight:600;font-size:14px}.iht-about .iht-docs .iht-doc .iht-doc-body ul{margin:0 0 12px!important;padding-left:18px!important;display:block!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li{color:#374151!important;font-size:14px;line-height:1.6;list-style:disc!important;padding:0!important;margin:0 0 2px!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li::before{content:none!important}.iht-about .iht-docs .iht-doc-link{font-weight:600;color:#d9661a!important;text-decoration:underline}@media (max-width:640px){.iht-docs{grid-template-columns:1fr}.iht-about .iht-docs .iht-doc{grid-template-columns:120px 1fr}}.iht-clinics{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:18px 0}.iht-about .iht-clinic{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,24,49,.08);border-top:4px solid #0F1831}.iht-about .iht-clinic h3{margin:0 0 10px;font:700 17px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-clinic h3 span{display:block;font-weight:600;font-size:14px;color:#d9661a}.iht-about .iht-clinics .iht-clinic p{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:#374151!important}.iht-about .iht-clinic a{color:#0F1831!important}.iht-about .iht-clinic-near{color:#6b7280!important;font-size:13.5px!important}.iht-about a.iht-clinic-btn{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:999px;background:#F58220;color:#fff!important;font-weight:600;font-size:14px;text-decoration:none}@media (max-width:980px){.iht-cards,.iht-cards--3{grid-template-columns:1fr}}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -131,20 +131,17 @@
         <p class="cs-text">
           Each treatment below has its own page with details for Ludhiana patients.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Treatment, Who it is for" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Treatment</th><th>Who it is for</th></tr></thead>
-            <tbody>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/fue') ?>">FUE and Bio-FUE™ hair transplant</a></td><td>Most men and women with stable pattern hair loss</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/crown') ?>">Crown hair transplant</a></td><td>Thinning at the top back of the head</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/beard-transplant') ?>">Beard transplant</a></td><td>Patchy or uneven facial hair</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/female') ?>">Female hair transplant</a></td><td>Women with diagnosed, stable thinning</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/repair') ?>">Hair transplant repair</a></td><td>Patients unhappy with an earlier transplant</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/doctors') ?>">Hair transplant surgeons in Ludhiana</a></td><td>Meet the surgical team</td></tr>
-                <tr><td><a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">Hair transplant cost in Ludhiana</a></td><td>Per-graft rates, cost by graft count and EMI</td></tr>
-            </tbody>
-          </table>
+        <div class="iht-cards iht-cards--3">
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/fue') ?>">FUE and Bio-FUE™ hair transplant</a></h3><p>Follicle-by-follicle transplant for most men and women with stable pattern hair loss, with the option of IHT's trademarked Bio-FUE.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/crown') ?>">Crown hair transplant</a></h3><p>For thinning at the top back of the head, planned around the natural swirl and future hair loss.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/beard-transplant') ?>">Beard transplant</a></h3><p>For patchy or uneven facial hair, with single-hair grafts placed flat to match natural growth.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/female') ?>">Female hair transplant</a></h3><p>Diagnosis-first treatment for women with stable thinning, often without shaving the head.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/repair') ?>">Hair transplant repair</a></h3><p>An honest assessment and plan for patients unhappy with an earlier transplant.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">Hair transplant cost in Ludhiana</a></h3><p>Per-graft rates, cost by graft count, worked examples and no-cost EMI.</p></div>
         </div>
+        <p class="cs-text">
+          You can also <a href="<?= base_url('hair-transplant-in-ludhiana/doctors') ?>">meet the surgeons in Ludhiana</a> before you book.
+        </p>
 
       </div>
     </div>
@@ -348,7 +345,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="celeb-story">
   <div class="container">
 
     <h2 class="results-title">Visiting IHT in Ludhiana</h2>
@@ -360,19 +357,31 @@
     </div>
 
     <div class="cs-wrap">
+      <div class="cs-img">
+        <div class="iht-img-ph" style="aspect-ratio:1200/800"><strong>Image needed (Lovepreet)</strong><span>clinic-ludhiana-sarabha-nagar-exterior.webp</span><span>1200 × 800 px</span><em>Real photo: outside of the Sarabha Nagar clinic</em></div>
+      </div>
       <div class="cs-content">
 
         <p class="cs-text">
           IHT has two clinics in Ludhiana, both open Monday to Sunday, 10:30 am to 6:30 pm. You can choose whichever location is more convenient for your consultation, procedure and follow-up reviews. Patients from <a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a> and the Tricity reach either clinic in around two hours.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Clinic, Address" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
-            <tbody>
-                <tr><td>IHT Clinic, Ludhiana (Sarabha Nagar)</td><td>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana</td></tr>
-                <tr><td>IHT Clinic, Ludhiana (South City)</td><td>60, Canal Road, South End, Aggar Nagar, Ludhiana</td></tr>
-            </tbody>
-          </table>
+        <div class="iht-clinics">
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Ludhiana <span>Sarabha Nagar</span></h3>
+            <p><strong>Address:</strong> 51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana 141001</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">Central Ludhiana, opposite Kipps Market</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/YVDA7hQoYqQEeLEt7" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic">
+            <h3>IHT Clinic, Ludhiana <span>South City</span></h3>
+            <p><strong>Address:</strong> 60, Canal Road, South End, Aggar Nagar, Ludhiana</p>
+            <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+            <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+            <p class="iht-clinic-near">On Canal Road, South City</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/dm1sDLoYsLvfBfKB8" target="_blank" rel="noopener">Get directions</a>
+          </article>
         </div>
 
       </div>
@@ -396,15 +405,28 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
         </p>
-        <ul class="feature-list">
-          <li><strong>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon:</strong> ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of AHRS India; Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</li>
-          <li><strong>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon:</strong> MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025.</li>
-        </ul>
-        <p class="cs-text">
-          Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
-        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
         <p class="cs-text">
           Planning your hair transplant in Ludhiana? Book a consultation at the clinic or by video for a personalised graft plan. Call +91 97809 83427.
         </p>

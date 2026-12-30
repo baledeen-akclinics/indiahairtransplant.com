@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}.iht-cards--3{grid-template-columns:repeat(3,minmax(0,1fr))}.iht-about .iht-card{background:#fff;border-radius:12px;padding:18px 20px;border-top:4px solid #F58220;box-shadow:0 2px 10px rgba(15,24,49,.08)}.iht-about .iht-card h3{margin:0 0 6px;font:600 16.5px/1.35 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-cards .iht-card p{margin:0;font-size:14.5px;line-height:1.65;color:#374151!important}.iht-about .iht-card a{color:#d9661a!important}.iht-about .iht-callout{margin:16px 0;padding:14px 18px;border-left:4px solid #F58220;border-radius:8px;background:#fff7ea;color:#0F1831!important;font-size:15px;line-height:1.65}.iht-about .iht-callout a{color:#d9661a!important}.iht-about ol.iht-steps{padding:0!important;margin:16px 0!important}.iht-about ol.iht-steps a{color:#d9661a!important}.iht-docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(460px,1fr));gap:20px;margin:18px 0}.iht-about .iht-docs .iht-doc{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(15,24,49,.10);display:grid;grid-template-columns:190px 1fr;min-height:240px}.iht-docs .iht-doc-img{background:#f3f4f6;overflow:hidden}.iht-docs .iht-doc-img img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}.iht-docs .iht-doc-body{padding:18px 20px}.iht-about .iht-docs .iht-doc h3{margin:0;font:700 18px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-docs .iht-doc .iht-doc-role{margin:4px 0 10px;color:#d9661a!important;font-weight:600;font-size:14px}.iht-about .iht-docs .iht-doc .iht-doc-body ul{margin:0 0 12px!important;padding-left:18px!important;display:block!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li{color:#374151!important;font-size:14px;line-height:1.6;list-style:disc!important;padding:0!important;margin:0 0 2px!important}.iht-about .iht-docs .iht-doc .iht-doc-body ul li::before{content:none!important}.iht-about .iht-docs .iht-doc-link{font-weight:600;color:#d9661a!important;text-decoration:underline}@media (max-width:640px){.iht-docs{grid-template-columns:1fr}.iht-about .iht-docs .iht-doc{grid-template-columns:120px 1fr}}.iht-clinics{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:18px 0}.iht-about .iht-clinic{background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 2px 10px rgba(15,24,49,.08);border-top:4px solid #0F1831}.iht-about .iht-clinic h3{margin:0 0 10px;font:700 17px/1.3 Inter,sans-serif;color:#0F1831!important}.iht-about .iht-clinic h3 span{display:block;font-weight:600;font-size:14px;color:#d9661a}.iht-about .iht-clinics .iht-clinic p{margin:0 0 6px;font-size:14.5px;line-height:1.55;color:#374151!important}.iht-about .iht-clinic a{color:#0F1831!important}.iht-about .iht-clinic-near{color:#6b7280!important;font-size:13.5px!important}.iht-about a.iht-clinic-btn{display:inline-block;margin-top:8px;padding:8px 16px;border-radius:999px;background:#F58220;color:#fff!important;font-weight:600;font-size:14px;text-decoration:none}@media (max-width:980px){.iht-cards,.iht-cards--3{grid-template-columns:1fr}}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -19,7 +19,7 @@
     </nav>
 
     <h1 class="page-title">Hair Transplant in India for International Patients</h1>
-    <p class="page-sub">Planning a hair transplant in India from abroad? See how IHT's video consultation, day procedure, short stay and video follow-up work.</p>
+    <p class="page-sub">Plan from home, travel once for a day procedure and recover with video follow-up after you fly back.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -43,7 +43,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Many of IHT's patients live outside India, including NRIs visiting family and people who travel specifically for treatment. This page explains how planning works from abroad, which clinic to choose and what to expect before and after the procedure.
+          Many of IHT's patients live outside India, including NRIs visiting family and people who travel specifically for treatment. A transplant abroad raises practical questions: how to judge a clinic from a distance, how long to stay, when it is safe to fly and what happens if you have a question after returning home. This page answers each of them.
         </p>
 
       </div>
@@ -69,17 +69,12 @@
         <div class="iht-img-wide"><div class="">
         <div class="iht-img-ph" style="aspect-ratio:1200/500"><strong>Image needed (Lovepreet)</strong><span>international-patient-journey.webp</span><span>1200 × 500 px</span><em>4 steps: video consultation, plan and quote, procedure in India, video follow-up at home</em></div>
       </div></div>
-        <div class="iht-table-wrap" role="region" aria-label="Step, What happens" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Step</th><th>What happens</th></tr></thead>
-            <tbody>
-                <tr><td>1. Video consultation</td><td>Share clear photos of your scalp and your medical history. The doctor assesses your hair loss, donor area and suitability.</td></tr>
-                <tr><td>2. Plan and quote</td><td>You receive an estimate of the grafts you need, the technique and a written quote, so you can plan travel dates.</td></tr>
-                <tr><td>3. Procedure in India</td><td>The transplant is done at your chosen clinic as a day procedure. Most patients need only one or two visits in total.</td></tr>
-                <tr><td>4. Recovery at home</td><td>Aftercare instructions are explained before you leave, and follow-up check-ups are done by video.</td></tr>
-            </tbody>
-          </table>
-        </div>
+        <ol class="iht-steps">
+          <li><h3>Video consultation</h3><p>Share clear photos of your scalp from the front, top, crown and back, along with your medical history. The doctor assesses your hair loss, donor area and suitability.</p></li>
+          <li><h3>Plan and written quote</h3><p>You receive an estimate of the grafts you need, the technique and a written quote, so you can confirm the plan before you book flights.</p></li>
+          <li><h3>Procedure in India</h3><p>The transplant is done at your chosen clinic as a day procedure under local anaesthesia. Most patients need only one or two visits in total.</p></li>
+          <li><h3>Recovery at home</h3><p>Aftercare instructions are explained before you leave, and follow-up check-ups during the first year are done by video.</p></li>
+        </ol>
 
       </div>
     </div>
@@ -102,8 +97,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Choose the clinic closest to where you will stay or where you land. The <a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi clinic</a> in Greater Kailash-I suits patients flying into Delhi, the two Ludhiana clinics suit those visiting family in Punjab, and the Bangalore clinic in Indiranagar suits patients travelling to south India. Addresses and hours for all four are on <a href="<?= base_url('our-clinics') ?>">our clinics</a>.
+          Choose the clinic closest to where you land or where you will stay. All clinics are open seven days a week, which makes it easier to fit the procedure around flight schedules.
         </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi, Greater Kailash-I</a></h3><p>Suits patients flying into Delhi. Indira Gandhi International Airport is usually 45 minutes to an hour away by road.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana, two clinics</a></h3><p>Suits NRIs visiting family in Punjab, with clinics in Sarabha Nagar and South City.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore, Indiranagar</a></h3><p>Suits patients travelling to south India. Kempegowda International Airport is usually an hour to an hour and a half away.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('our-clinics') ?>">See all clinics</a></h3><p>Addresses, opening hours and directions for all four clinics.</p></div>
+        </div>
 
       </div>
     </div>
@@ -126,7 +127,15 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The cost is the same structure for every patient: a hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts you need and the technique. The quoted cost includes the surgery, the surgeon, operation theatre charges and the medication involved. No-cost EMI options are also available through Indian finance providers. See <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost in India</a> for graft-wise ranges.
+          International patients follow the same pricing as everyone else. A hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts you need and the technique.
+        </p>
+        <ul class="feature-list">
+          <li>The quoted cost includes the surgery, the surgeon's fees, operation theatre charges and the medication involved.</li>
+          <li>Your quote is confirmed in writing after the doctor reviews your photos and examines your scalp.</li>
+          <li>No-cost EMI options are available through Indian finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.</li>
+        </ul>
+        <p class="cs-text">
+          Graft-wise ranges are explained on <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost in India</a>.
         </p>
 
       </div>
@@ -150,10 +159,11 @@
       <div class="cs-content">
 
         <ul class="feature-list">
-          <li>Tell the doctor about every medicine you take, including blood thinners and supplements, so you know which to pause and when</li>
-          <li>Bring recent blood test reports if you have them, and details of any medical conditions</li>
-          <li>Plan loose, button-up clothing for the procedure day and a soft cap for the journey home</li>
-          <li>Leave a few days before any long flight home so the team can check the scalp, as advised at your consultation</li>
+          <li><strong>Medicines:</strong> tell the doctor about every medicine you take, including blood thinners and supplements, so you know which to pause and when.</li>
+          <li><strong>Reports:</strong> bring recent blood test reports if you have them, and details of any medical conditions.</li>
+          <li><strong>Clothing:</strong> wear loose, button-up clothing on the procedure day and carry a soft, loose cap for the journey.</li>
+          <li><strong>Flights:</strong> leave a few days before any long flight home so the team can check the scalp, as advised at your consultation.</li>
+          <li><strong>Earlier treatment:</strong> bring records of any earlier transplant or hair loss treatment.</li>
         </ul>
 
       </div>
@@ -165,7 +175,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">What about aftercare once you are home?</h2>
+    <h2 class="results-title">What happens after you return home?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -177,8 +187,20 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          You will receive written instructions on washing, sleeping, medicines and what is normal during healing. Check-ups during recovery are done by video, so the team can see progress and answer questions without another trip. Growth takes time: the hairline and mid-scalp usually take 9 to 12 months to mature, and the crown can take up to 12 months.
+          You will receive written instructions on washing, sleeping, medicines and what is normal during healing. Check-ups during recovery are done by video, so the team can see your progress and answer questions without another trip.
         </p>
+        <div class="iht-table-wrap" role="region" aria-label="Time after surgery, What to expect" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
+            <tbody>
+                <tr><td>First week</td><td>Mild redness and small crusts that settle gradually</td></tr>
+                <tr><td>Weeks 2 to 6</td><td>Transplanted hairs commonly shed; the follicles remain in place</td></tr>
+                <tr><td>Months 3 to 4</td><td>New growth begins</td></tr>
+                <tr><td>Months 6 to 9</td><td>Visible improvement in density</td></tr>
+                <tr><td>Months 9 to 12</td><td>Final result; the crown can take up to 12 months</td></tr>
+            </tbody>
+          </table>
+        </div>
 
       </div>
     </div>
@@ -214,17 +236,17 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Can I have the consultation before I book my flights?</span>
+          <span>Can I get a quote before I book flights?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. The video consultation and quote come first, so you can confirm the plan before you book travel.
+          Yes. The video consultation and written quote come first, so you can confirm the plan before you book travel.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Can I fly soon after a hair transplant?</span>
+          <span>When can I fly after a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
@@ -234,11 +256,31 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Will I need to come back to India for check-ups?</span>
+          <span>What if I have a problem after I fly home?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Usually not. Follow-up during recovery is done by video.
+          You can contact the team at any time, and check-ups are done by video. The doctor will advise if anything needs attention.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Are the results permanent?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Follicles taken from a stable donor area usually keep growing long term, so transplanted hair is considered permanent. Native hair around it can still thin with age, which is why medicines are often advised to protect it.
         </div>
       </article>
 
@@ -312,15 +354,15 @@
         },
         {
           "@type": "Question",
-          "name": "Can I have the consultation before I book my flights?",
+          "name": "Can I get a quote before I book flights?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The video consultation and quote come first, so you can confirm the plan before you book travel."
+            "text": "Yes. The video consultation and written quote come first, so you can confirm the plan before you book travel."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I fly soon after a hair transplant?",
+          "name": "When can I fly after a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Ask the doctor at your consultation. The advice depends on the size of your procedure and how the scalp is healing."
@@ -328,10 +370,26 @@
         },
         {
           "@type": "Question",
-          "name": "Will I need to come back to India for check-ups?",
+          "name": "What if I have a problem after I fly home?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually not. Follow-up during recovery is done by video."
+            "text": "You can contact the team at any time, and check-ups are done by video. The doctor will advise if anything needs attention."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the results permanent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Follicles taken from a stable donor area usually keep growing long term, so transplanted hair is considered permanent. Native hair around it can still thin with age, which is why medicines are often advised to protect it."
           }
         }
       ]
