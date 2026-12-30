@@ -670,7 +670,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          IHT has two clinics in Ludhiana, both open Monday to Sunday, 10:30 am to 6:30 pm. You can choose whichever location is more convenient for your consultation, procedure and follow-up reviews, and you can see the same team at either clinic. Patients from outside Ludhiana can start with a video consultation and visit for the procedure.
+          IHT has two clinics in Ludhiana, both open Monday to Sunday, 10:30 am to 6:30 pm. You can choose whichever location is more convenient for your consultation, procedure and follow-up reviews, and the team confirms the doctor and dates when you book. Patients from outside Ludhiana can start with a video consultation and visit for the procedure.
         </p>
         <div class="iht-clinics">
           <article class="iht-clinic">
@@ -835,7 +835,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Choose whichever is easier for you to reach. Consultations, procedures and follow-ups are offered at both, and the team will confirm the doctor and date when you book.
+          Choose whichever is easier for you to reach. When you book, the team confirms which doctor you will see and the dates available at that clinic.
         </div>
       </article>
 
@@ -1034,7 +1034,7 @@
           "name": "Which of the two Ludhiana clinics should I choose?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Choose whichever is easier for you to reach. Consultations, procedures and follow-ups are offered at both, and the team will confirm the doctor and date when you book."
+            "text": "Choose whichever is easier for you to reach. When you book, the team confirms which doctor you will see and the dates available at that clinic."
           }
         },
         {
