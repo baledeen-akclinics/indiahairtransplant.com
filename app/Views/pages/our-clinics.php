@@ -76,6 +76,55 @@
   </div>
 </section>
 
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results at IHT</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 <section class="internal-grey">
   <div class="container">
 
@@ -335,11 +384,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is the consultation free?</span>
+          <span>Is there a fee for the consultation?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          No. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book.
+          Yes. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book.
         </div>
       </article>
 
@@ -380,6 +429,36 @@
         </button>
         <div class="faq-a" hidden="">
           Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I have my procedure on a weekend?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. IHT's clinics are open Monday to Sunday, 10:30 am to 6:30 pm, so the procedure can be planned around your work week.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards.
         </div>
       </article>
 
@@ -437,10 +516,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is the consultation free?",
+          "name": "Is there a fee for the consultation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book."
+            "text": "Yes. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book."
           }
         },
         {
@@ -473,6 +552,30 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have my procedure on a weekend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. IHT's clinics are open Monday to Sunday, 10:30 am to 6:30 pm, so the procedure can be planned around your work week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See hair transplant on EMI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards."
           }
         }
       ]

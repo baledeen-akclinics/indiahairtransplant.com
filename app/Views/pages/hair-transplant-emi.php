@@ -72,6 +72,55 @@
   </div>
 </section>
 
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results at IHT</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 <section class="internal-grey">
   <div class="container">
 
@@ -289,6 +338,87 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Cost per graft by technique</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          At IHT, a hair transplant starts from ₹50,000. The cost depends mainly on the number of grafts you need and the technique, and the final figure is shared after a consultation, once the doctor understands your requirements and expectations. No-cost EMI is available.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Technique, Per graft, Good to know" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>Per graft</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>₹40 to ₹70</td><td>Follicles taken individually from the donor area, leaving no linear scar</td></tr>
+                <tr><td>Bio-FUE™</td><td>₹40 to ₹90</td><td>IHT's trademarked approach, adding growth factor support to FUE</td></tr>
+                <tr><td>Unshaven FUE</td><td>₹80 to ₹120</td><td>Extracted and implanted without shaving the head, for a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Cost by graft count and worked examples are in the <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Every IHT plan is made and led by experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua, who have each served as president of leading hair restoration bodies and together developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">To find out which EMI plan suits you, <a href="<?= base_url('contact-us') ?>">book a consultation</a> with IHT Clinic.</p>
@@ -362,6 +492,36 @@
         </button>
         <div class="faq-a" hidden="">
           No. The doctor recommends the same plan however you choose to pay.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>What is the starting cost of a hair transplant at IHT?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts and the technique, and the final figure is shared after a consultation.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I start with a video consultation?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I have my procedure on a weekend?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. IHT's clinics are open Monday to Sunday, 10:30 am to 6:30 pm, so the procedure can be planned around your work week.
         </div>
       </article>
 
@@ -461,6 +621,30 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. The doctor recommends the same plan however you choose to pay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the starting cost of a hair transplant at IHT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts and the technique, and the final figure is shared after a consultation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start with a video consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I have my procedure on a weekend?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. IHT's clinics are open Monday to Sunday, 10:30 am to 6:30 pm, so the procedure can be planned around your work week."
           }
         }
       ]
