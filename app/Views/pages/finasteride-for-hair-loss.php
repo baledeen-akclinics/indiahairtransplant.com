@@ -188,7 +188,7 @@
           A <a href="<?= base_url('hair-transplant') ?>">hair transplant</a> moves follicles that resist DHT, but it does not protect the native hair around them. If that hair keeps thinning, the result can look uneven over time, with transplanted hair standing alone. This is why the doctor may suggest finasteride before or after surgery. Whether you need it, and for how long, is a decision made with your doctor based on your age, stage of hair loss and health.
         </p>
         <p class="cs-text">
-          Finasteride is often compared with <a href="<?= base_url('minoxidil-for-hair-loss') ?>">minoxidil</a>, and the two are sometimes used together because they work in different ways:
+          Finasteride vs minoxidil is one of the most common questions patients ask. The two are sometimes used together because they work in different ways, as the comparison with <a href="<?= base_url('minoxidil-for-hair-loss') ?>">minoxidil</a> below shows:
         </p>
         <div class="iht-table-wrap" role="region" aria-label=", Finasteride, Minoxidil" tabindex="0">
           <table class="iht-cost-table">

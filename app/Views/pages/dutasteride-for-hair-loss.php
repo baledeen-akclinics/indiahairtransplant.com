@@ -76,7 +76,7 @@
 <section class="celeb-story">
   <div class="container">
 
-    <h2 class="results-title">How does dutasteride compare with finasteride?</h2>
+    <h2 class="results-title">Dutasteride vs finasteride: how do they compare?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
