@@ -5,7 +5,7 @@
 return [
     'hair-transplant-services' => ['Hair Transplant and Hair Loss Treatments | IHT', 'Every hair transplant procedure, technique and hair loss treatment at IHT in one place, from FUE and Bio-FUE to PRP, GFC and medicines.'],
     'hair-transplant-locations' => ['Hair Transplant Locations and Clinics | IHT', 'IHT has clinics in Delhi, Ludhiana and Bangalore and treats patients from across India and abroad. Find your nearest clinic and plan your visit.'],
-    'our-clinics' => ['IHT Clinics in Delhi, Ludhiana and Bangalore', 'Addresses, opening hours and directions for IHT\'s four hair transplant clinics in Delhi, Ludhiana and Bangalore, and what to expect on your first visit.'],
+    'our-clinics' => ['IHT Hair Transplant Clinics: Delhi, Ludhiana, Bangalore', 'Addresses, opening hours and directions for IHT\'s four hair transplant clinics in Delhi, Ludhiana and Bangalore, and what to expect on your first visit.'],
     'international-patients' => ['Hair Transplant in India for International Patients | IHT', 'Hair transplant medical tourism in India: video consultation from home, a day procedure at IHT, a short stay and video follow-up after you fly back.'],
     'hair-transplant-emi' => ['Hair Transplant on No-Cost EMI | IHT', 'Spread the cost of your hair transplant with no-cost EMI through Bajaj Finance and other finance providers at IHT. See how it works and what is included.'],
     'bio-fue-hair-transplant' => ['Bio-FUE™ Hair Transplant: How It Works | IHT', 'Bio-FUE is IHT\'s trademarked hair transplant approach, combining FUE with growth factor support for the grafts. See how it works and who it suits.'],
