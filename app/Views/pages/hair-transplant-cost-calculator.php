@@ -582,7 +582,7 @@
         <div class="hcc2-factor">
           <div class="hcc2-factor-ico">&#128205;</div>
           <h3 class="hcc2-factor-title">City of treatment</h3>
-          <p class="hcc2-factor-text"><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a> and <a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a> typically have higher per-graft rates than <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a>. Clinical quality at IHT is consistent across all three.</p>
+          <p class="hcc2-factor-text"><a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">Delhi</a> and <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">Bangalore</a> typically have higher per-graft rates than <a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">Ludhiana</a>. Clinical quality at IHT is consistent across all three.</p>
         </div>
         <div class="hcc2-factor">
           <div class="hcc2-factor-ico">&#128138;</div>
@@ -677,7 +677,7 @@
         <span class="hcc2-divider-cross">&#10010;</span>
         <span class="hcc2-divider-line"></span>
       </div>
-      <p class="hcc2-sec-sub">Every IHT patient receives a written cost breakdown before making any decision. No hidden charges, no intraoperative surprises.</p>
+      <p class="hcc2-sec-sub">Every IHT patient is told the expected cost after a consultation, before making any decision. No hidden charges, no intraoperative surprises.</p>
 
       <div class="hcc2-diff-grid">
         <div class="hcc2-diff-item">
@@ -702,7 +702,7 @@
         </div>
         <div class="hcc2-diff-item">
           <div class="hcc2-diff-ico">&#128200;</div>
-          <div><p class="hcc2-diff-title">Assessment before commitment</p><p class="hcc2-diff-text">Scalp analysis, donor assessment, hairline planning, and a written cost estimate are all provided before any decision is made.</p></div>
+          <div><p class="hcc2-diff-title">Assessment before commitment</p><p class="hcc2-diff-text">Scalp analysis, donor assessment, hairline planning, and a cost estimate are all provided before any decision is made.</p></div>
         </div>
       </div>
     </div>
@@ -777,7 +777,7 @@
     <div class="hcc2-wrap">
       <div class="hcc2-dark-cta">
         <h2>Get a precise cost estimate for your case</h2>
-        <p>Every hair loss case is different. The only way to get a genuinely accurate cost is a personal consultation where a surgeon evaluates your scalp, donor area, and graft requirements, then gives you a written estimate with zero obligation.</p>
+        <p>Every hair loss case is different. The only way to get a genuinely accurate cost is a personal consultation where a surgeon evaluates your scalp, donor area, and graft requirements, then explains the expected cost with no obligation.</p>
         <div class="hcc2-dark-btns">
           <button class="hcc2-dbtn-p iht-popup-btn" data-popup="consult">Book a consultation</button>
           <a class="hcc2-dbtn-o" href="<?= base_url('hair-transplant-cost') ?>">Full cost breakdown &rarr;</a>

@@ -51,7 +51,7 @@
     <div class="ft-col">
       <h4>Our Techniques</h4>
       <ul class="ft-list">
-        <li><a href="#">Bio-FUE Hair Transplant</a></li>
+        <li><a href="<?= base_url('bio-fue-hair-transplant') ?>">Bio-FUE Hair Transplant</a></li>
         <li><a href="<?= base_url('unshaven-hair-transplant') ?>">Unshaven FUE Hair Transplant</a></li>
         <li><a href="<?= base_url('fue-hair-transplant') ?>">FUE Hair Transplant</a></li>
         <li><a href="<?= base_url('fut-hair-transplant') ?>">FUT Hair Transplant</a></li>
@@ -65,7 +65,7 @@
       <ul class="ft-list">
         <li><a href="<?= base_url('hair-transplant-cost') ?>">Hair Transplant Cost in India</a></li>
         <li><a href="<?= base_url('hair-transplant-cost-calculator') ?>">Graft Calculator</a></li>
-        <li><a href="#">EMI on Hair Transplant</a></li>
+        <li><a href="<?= base_url('hair-transplant-emi') ?>">EMI on Hair Transplant</a></li>
         <li><a href="<?= base_url('faqs') ?>">Hair Transplant FAQs</a></li>
         <li><a href="#">Hair Transplant Videos &amp; Results</a></li>
       </ul>
@@ -111,6 +111,20 @@
     <a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a>
     <a href="<?= base_url('hair-transplant-in-meerut') ?>">Meerut</a>
     <a href="<?= base_url('hair-transplant-in-agra') ?>">Agra</a>
+    <a href="<?= base_url('hair-transplant-in-ghaziabad') ?>">Ghaziabad</a>
+    <a href="<?= base_url('hair-transplant-in-dehradun') ?>">Dehradun</a>
+    <a href="<?= base_url('hair-transplant-in-haridwar') ?>">Haridwar</a>
+    <a href="<?= base_url('hair-transplant-in-roorkee') ?>">Roorkee</a>
+    <a href="<?= base_url('hair-transplant-in-saharanpur') ?>">Saharanpur</a>
+    <a href="<?= base_url('hair-transplant-in-lucknow') ?>">Lucknow</a>
+    <a href="<?= base_url('hair-transplant-in-chennai') ?>">Chennai</a>
+    <a href="<?= base_url('hair-transplant-in-hyderabad') ?>">Hyderabad</a>
+    <a href="<?= base_url('hair-transplant-in-kochi') ?>">Kochi</a>
+    <a href="<?= base_url('hair-transplant-in-ahmedabad') ?>">Ahmedabad</a>
+    <a href="<?= base_url('hair-transplant-in-surat') ?>">Surat</a>
+    <a href="<?= base_url('hair-transplant-in-indore') ?>">Indore</a>
+    <a href="<?= base_url('hair-transplant-in-patna') ?>">Patna</a>
+    <a href="<?= base_url('hair-transplant-in-guwahati') ?>">Guwahati</a>
   </nav>
 </section>
 

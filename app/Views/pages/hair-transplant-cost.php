@@ -168,7 +168,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a></td>
+        <td><a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">Delhi</a></td>
         <td>Rs. 50,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
@@ -178,7 +178,7 @@
         <td>Rs. 4,50,000+</td>
       </tr>
       <tr>
-        <td><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a></td>
+        <td><a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">Bangalore</a></td>
         <td>Rs. 50,000</td>
         <td>Rs. 4,00,000+</td>
       </tr>
@@ -188,7 +188,7 @@
         <td>Rs. 3,50,000+</td>
       </tr>
       <tr>
-        <td><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></td>
+        <td><a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">Ludhiana</a></td>
         <td>Rs. 50,000</td>
         <td>Rs. 3,00,000+</td>
       </tr>

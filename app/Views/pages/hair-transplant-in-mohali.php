@@ -241,7 +241,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. The final cost depends on your requirements and is shared after a consultation, once the doctor understands your needs and expectations.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -335,7 +335,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -360,7 +360,7 @@
 
         <ul class="feature-list">
           <li>Ask who plans your hairline and performs the key surgical steps</li>
-          <li>Ask for your graft count and per-graft rate in writing</li>
+          <li>Ask for your graft count and how the per-graft rate applies to you</li>
           <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
           <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
           <li>Avoid pressure to book on the same day with a time-limited discount</li>

@@ -165,7 +165,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. The final cost depends on your requirements and is shared after a consultation, once the doctor understands your needs and expectations.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -265,7 +265,7 @@
           <table class="iht-cost-table">
             <thead><tr><th>A complete quote states</th><th>Why it matters</th></tr></thead>
             <tbody>
-                <tr><td>The planned graft count, in writing</td><td>A package price without a graft count cannot be compared with anything</td></tr>
+                <tr><td>The planned graft count</td><td>A package price without a graft count cannot be compared with anything</td></tr>
                 <tr><td>The rate per graft and the technique</td><td>FUE, Bio-FUE™ and unshaven FUE are priced differently</td></tr>
                 <tr><td>Surgeon's fees, operation theatre charges and medication</td><td>A low headline figure can leave these out</td></tr>
                 <tr><td>Who performs each surgical step</td><td>The person extracting and placing grafts affects how many survive</td></tr>
@@ -337,7 +337,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -498,7 +498,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Ask every clinic for the planned graft count in writing, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included.
+          Ask every clinic for the planned graft count, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included.
         </div>
       </article>
 
@@ -672,7 +672,7 @@
           "name": "How do I compare a package price with a per-graft price?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ask every clinic for the planned graft count in writing, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included."
+            "text": "Ask every clinic for the planned graft count, then divide the total by the grafts. Check whether surgeon's fees, operation theatre charges and medication are included."
           }
         },
         {

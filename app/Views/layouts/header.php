@@ -95,6 +95,7 @@
           <ul class="dd-list">
             <li><a href="<?= base_url('hair-transplant-cost') ?>">Hair Transplant Cost in India</a></li>
             <li><a href="<?= base_url('hair-transplant-cost-calculator') ?>">Graft Calculator</a></li>
+            <li><a href="<?= base_url('hair-transplant-emi') ?>">EMI on Hair Transplant</a></li>
             <li><a href="<?= base_url('faqs') ?>">Hair Transplant FAQs</a></li>
             <li><a href="<?= base_url('hair-transplant-safety-and-recovery') ?>">Hair Transplant Safety &amp; Recovery</a></li>
           </ul>
@@ -106,6 +107,7 @@
         <a href="#">Our Techniques <span class="caret">▾</span></a>
         <div class="dd">
           <ul class="dd-list">
+            <li><a href="<?= base_url('bio-fue-hair-transplant') ?>">Bio-FUE Hair Transplant</a></li>
             <li><a href="<?= base_url('unshaven-hair-transplant') ?>">Unshaven FUE Hair Transplant</a></li>
             <li><a href="<?= base_url('fue-hair-transplant') ?>">FUE Hair Transplant</a></li>
             <li><a href="<?= base_url('fut-hair-transplant') ?>">FUT Hair Transplant</a></li>
@@ -158,8 +160,8 @@
               <button class="dd-toggle" type="button">Medications</button>
               <ul class="dd-sub">
                 <li><a href="<?= base_url('minoxidil-for-hair-loss') ?>">Minoxidil</a></li>
-                <li><a href="#">Finasteride</a></li>
-                <li><a href="#">Dutasteride</a></li>
+                <li><a href="<?= base_url('finasteride-for-hair-loss') ?>">Finasteride</a></li>
+                <li><a href="<?= base_url('dutasteride-for-hair-loss') ?>">Dutasteride</a></li>
               </ul>
             </li>
 
@@ -230,8 +232,8 @@
                 <li><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a></li>
                 <li><a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a></li>
                 <li><a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a></li>
-                <li><a href="<?= base_url('hair-transplant-in-gurgaon') ?>">Gurgaon</a></li>
-                <li><a href="<?= base_url('hair-transplant-in-chandigarh') ?>">Chandigarh</a></li>
+                <li><a href="<?= base_url('our-clinics') ?>">Our Clinics</a></li>
+                <li><a href="<?= base_url('hair-transplant-locations') ?>">All Locations</a></li>
               </ul>
             </li>
           </ul>
@@ -289,7 +291,7 @@
       <div class="msub">
         <a class="mitem" href="<?= base_url('hair-transplant-cost') ?>"><span class="label">Hair Transplant Cost in India</span></a>
         <a class="mitem" href="<?= base_url('hair-transplant-cost-calculator') ?>"><span class="label">Graft Calculator</span></a>
-        <a class="mitem" href="#"><span class="label">EMI on Hair Transplant</span></a>
+        <a class="mitem" href="<?= base_url('hair-transplant-emi') ?>"><span class="label">EMI on Hair Transplant</span></a>
         <a class="mitem" href="<?= base_url('faqs') ?>"><span class="label">Hair Transplant FAQs</span></a>
         <a class="mitem" href="<?= base_url('hair-transplant-safety-and-recovery') ?>"><span class="label">Hair Transplant Safety &amp; Recovery</span></a>
       </div>
@@ -300,7 +302,7 @@
         <button class="expander" type="button" aria-label="Expand Our Techniques" aria-expanded="false">▾</button>
       </div>
       <div class="msub">
-        <a class="mitem" href="#"><span class="label">Bio-FUE Hair Transplant</span></a>
+        <a class="mitem" href="<?= base_url('bio-fue-hair-transplant') ?>"><span class="label">Bio-FUE Hair Transplant</span></a>
         <a class="mitem" href="<?= base_url('unshaven-hair-transplant') ?>"><span class="label">Unshaven FUE Hair Transplant</span></a>
         <a class="mitem" href="<?= base_url('fue-hair-transplant') ?>"><span class="label">FUE Hair Transplant</span></a>
         <a class="mitem" href="<?= base_url('fut-hair-transplant') ?>"><span class="label">FUT Hair Transplant</span></a>
@@ -354,8 +356,8 @@
         </div>
         <div class="msub">
           <a class="mitem" href="<?= base_url('minoxidil-for-hair-loss') ?>"><span class="label">Minoxidil</span></a>
-          <a class="mitem" href="#"><span class="label">Finasteride</span></a>
-          <a class="mitem" href="#"><span class="label">Dutasteride</span></a>
+          <a class="mitem" href="<?= base_url('finasteride-for-hair-loss') ?>"><span class="label">Finasteride</span></a>
+          <a class="mitem" href="<?= base_url('dutasteride-for-hair-loss') ?>"><span class="label">Dutasteride</span></a>
         </div>
 
         <div class="mitem mhas-sub">
@@ -428,8 +430,8 @@
           <a class="mitem" href="<?= base_url('hair-transplant-in-delhi') ?>"><span class="label">Delhi</span></a>
           <a class="mitem" href="<?= base_url('hair-transplant-in-ludhiana') ?>"><span class="label">Ludhiana</span></a>
           <a class="mitem" href="<?= base_url('hair-transplant-in-bangalore') ?>"><span class="label">Bangalore</span></a>
-          <a class="mitem" href="<?= base_url('hair-transplant-in-gurgaon') ?>"><span class="label">Gurgaon</span></a>
-          <a class="mitem" href="<?= base_url('hair-transplant-in-chandigarh') ?>"><span class="label">Chandigarh</span></a>
+          <a class="mitem" href="<?= base_url('our-clinics') ?>"><span class="label">Our Clinics</span></a>
+          <a class="mitem" href="<?= base_url('hair-transplant-locations') ?>"><span class="label">All Locations</span></a>
         </div>
       </div>
 

@@ -167,7 +167,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. The final cost depends on your requirements and is shared after a consultation, once the doctor understands your needs and expectations.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -306,7 +306,7 @@
             <thead><tr><th>Stage</th><th>What happens</th><th>Where</th></tr></thead>
             <tbody>
                 <tr><td>Assessment</td><td>Video consultation, scalp photographs and an initial graft estimate</td><td>From home</td></tr>
-                <tr><td>Written plan</td><td>Graft count, technique and cost confirmed before you travel</td><td>From home</td></tr>
+                <tr><td>Treatment plan</td><td>Graft count, technique and expected cost discussed before you travel</td><td>From home</td></tr>
                 <tr><td>Procedure day</td><td>A day procedure under local anaesthesia</td><td>At the clinic</td></tr>
                 <tr><td>Journey home</td><td>The same evening, or after resting overnight if you prefer</td><td>Your choice</td></tr>
                 <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12</td><td>By video where suitable</td></tr>
@@ -338,7 +338,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -363,7 +363,7 @@
 
         <ul class="feature-list">
           <li>Ask who plans your hairline and performs the key surgical steps</li>
-          <li>Ask for your graft count and per-graft rate in writing</li>
+          <li>Ask for your graft count and how the per-graft rate applies to you</li>
           <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
           <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
           <li>Avoid pressure to book on the same day with a time-limited discount</li>
@@ -536,7 +536,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video.
+          Most patients need only one or two visits. The assessment, planning and follow-ups can be done by video.
         </div>
       </article>
 
@@ -708,7 +708,7 @@
           "name": "How many visits will I need from Agra?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video."
+            "text": "Most patients need only one or two visits. The assessment, planning and follow-ups can be done by video."
           }
         },
         {
