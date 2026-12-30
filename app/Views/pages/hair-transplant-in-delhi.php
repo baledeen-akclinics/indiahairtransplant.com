@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Hair Transplant in Delhi</h1>
-    <p class="page-sub">Doctor-led hair restoration at IHT in Greater Kailash-I, open seven days a week.</p>
+    <p class="page-sub">Doctor-led hair transplant in South Delhi at IHT Greater Kailash-I, open seven days a week.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -30,7 +30,13 @@
   <div class="container">
     <div class="cs-wrap">
       <div class="cs-content">
-        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>IHT's Delhi clinic in Greater Kailash-I offers hair transplants using FUE, Bio-FUE™ and unshaven FUE, along with crown, hairline, beard and female hair restoration. Treatment is planned and performed by experienced surgeons under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). The clinic is open seven days a week.</p></div>
+        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>A hair transplant in Delhi at IHT starts from ₹50,000, with the final cost depending on the number of grafts and the technique. IHT's Delhi clinic in Greater Kailash-I offers FUE, Bio-FUE™ and unshaven FUE for the hairline, crown, beard and female hair loss. Every plan is doctor-led, under the clinical leadership of Dr Kapil Dua, Past President of the ISHRS, and the clinic is open seven days a week.</p></div>
+        <p class="cs-text">
+          Searching for a hair transplant in Delhi brings up a long list of options, from small set-ups to large hospital groups, with prices that can differ several times over for what looks like the same procedure. Finding the best hair transplant clinic in Delhi for you comes down to the things that shape the result: an experienced, qualified hair transplant surgeon who designs your hairline and leads the surgery, a technique suited to your hair such as FUE or Bio-FUE™, honest advice on whether you are ready for surgery, and a clear explanation of how many grafts you need and why. Transplanted follicles come from the back and sides of the head, where hair is usually resistant to pattern hair loss, so they tend to keep growing long term. That only works well when the donor area is protected and the hair around the transplant is looked after too.
+        </p>
+        <p class="cs-text">
+          IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market in South Delhi, and is open Monday to Sunday. Consultations and procedures are planned by doctors, under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS), and Dr Aman Dua, Past President of AHRS India, who together developed IHT's trademarked Bio-FUE™ technique. Patients reach the clinic from across Delhi and NCR, and from cities as far as Lucknow, Jaipur and Dehradun.
+        </p>
       </div>
     </div>
   </div>
@@ -88,7 +94,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair transplant in Delhi at IHT</h2>
+    <h2 class="results-title">Why patients choose IHT for a hair transplant in Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -100,11 +106,16 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Delhi offers patients one of the widest choices of hair transplant clinics in the country, from small set-ups to large hospital groups. IHT's Delhi clinic is in Greater Kailash-I, a residential area of South Delhi known for its M Block Market, and is open seven days a week.
+          A natural result depends on decisions made before the first graft is moved. These are the parts of the process IHT's Delhi team focuses on for every patient.
         </p>
-        <p class="cs-text">
-          With so much choice, the most useful way to compare clinics is on what shapes your result: who performs your surgery, whether surgery is the right step yet and how your long-term hair loss will be managed. Patients also travel to this clinic from <a href="<?= base_url('hair-transplant-in-gurgaon') ?>">Gurgaon</a>, Noida, Ghaziabad, Meerut and further afield.
-        </p>
+        <div class="iht-cards iht-cards--3">
+          <div class="iht-card"><h3>Doctor-led planning</h3><p>Your diagnosis, hairline design and graft plan are made by a doctor, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua.</p></div>
+          <div class="iht-card"><h3>Bio-FUE™</h3><p>IHT's trademarked technique, developed by Dr Kapil Dua and Dr Aman Dua, adds customised tools and growth factor support to FUE.</p></div>
+          <div class="iht-card"><h3>Lifetime donor planning</h3><p>Grafts are planned around the donor hair you have over your lifetime, not one session, to avoid a thin patch at the back of the head.</p></div>
+          <div class="iht-card"><h3>Natural hairline design</h3><p>Hairlines are designed to suit your face and age, with fine single-hair grafts at the front placed at natural angles.</p></div>
+          <div class="iht-card"><h3>Care beyond surgery</h3><p>Medicines, PRP and GFC are used where suitable to protect the hair around the transplant, so the result keeps looking natural.</p></div>
+          <div class="iht-card"><h3>Open seven days</h3><p>Consultations and procedures run Monday to Sunday, 10:30 am to 6:30 pm, and you can start with a video consultation.</p></div>
+        </div>
 
       </div>
     </div>
@@ -115,7 +126,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Treatments at IHT Delhi</h2>
+    <h2 class="results-title">Hair transplant treatments at IHT Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -127,7 +138,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Each treatment below has its own page with details for Delhi patients.
+          Each treatment below has its own page with details for Delhi patients, including who it suits, how it is planned and what recovery involves.
         </p>
         <div class="iht-cards iht-cards--3">
           <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-delhi/fue') ?>">FUE and Bio-FUE™ hair transplant</a></h3><p>Follicle-by-follicle transplant for most men and women with stable pattern hair loss, with the option of IHT's trademarked Bio-FUE.</p></div>
@@ -138,7 +149,7 @@
           <div class="iht-card"><h3><a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">Hair transplant cost in Delhi</a></h3><p>Per-graft rates, cost by graft count, worked examples and no-cost EMI.</p></div>
         </div>
         <p class="cs-text">
-          You can also <a href="<?= base_url('hair-transplant-in-delhi/doctors') ?>">meet the surgeons in Delhi</a> before you book.
+          You can also <a href="<?= base_url('hair-transplant-in-delhi/doctors') ?>">meet the hair transplant surgeons in Delhi</a> before you book.
         </p>
 
       </div>
@@ -183,10 +194,10 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="celeb-story-white">
   <div class="container">
 
-    <h2 class="results-title">Is a hair transplant right for you yet?</h2>
+    <h2 class="results-title">Is a hair transplant right for you?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -195,26 +206,18 @@
     </div>
 
     <div class="cs-wrap">
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/fue-hair-transplant-candidate.png') ?>" alt="Doctor assessing a patient's scalp and donor area before a hair transplant at IHT">
+      </div>
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp, a good donor area, good general health and realistic expectations. Published guidance on surgical candidacy also identifies situations where surgery should be delayed or avoided.
+          Not everyone who searches for a hair transplant in Delhi needs one now. A transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp, a good donor area at the back and sides of the head, good general health and realistic expectations. Early or still-active hair loss often responds to medicines or PRP first, and surgery is planned once the pattern is clearer. Understanding the cause of your <a href="<?= base_url('hair-loss') ?>">hair loss</a> is always the first step.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Usually a good fit, Usually better to wait or reconsider" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Usually a good fit</th><th>Usually better to wait or reconsider</th></tr></thead>
-            <tbody>
-                <tr><td>Patterned hair loss at the hairline, temples or mid-scalp</td><td>Diffuse thinning across the whole scalp, including the donor area</td></tr>
-                <tr><td>Dense, stable hair at the back and sides of the head</td><td>A weak or thinning donor area</td></tr>
-                <tr><td>Hair loss that has slowed or is being treated medically</td><td>Rapid, ongoing hair loss that has not yet been assessed</td></tr>
-                <tr><td>Age 25 or over, with a predictable pattern</td><td>Under 25, when future hair loss is harder to predict</td></tr>
-                <tr><td>Healthy scalp</td><td>Active scalp conditions or scarring alopecia that need diagnosis first</td></tr>
-            </tbody>
-          </table>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Usually a good fit</h3><p>Patterned hair loss at the hairline, temples, mid-scalp or crown; dense, stable hair at the back and sides; hair loss that has slowed or is being treated; age 25 or over, with a predictable pattern.</p></div>
+          <div class="iht-card"><h3>Usually better to wait or reconsider</h3><p>Diffuse thinning across the whole scalp, a weak or thinning donor area, rapid hair loss that has not been assessed, or scalp conditions and scarring alopecia that need diagnosis first.</p></div>
         </div>
-        <p class="cs-text">
-          If you are not yet a candidate, medical treatment comes first. Understanding the cause of your <a href="<?= base_url('hair-loss') ?>">hair loss</a> is always the first step, and surgery can be planned later when the pattern is clearer.
-        </p>
 
       </div>
     </div>
@@ -225,7 +228,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">What happens on the day of your procedure</h2>
+    <h2 class="results-title">How many grafts do you need for a hair transplant in Delhi?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -237,21 +240,151 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant at IHT's Delhi clinic is a day procedure under local anaesthesia, and you go home the same day.
+          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. Doctors describe male pattern hair loss with the Norwood scale, and the ranges below are commonly used totals for a complete restoration. Larger totals are often planned across two sessions, and your own graft count is worked out at your consultation.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Step, What happens" tabindex="0">
+        <div class="iht-norwood">
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-3.webp') ?>" alt="Norwood stage 2A to 3 hair loss pattern" width="143" height="196"><h3>Norwood 2A to 3</h3><p>Hairline and temples</p><span>1,400 to 2,400 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-4.webp') ?>" alt="Norwood stage 3 vertex hair loss pattern" width="143" height="196"><h3>Norwood 3 vertex</h3><p>Hairline and crown</p><span>1,800 to 3,200 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-5.webp') ?>" alt="Norwood stage 4 hair loss pattern" width="143" height="196"><h3>Norwood 4</h3><p>Front, mid-scalp and crown</p><span>2,200 to 3,800 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-6.webp') ?>" alt="Norwood stage 5 hair loss pattern" width="143" height="196"><h3>Norwood 5</h3><p>Front, mid-scalp and crown</p><span>2,600 to 4,500 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-7.webp') ?>" alt="Norwood stage 6 hair loss pattern" width="143" height="196"><h3>Norwood 6</h3><p>Most of the top of the scalp</p><span>3,000 to 5,600 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-8.webp') ?>" alt="Norwood stage 7 hair loss pattern" width="143" height="196"><h3>Norwood 7</h3><p>Most of the top of the scalp</p><span>4,500 to 6,000 grafts</span></div>
+        </div>
+        <p class="cs-text">
+          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">How much does a hair transplant cost in Delhi?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          At IHT, a hair transplant in Delhi starts from ₹50,000. The cost depends mainly on the number of grafts you need and the technique, so two people with different stages of hair loss will receive different figures. The final cost is shared after a consultation, once the doctor understands your requirements and expectations.
+        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Starts from ₹50,000</h3><p>Smaller areas, such as a hairline correction, sit at the lower end; extensive hair loss needs more grafts.</p></div>
+          <div class="iht-card"><h3>Based on your grafts</h3><p>Your cost follows your graft count and technique, so you can compare clinics fairly.</p></div>
+          <div class="iht-card"><h3>No-cost EMI</h3><p>Monthly instalments are available through finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.</p></div>
+          <div class="iht-card"><h3>Full cost breakdown</h3><p>Per-graft rates, cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">hair transplant cost in Delhi</a>.</p></div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="celeb-story">
+  <div class="container">
+
+    <h2 class="results-title">How your hair transplant is planned at IHT Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/hairline-design-and-donor-area.png') ?>" alt="Surgeon planning a natural hairline and checking the donor area at IHT">
+      </div>
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A good result is decided long before the procedure day. At IHT Delhi, planning starts with a doctor's diagnosis of your hair loss, followed by a hair analysis test, a check of your donor area and a discussion of what is realistic for your age and stage of hair loss. The surgeon then designs a hairline that suits your face, works out how many grafts your donor area can safely provide over your lifetime and confirms the technique and expected cost.
+        </p>
+        <ul class="feature-list">
+          <li><strong>Medical review:</strong> conditions such as diabetes, blood pressure or thyroid disorders are checked, because they can affect healing.</li>
+          <li><strong>Medicines:</strong> blood thinners, supplements and topical minoxidil are reviewed, and paused before surgery where advised.</li>
+          <li><strong>Before the day:</strong> avoid alcohol and smoking, wash your hair the day before and eat a normal meal on the morning of the procedure.</li>
+          <li><strong>What to wear:</strong> a loose, button-up top, so nothing needs to be pulled over your head afterwards.</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What happens on the day of your hair transplant?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A hair transplant at IHT's Delhi clinic is a day procedure under local anaesthesia, so you are awake, can take breaks and go home the same day. The length of the day depends on the number of grafts planned, and your team will tell you what to expect when your plan is confirmed.
+        </p>
+        <ol class="iht-steps">
+          <li><h3>Arrival and checks</h3><p>Consent, photographs and a final review of your plan.</p></li>
+          <li><h3>Hairline design</h3><p>Your surgeon marks the hairline and the areas to be treated.</p></li>
+          <li><h3>Local anaesthesia</h3><p>A numbing gel, then local anaesthetic. After a few minutes of stinging, you feel pressure rather than pain.</p></li>
+          <li><h3>Extraction and implantation</h3><p>Grafts are taken from the back and sides of the head and placed at planned angles and density. This usually takes 4 to 8 hours.</p></li>
+          <li><h3>Aftercare briefing</h3><p>Washing, sleeping and medication instructions before you go home the same day.</p></li>
+        </ol>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Planning your hair transplant around Delhi's seasons</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A hair transplant can be done at any time of year, but Delhi's weather affects how comfortable the first weeks of recovery feel. In those weeks, the scalp should be kept out of direct sun, away from heavy sweating and clean, and the doctor may advise a loose cap outdoors.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Season, Approximate months, Recovery notes" tabindex="0">
           <table class="iht-cost-table">
-            <thead><tr><th>Step</th><th>What happens</th></tr></thead>
+            <thead><tr><th>Season</th><th>Approximate months</th><th>Recovery notes</th></tr></thead>
             <tbody>
-                <tr><td>Arrival and checks</td><td>Consent, photographs and a final review of your plan</td></tr>
-                <tr><td>Hairline design</td><td>Your surgeon marks the hairline and the areas to be treated</td></tr>
-                <tr><td>Local anaesthesia</td><td>The donor and recipient areas are numbed</td></tr>
-                <tr><td>Graft extraction</td><td>Follicular units are taken from the back and sides of the head</td></tr>
-                <tr><td>Implantation</td><td>Grafts are placed into the thinning areas at planned angles and density</td></tr>
-                <tr><td>Aftercare briefing</td><td>Washing, sleeping and medication instructions before you leave</td></tr>
+                <tr><td>Winter</td><td>November to February</td><td>Comfortable for recovery; on smoggy days, cover the scalp with a loose cap outdoors</td></tr>
+                <tr><td>Spring</td><td>March</td><td>Usually comfortable; heat builds through April</td></tr>
+                <tr><td>Summer</td><td>April to June</td><td>Very hot; avoid sun and sweating and travel early in the day</td></tr>
+                <tr><td>Monsoon</td><td>July to September</td><td>Humid; keep the scalp dry and clean</td></tr>
             </tbody>
           </table>
         </div>
+        <p class="cs-text">
+          Your doctor gives aftercare instructions suited to the season when your plan is confirmed.
+        </p>
 
       </div>
     </div>
@@ -286,7 +419,7 @@
           </table>
         </div>
         <p class="cs-text">
-          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment-in-delhi') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+          Many patients with office jobs return to work within about one to two weeks, once redness and small crusts settle. Follow-up reviews during the year can be at the clinic or by video.
         </p>
 
       </div>
@@ -298,7 +431,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">How much does a hair transplant cost in Delhi?</h2>
+    <h2 class="results-title">Treatments that protect your hair after a transplant</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -310,8 +443,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts you need and the technique, and the final figure is shared after a consultation, once the doctor understands your requirements and expectations. No-cost EMI is available. Per-graft rates, cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">hair transplant cost in Delhi</a>.
+          A transplant restores hair where it has been lost, but pattern hair loss can continue in the native hair around it. Medical treatment helps protect that hair, so the result stays natural as you age. Your doctor may recommend:
         </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3><a href="<?= base_url('minoxidil-for-hair-loss') ?>">Minoxidil</a></h3><p>Helps prolong the growth phase of hair and is used by men and women.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('finasteride-for-hair-loss') ?>">Finasteride</a></h3><p>A prescription tablet for men that lowers DHT and slows pattern hair loss.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('prp-hair-treatment-in-delhi') ?>">PRP hair treatment in Delhi</a></h3><p>Platelet-rich plasma from your own blood, given in sessions to support weak follicles.</p></div>
+          <div class="iht-card"><h3><a href="<?= base_url('gfc-hair-treatment-in-delhi') ?>">GFC hair treatment in Delhi</a></h3><p>A growth factor concentrate from your blood, used alone or alongside a transplant.</p></div>
+        </div>
 
       </div>
     </div>
@@ -322,7 +461,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Visiting IHT in Delhi</h2>
+    <h2 class="results-title">How IHT keeps your hair transplant safe</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -334,26 +473,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          IHT's Delhi clinic is in Greater Kailash-I, a residential area of south Delhi near M Block Market. It is open every day of the week, so consultations and procedures can be planned around work, and many patients from NCR, Uttar Pradesh, Uttarakhand and Rajasthan reach it within a few hours.
+          A hair transplant uses your own follicles, so there is no risk of rejection, and the work is done in the superficial layers of the scalp. Safety comes from careful planning before surgery and a controlled environment on the day.
         </p>
-        <ul class="feature-list">
-          <li><strong>By metro:</strong> Greater Kailash station on the Magenta Line is the nearest.</li>
-          <li><strong>From the airport:</strong> Indira Gandhi International Airport is usually 45 minutes to an hour away by road.</li>
-          <li><strong>From outside Delhi:</strong> start with a video consultation, and most patients need only one or two visits.</li>
-        </ul>
-        <div class="iht-clinics">
-          <article class="iht-clinic">
-            <div class="iht-clinic-img"><img loading="lazy" src="<?= base_url('assets/images/clinic-delhi.webp') ?>" alt="Reception at IHT Clinic, Delhi, Greater Kailash-I" width="1200" height="900"></div>
-            <div class="iht-clinic-info">
-              <h3>IHT Clinic, Delhi <span>Greater Kailash-I</span></h3>
-              <p><strong>Address:</strong> M-20, Greater Kailash-I, near M Block Market, New Delhi 110048</p>
-              <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
-              <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
-              <p class="iht-clinic-near">Nearest metro: Greater Kailash (Magenta Line)</p>
-              <a class="iht-clinic-btn" href="https://www.google.com/maps/dir//AK+Clinics+-+Hair+Transplant+Delhi+-+Best+Hair+Transplant+Clinic+In+Delhi+NCR+M+20,+Hansraj+Gupta+Rd,+near+M+Block+Market,+Greater+Kailash-1,+M+Block,+Greater+Kailash+I,+Greater+Kailash+New+Delhi,+Delhi+110048/@28.5493619,77.2347296,14z/data=!4m5!4m4!1m0!1m2!1m1!1s0x391a83c5cd3f06e9:0x86a558e406078cfd" target="_blank" rel="noopener">Get directions</a>
-            </div>
-          </article>
-        </div>
+        <ol class="iht-steps">
+          <li><h3>Medical history review</h3><p>Conditions such as diabetes, blood pressure or thyroid disorders are identified, because they can affect healing.</p></li>
+          <li><h3>Medication review</h3><p>Blood thinners, supplements and other medicines that increase bleeding are reviewed and paused where needed.</p></li>
+          <li><h3>Donor and scalp assessment</h3><p>The donor area is checked for safe density, and the scalp is examined for infection, inflammation or other conditions.</p></li>
+          <li><h3>Sterile procedure room</h3><p>Surgery is done in an OT-grade sterile setup, with controlled graft handling to protect graft survival.</p></li>
+        </ol>
 
       </div>
     </div>
@@ -362,6 +489,101 @@
 </section>
 
 <section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Hair transplant side effects and risks: what to expect</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Like any surgical procedure, a hair transplant comes with expected healing responses and a small number of uncommon complications. Most side effects are mild, temporary and settle on their own within the first few weeks. Knowing what is normal in advance makes recovery far less worrying.
+        </p>
+        <div class="iht-cards iht-cards--3">
+          <div class="iht-card"><h3>Swelling</h3><p>Caused by the anaesthetic fluid. It usually builds over the first two days, can move down to the forehead, and clears within seven to ten days.</p></div>
+          <div class="iht-card"><h3>Redness and tenderness</h3><p>The donor and recipient areas look red and feel tender at first. Redness in the recipient area usually fades within two to four weeks.</p></div>
+          <div class="iht-card"><h3>Itching and scabs</h3><p>Itching is common in the first week as tiny wounds close. Do not scratch; the prescribed saline spray helps. Small scabs usually shed within ten to fourteen days.</p></div>
+          <div class="iht-card"><h3>Temporary numbness</h3><p>Reduced sensation at the donor or recipient area usually returns within a few weeks to three months as small nerves recover.</p></div>
+          <div class="iht-card"><h3>Shock loss</h3><p>Temporary shedding of transplanted or nearby hair two to six weeks after surgery. The follicles stay in place, and new hair grows back over the following months.</p></div>
+          <div class="iht-card"><h3>Folliculitis</h3><p>Small pimple-like bumps can appear as new hairs push through, usually four to eight weeks after surgery. Most settle on their own; persistent cases are treated by the doctor.</p></div>
+        </div>
+        <div class="iht-callout">Infection, visible donor scarring and poor graft growth are uncommon when a transplant is properly planned, done in a sterile setting and led by a qualified surgeon. Visible donor thinning is usually the result of over-harvesting, which is why IHT plans grafts over your lifetime rather than one session.</div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Hair transplant aftercare for Delhi patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The first week after surgery is the most important for graft stability. You will receive written instructions before you leave, and the team is available for questions during recovery.
+        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Do</h3><p>Follow the prescribed wash routine and saline spray; sleep with your head slightly elevated for the first nights; take medicines as prescribed; eat a balanced diet rich in protein, fruit and vegetables, and drink plenty of water.</p></div>
+          <div class="iht-card"><h3>Avoid</h3><p>Touching, scratching or rubbing the grafts; exercise, heavy sweating, smoking and alcohol in the first week; tight caps; direct sun on the scalp; and gym or swimming for about three weeks, as advised.</p></div>
+        </div>
+        <p class="cs-text">
+          After the first month, most surface healing is complete. Light activity can usually resume, but avoid aggressive styling, chemical treatments and heat on the scalp until your doctor advises otherwise.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">How to choose the best hair transplant clinic in Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The person who plans and performs your surgery affects your result more than any single technique. Before you book anywhere, ask:
+        </p>
+        <ul class="feature-list">
+          <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
+          <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
+          <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
+          <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your surgical team</h2>
@@ -398,39 +620,6 @@
             </div>
           </article>
         </div>
-        <p class="cs-text">
-          Planning your hair transplant in Delhi? Book a consultation at the clinic or by video for a personalised graft plan. Call +91 97809 83427.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Treatments that protect your hair after a transplant</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          A transplant restores hair where it has been lost, but pattern hair loss can continue in the native hair around it. Medical treatment helps protect that hair, so the result stays natural as you age. Your doctor may recommend:
-        </p>
-        <div class="iht-cards">
-          <div class="iht-card"><h3><a href="<?= base_url('minoxidil-for-hair-loss') ?>">Minoxidil</a></h3><p>Helps prolong the growth phase of hair and is used by men and women.</p></div>
-          <div class="iht-card"><h3><a href="<?= base_url('finasteride-for-hair-loss') ?>">Finasteride</a></h3><p>A prescription tablet for men that lowers DHT and slows pattern hair loss.</p></div>
-          <div class="iht-card"><h3><a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a></h3><p>Platelet-rich plasma from your own blood, given in sessions to support weak follicles.</p></div>
-          <div class="iht-card"><h3><a href="<?= base_url('gfc-hair-treatment') ?>">GFC hair treatment</a></h3><p>A growth factor concentrate from your blood, used alone or alongside a transplant.</p></div>
-        </div>
 
       </div>
     </div>
@@ -441,7 +630,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">How IHT keeps your hair transplant safe</h2>
+    <h2 class="results-title">Hair transplant for patients across Delhi NCR and north India</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -453,14 +642,14 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A hair transplant uses your own follicles, so there is no risk of rejection, and the work is done in the superficial layers of the scalp. Safety comes from careful planning before surgery and a controlled environment on the day.
+          IHT's Delhi clinic treats patients from every part of the city, from South and Central Delhi to Dwarka, Rohini and East Delhi, along with patients who travel in from NCR and further away. Each city below has its own page with travel and planning details.
         </p>
-        <ol class="iht-steps">
-          <li><h3>Medical history review</h3><p>Conditions such as diabetes, blood pressure or thyroid disorders are identified, because they can affect healing.</p></li>
-          <li><h3>Medication review</h3><p>Blood thinners, supplements and other medicines that increase bleeding are reviewed and paused where needed.</p></li>
-          <li><h3>Donor and scalp assessment</h3><p>The donor area is checked for safe density, and the scalp is examined for infection, inflammation or other conditions.</p></li>
-          <li><h3>Sterile procedure room</h3><p>Surgery is done in an OT-grade sterile setup, with controlled graft handling to protect graft survival.</p></li>
-        </ol>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Delhi NCR</h3><p><a href="<?= base_url('hair-transplant-in-noida') ?>">Noida</a>, <a href="<?= base_url('hair-transplant-in-gurgaon') ?>">Gurgaon</a> and <a href="<?= base_url('hair-transplant-in-ghaziabad') ?>">Ghaziabad</a>. Most NCR patients go home the same evening.</p></div>
+          <div class="iht-card"><h3>Uttar Pradesh and Uttarakhand</h3><p><a href="<?= base_url('hair-transplant-in-meerut') ?>">Meerut</a>, <a href="<?= base_url('hair-transplant-in-agra') ?>">Agra</a>, <a href="<?= base_url('hair-transplant-in-saharanpur') ?>">Saharanpur</a>, <a href="<?= base_url('hair-transplant-in-lucknow') ?>">Lucknow</a>, <a href="<?= base_url('hair-transplant-in-dehradun') ?>">Dehradun</a>, <a href="<?= base_url('hair-transplant-in-haridwar') ?>">Haridwar</a> and <a href="<?= base_url('hair-transplant-in-roorkee') ?>">Roorkee</a>.</p></div>
+          <div class="iht-card"><h3>Rajasthan and the rest of India</h3><p><a href="<?= base_url('hair-transplant-in-jaipur') ?>">Jaipur</a>, <a href="<?= base_url('hair-transplant-in-kota') ?>">Kota</a>, <a href="<?= base_url('hair-transplant-in-patna') ?>">Patna</a>, <a href="<?= base_url('hair-transplant-in-guwahati') ?>">Guwahati</a>, <a href="<?= base_url('hair-transplant-in-ahmedabad') ?>">Ahmedabad</a>, <a href="<?= base_url('hair-transplant-in-surat') ?>">Surat</a> and <a href="<?= base_url('hair-transplant-in-indore') ?>">Indore</a>.</p></div>
+          <div class="iht-card"><h3>From outside India</h3><p>Patients from abroad start with a video consultation and plan one trip to Delhi. See <a href="<?= base_url('international-patients') ?>">hair transplant for international patients</a>.</p></div>
+        </div>
 
       </div>
     </div>
@@ -471,7 +660,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair transplant side effects and risks: what to expect</h2>
+    <h2 class="results-title">Visiting IHT in Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -483,17 +672,21 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Like any surgical procedure, a hair transplant comes with expected healing responses and a small number of uncommon complications. Most side effects are mild, temporary and settle on their own within the first few weeks. Knowing what is normal in advance makes recovery far less worrying.
+          The clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi, and is open Monday to Sunday, 10:30 am to 6:30 pm. Greater Kailash station on the Magenta Line is the nearest metro, and Indira Gandhi International Airport is usually 45 minutes to an hour away by road. If you are coming from outside Delhi, start with a video consultation; most patients need only one or two visits.
         </p>
-        <div class="iht-cards iht-cards--3">
-          <div class="iht-card"><h3>Swelling</h3><p>Caused by the anaesthetic fluid. It usually builds over the first two days, can move down to the forehead, and clears within seven to ten days.</p></div>
-          <div class="iht-card"><h3>Redness and tenderness</h3><p>The donor and recipient areas look red and feel tender at first. Redness in the recipient area usually fades within two to four weeks.</p></div>
-          <div class="iht-card"><h3>Itching and scabs</h3><p>Itching is common in the first week as tiny wounds close. Do not scratch; the prescribed saline spray helps. Small scabs usually shed within ten to fourteen days.</p></div>
-          <div class="iht-card"><h3>Temporary numbness</h3><p>Reduced sensation at the donor or recipient area usually returns within a few weeks to three months as small nerves recover.</p></div>
-          <div class="iht-card"><h3>Shock loss</h3><p>Temporary shedding of transplanted or nearby hair two to six weeks after surgery. The follicles stay in place, and new hair grows back over the following months.</p></div>
-          <div class="iht-card"><h3>Folliculitis</h3><p>Small pimple-like bumps can appear as new hairs push through, usually four to eight weeks after surgery. Most settle on their own; persistent cases are treated by the doctor.</p></div>
+        <div class="iht-clinics">
+          <article class="iht-clinic">
+            <div class="iht-clinic-img"><img loading="lazy" src="<?= base_url('assets/images/clinic-delhi.webp') ?>" alt="Reception at IHT Clinic, Delhi, Greater Kailash-I" width="1200" height="900"></div>
+            <div class="iht-clinic-info">
+              <h3>IHT Clinic, Delhi <span>Greater Kailash-I</span></h3>
+              <p><strong>Address:</strong> M-20, Greater Kailash-I, near M Block Market, New Delhi 110048</p>
+              <p><strong>Hours:</strong> Monday to Sunday, 10:30 am to 6:30 pm</p>
+              <p><strong>Phone:</strong> <a href="tel:+919780983427">+91 97809 83427</a></p>
+              <p class="iht-clinic-near">Nearest metro: Greater Kailash (Magenta Line)</p>
+              <a class="iht-clinic-btn" href="https://www.google.com/maps/dir//AK+Clinics+-+Hair+Transplant+Delhi+-+Best+Hair+Transplant+Clinic+In+Delhi+NCR+M+20,+Hansraj+Gupta+Rd,+near+M+Block+Market,+Greater+Kailash-1,+M+Block,+Greater+Kailash+I,+Greater+Kailash+New+Delhi,+Delhi+110048/@28.5493619,77.2347296,14z/data=!4m5!4m4!1m0!1m2!1m1!1s0x391a83c5cd3f06e9:0x86a558e406078cfd" target="_blank" rel="noopener">Get directions</a>
+            </div>
+          </article>
         </div>
-        <div class="iht-callout">Infection, visible donor scarring and poor graft growth are uncommon when a transplant is properly planned, done in a sterile setting and led by a qualified surgeon. Visible donor thinning is usually the result of over-harvesting, which is why IHT plans grafts over your lifetime rather than one session.</div>
 
       </div>
     </div>
@@ -501,34 +694,10 @@
   </div>
 </section>
 
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Hair transplant aftercare for Delhi patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The first week after surgery is the most important for graft stability. You will receive written instructions before you leave, and the team is available for questions during recovery.
-        </p>
-        <div class="iht-cards">
-          <div class="iht-card"><h3>Do</h3><p>Follow the prescribed wash routine and saline spray; sleep with your head slightly elevated for the first nights; take medicines as prescribed; eat a balanced diet rich in protein, fruit and vegetables, and drink plenty of water.</p></div>
-          <div class="iht-card"><h3>Avoid</h3><p>Touching, scratching or rubbing the grafts; exercise, heavy sweating, smoking and alcohol in the first week; tight caps; direct sun on the scalp; and gym or swimming for about three weeks, as advised.</p></div>
-        </div>
-        <p class="cs-text">
-          After the first month, most surface healing is complete. Light activity can usually resume, but avoid aggressive styling, chemical treatments and heat on the scalp until your doctor advises otherwise.
-        </p>
-
-      </div>
-    </div>
-
+<section class="iht-cta-strip">
+  <div class="container iht-cta-wrap">
+    <p class="iht-cta-text">Planning your hair transplant in Delhi? Book a consultation at the clinic or by video for a personalised graft plan.</p>
+    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
 
@@ -543,31 +712,91 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Where is IHT's clinic in Delhi?</span>
+          <span>Where is IHT's hair transplant clinic in Delhi?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm.
+          IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm, and Greater Kailash metro station on the Magenta Line is the nearest.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is the clinic open on weekends?</span>
+          <span>How much does a hair transplant cost in Delhi?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. The clinic is open Monday to Sunday, 10:30 am to 6:30 pm.
+          At IHT, a hair transplant in Delhi starts from ₹50,000. The cost depends on the number of grafts and the technique, and the final figure is shared after the doctor examines your scalp and understands your requirements and expectations. No-cost EMI is available.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Which hair transplant techniques are available in Delhi?</span>
+          <span>How do I choose the best hair transplant clinic in Delhi?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          FUE, Bio-FUE™ and unshaven FUE. The surgeon recommends the technique after examining your scalp and donor area.
+          Ask who examines you, designs your hairline and performs the key surgical steps, how your graft count and cost are worked out, how much donor hair you have over your lifetime and how your long-term hair loss will be managed. Be cautious of guaranteed density, scarless claims or a final price over the phone.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my hair transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so ask every clinic who will perform each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How much time off work will I need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Many patients with office jobs return within about one to two weeks, depending on how quickly redness and small crusts settle. Your surgeon advises on timing.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Will the transplanted hair fall out?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Shedding of transplanted hairs between weeks 2 and 6 is common and expected. The follicles stay in place, and new hair starts growing around months 3 to 4.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>When will I see the final result?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can women have a hair transplant in Delhi?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes, once the cause of thinning has been diagnosed and the pattern is stable. See <a href="<?= base_url('hair-transplant-in-delhi/female') ?>">female hair transplant in Delhi</a>.
         </div>
       </article>
 
@@ -583,31 +812,31 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Who should perform my hair transplant?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician. Ask every clinic who will perform each step.
-        </div>
-      </article>
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
           <span>Can PRP or GFC therapy be combined with a hair transplant?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment-in-delhi') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
+          Yes, where suitable. Your doctor may recommend PRP or GFC therapy to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>When will I see the final result?</span>
+          <span>Can I come from Noida or Gurgaon and go home the same day?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
+          Yes. A hair transplant is a day procedure, so most patients from NCR go home the same evening. Arrange for someone else to drive, and follow the sleeping and washing instructions you are given.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is there a better time of year for a hair transplant in Delhi?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The procedure can be done in any season. Many patients find the cooler months easier for recovery, because it is simpler to avoid heat and sweating. Your doctor advises on aftercare for the season.
         </div>
       </article>
 
@@ -615,7 +844,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Medical references</h2>
@@ -632,6 +861,7 @@
         <ul class="feature-list">
           <li>International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</li>
           <li>True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</li>
+          <li>International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</li>
         </ul>
 
       </div>
@@ -661,7 +891,7 @@
       "@id": "https://indiahairtransplant.com/hair-transplant-in-delhi#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-delhi",
       "name": "Hair Transplant in Delhi | IHT Greater Kailash-I",
-      "description": "Hair transplant in Delhi at IHT Greater Kailash-I: FUE and Bio-FUE, crown, beard and female treatment, led by Dr Kapil Dua. Open seven days a week.",
+      "description": "Hair transplant in Delhi at IHT Greater Kailash-I: doctor-led FUE and Bio-FUE, cost from ₹50,000, no-cost EMI. Open seven days a week.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
@@ -704,26 +934,74 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Where is IHT's clinic in Delhi?",
+          "name": "Where is IHT's hair transplant clinic in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm."
+            "text": "IHT's Delhi clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm, and Greater Kailash metro station on the Magenta Line is the nearest."
           }
         },
         {
           "@type": "Question",
-          "name": "Is the clinic open on weekends?",
+          "name": "How much does a hair transplant cost in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The clinic is open Monday to Sunday, 10:30 am to 6:30 pm."
+            "text": "At IHT, a hair transplant in Delhi starts from ₹50,000. The cost depends on the number of grafts and the technique, and the final figure is shared after the doctor examines your scalp and understands your requirements and expectations. No-cost EMI is available."
           }
         },
         {
           "@type": "Question",
-          "name": "Which hair transplant techniques are available in Delhi?",
+          "name": "How do I choose the best hair transplant clinic in Delhi?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "FUE, Bio-FUE™ and unshaven FUE. The surgeon recommends the technique after examining your scalp and donor area."
+            "text": "Ask who examines you, designs your hairline and performs the key surgical steps, how your graft count and cost are worked out, how much donor hair you have over your lifetime and how your long-term hair loss will be managed. Be cautious of guaranteed density, scarless claims or a final price over the phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my hair transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so ask every clinic who will perform each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much time off work will I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Many patients with office jobs return within about one to two weeks, depending on how quickly redness and small crusts settle. Your surgeon advises on timing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the transplanted hair fall out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shedding of transplanted hairs between weeks 2 and 6 is common and expected. The follicles stay in place, and new hair starts growing around months 3 to 4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see the final result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can women have a hair transplant in Delhi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, once the cause of thinning has been diagnosed and the pattern is stable. See female hair transplant in Delhi."
           }
         },
         {
@@ -736,14 +1014,6 @@
         },
         {
           "@type": "Question",
-          "name": "Who should perform my hair transplant?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician. Ask every clinic who will perform each step."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Can PRP or GFC therapy be combined with a hair transplant?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -752,10 +1022,18 @@
         },
         {
           "@type": "Question",
-          "name": "When will I see the final result?",
+          "name": "Can I come from Noida or Gurgaon and go home the same day?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
+            "text": "Yes. A hair transplant is a day procedure, so most patients from NCR go home the same evening. Arrange for someone else to drive, and follow the sleeping and washing instructions you are given."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a better time of year for a hair transplant in Delhi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The procedure can be done in any season. Many patients find the cooler months easier for recovery, because it is simpler to avoid heat and sweating. Your doctor advises on aftercare for the season."
           }
         }
       ]
