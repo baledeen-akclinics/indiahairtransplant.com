@@ -7,9 +7,10 @@ class PageController extends BaseController
     /**
      * Serve a static content page from app/Views/pages/{slug}.php
      */
-    public function show(string $slug = ''): string
+    public function show(string ...$parts): string
     {
-        $slug = trim($slug, '/');
+        // Nested pages (e.g. hair-transplant-in-delhi/cost) arrive as several segments
+        $slug = trim(implode('/', $parts), '/');
 
         // Prevent path traversal
         if ($slug === '' || str_contains($slug, '..') || str_contains($slug, '\\')) {

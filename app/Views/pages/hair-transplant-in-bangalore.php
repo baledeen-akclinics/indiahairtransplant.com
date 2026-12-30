@@ -1,7 +1,7 @@
 <?= $this->extend('layouts/app') ?>
 
 <?= $this->section('styles') ?>
-<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}</style>
+<style>.iht-about .internal-grey .cs-text a,.iht-about .internal-grey .feature-list a,.iht-about .celeb-story .cs-text a,.iht-about .celeb-story .feature-list a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.iht-steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px;counter-reset:ihtstep}.iht-steps li{position:relative;margin:0;padding:14px 18px 14px 62px;background:#fff;border-radius:12px;box-shadow:0 1px 3px rgba(15,24,49,.10)}.iht-steps li::before{counter-increment:ihtstep;content:counter(ihtstep);position:absolute;left:18px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--cta,#f39c12);color:#fff;font:700 14px/30px Inter,sans-serif;text-align:center}.iht-steps--plain li{padding-left:18px;border-left:4px solid var(--cta,#f39c12)}.iht-steps--plain li::before{content:none}.iht-steps h3{margin:0 0 4px;font:600 16px/1.35 Inter,sans-serif;color:#0F1831}.iht-steps p{margin:0;font-size:14.5px;line-height:1.65;color:#374151}@media (min-width:981px){.iht-about .cs-wrap:has(.iht-steps){align-items:start}}.iht-about .iht-steps{padding:0!important;margin-left:0!important}.iht-about .iht-steps--plain li{padding:14px 18px!important}.iht-about .iht-steps li{list-style:none!important}.iht-about .iht-steps h3{color:#0F1831!important}.iht-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:12px;overflow:hidden;margin:0;background:#000;box-shadow:0 10px 30px rgba(0,0,0,.18)}.iht-video-sec .cs-wrap{display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)!important;gap:36px!important;align-items:center!important;max-width:1180px;margin-left:auto;margin-right:auto}.iht-video-sec .iht-video-col{width:100%}.iht-video-sec .cs-content{max-width:none!important;margin:0!important}.iht-video-sec .cs-content ul{display:block!important;columns:1!important;grid-template-columns:1fr!important}@media (max-width:980px){.iht-video-sec .cs-wrap{grid-template-columns:1fr!important;gap:18px!important}}.iht-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}@media (max-width:700px){.iht-about .iht-cost-table{min-width:0}.iht-about .iht-cost-table thead th,.iht-about .iht-cost-table tbody td{padding:10px 8px;font-size:13px}}.iht-img-ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;max-height:520px;padding:20px;border:2px dashed #F58220;border-radius:12px;background:#fff7ea;color:#0F1831;text-align:center;font:500 14px/1.4 Inter,sans-serif}.iht-img-ph strong{color:#cc7a06;font-size:15px}.iht-img-ph em{font-style:normal;color:#4b5563;font-size:13px;max-width:320px}.iht-img-wide{margin:0 0 18px}.iht-img-wide .iht-img-ph{max-height:none}.iht-cta-text a{color:#fff!important;text-decoration:underline;text-underline-offset:2px}.celeb-story .iht-img-ph{background:#fff7ea}</style>
 <?= $this->endSection() ?>
 
 <?= $this->section('content') ?>
@@ -10,18 +10,18 @@
 
   <div class="brand-accent" aria-hidden="true"></div>
 
-<section class="page-hero" role="banner" aria-label="Hair Transplant Cost in Bangalore banner">
+<section class="page-hero" role="banner" aria-label="Hair Transplant in Bangalore banner">
   <div class="container wrap">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <a href="<?= base_url() ?>">Home</a>
       <span class="sep">›</span>
       <a href="<?= base_url('hair-transplant') ?>">Hair Transplant</a>
       <span class="sep">›</span>
-      <span aria-current="page">Hair Transplant Cost in Bangalore</span>
+      <span aria-current="page">Hair Transplant in Bangalore</span>
     </nav>
 
-    <h1 class="page-title">Hair Transplant Cost in Bangalore</h1>
-    <p class="page-sub">Transparent graft-based pricing, no-cost EMI and expert surgical care at IHT in Bangalore, open seven days a week.</p>
+    <h1 class="page-title">Hair Transplant in Bangalore</h1>
+    <p class="page-sub">Doctor-led hair restoration at IHT in Indiranagar, open seven days a week.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -31,7 +31,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
         <p class="cs-text">
-          <strong>Quick answer:</strong> In Bangalore, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. IHT's Bangalore clinic in Indiranagar is open seven days a week, where experienced surgeons work under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). No-cost EMI options are available.
+          <strong>Quick answer:</strong> IHT's Bangalore clinic in Indiranagar offers hair transplants with FUE, Bio-FUE™ and unshaven FUE, along with crown, hairline, beard and female hair restoration. Treatment is planned and performed by experienced surgeons under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS). The clinic is open seven days a week.
         </p>
       </div>
     </div>
@@ -41,7 +41,6 @@
 <section class="results-section" id="results" aria-labelledby="resultsHeading">
   <div class="container">
     <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Bangalore Patients</h2>
-
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
       <span class="cross">✚</span>
@@ -88,11 +87,10 @@
     <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
   </div>
 </section>
-
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant in Bangalore at IHT</h2>
+    <h2 class="results-title">Hair transplant in Bangalore at IHT</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -107,8 +105,46 @@
           Bangalore, the capital of Karnataka, is known as the Silicon Valley of India for its technology industry, and as the Garden City for its parks. Unlike most large Indian cities, it enjoys a relatively mild climate all year round, which makes recovery after a hair transplant easier to plan in any season.
         </p>
         <p class="cs-text">
-          Many Bangalore patients work in technology and corporate roles, so the main questions are practical: how to fit the procedure around work and how to keep recovery discreet. IHT's Bangalore clinic is in Indiranagar and is open seven days a week.
+          Many Bangalore patients work in technology and corporate roles, so the main questions are practical: how to fit the procedure around work and how to keep recovery discreet. IHT's Bangalore clinic is in Indiranagar and is open seven days a week. Patients also travel here from <a href="<?= base_url('hair-transplant-in-chennai') ?>">Chennai</a>, <a href="<?= base_url('hair-transplant-in-hyderabad') ?>">Hyderabad</a> and <a href="<?= base_url('hair-transplant-in-kochi') ?>">Kochi</a>.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Treatments at IHT Bangalore</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Each treatment below has its own page with details for Bangalore patients.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Treatment, Who it is for" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Treatment</th><th>Who it is for</th></tr></thead>
+            <tbody>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/fue') ?>">FUE and Bio-FUE™ hair transplant</a></td><td>Most men and women with stable pattern hair loss</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/crown') ?>">Crown hair transplant</a></td><td>Thinning at the top back of the head</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/beard-transplant') ?>">Beard transplant</a></td><td>Patchy or uneven facial hair</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/female') ?>">Female hair transplant</a></td><td>Women with diagnosed, stable thinning</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/repair') ?>">Hair transplant repair</a></td><td>Patients unhappy with an earlier transplant</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/doctors') ?>">Hair transplant surgeons in Bangalore</a></td><td>Meet the surgical team</td></tr>
+                <tr><td><a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">Hair transplant cost in Bangalore</a></td><td>Per-graft rates, cost by graft count and EMI</td></tr>
+            </tbody>
+          </table>
+        </div>
 
       </div>
     </div>
@@ -155,7 +191,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Hair Transplant Cost for Bangalore Patients</h2>
+    <h2 class="results-title">Is a hair transplant right for you yet?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -167,37 +203,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
-        </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>FUE: ₹40 to ₹70 per graft</h3>
-            <p>Follicles are taken individually from the donor area, leaving no linear scar. A natural choice for most patients.</p>
-          </li>
-          <li>
-            <h3>Bio-FUE™: ₹40 to ₹90 per graft</h3>
-            <p>IHT's trademarked approach, which adds growth factor support to FUE with a focus on graft quality and healing.</p>
-          </li>
-          <li>
-            <h3>Unshaven FUE: ₹80 to ₹120 per graft</h3>
-            <p>Grafts are extracted and implanted without shaving the head, for patients who want a discreet recovery.</p>
-          </li>
-        </ul>
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant cost by number of grafts" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Number of grafts</th><th>Cost on lower side</th><th>Cost on higher side</th><th>Usual sittings</th></tr></thead>
-            <tbody>
-                <tr><td>1,000 to 1,500</td><td>₹50,000</td><td>₹1,20,000</td><td>1</td></tr>
-                <tr><td>1,800 to 2,200</td><td>₹60,000</td><td>₹1,80,000</td><td>1</td></tr>
-                <tr><td>2,200 to 2,800</td><td>₹80,000</td><td>₹2,20,000</td><td>1</td></tr>
-                <tr><td>3,500 to 4,000</td><td>₹1,30,000</td><td>₹3,20,000</td><td>2</td></tr>
-                <tr><td>4,500 to 5,500</td><td>₹1,70,000</td><td>₹4,50,000</td><td>2</td></tr>
-                <tr><td>5,500+</td><td>Decided after the surgeon's assessment</td><td></td><td>2</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="cs-text">
-          <strong>Example:</strong> a 2,000-graft FUE procedure comes to roughly ₹80,000 to ₹1,40,000. The <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost guide</a> explains how pricing works in more detail.
+          A hair transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp, a good donor area, good general health and realistic expectations. If you are not yet a candidate, medical treatment comes first. Understanding the cause of your <a href="<?= base_url('hair-loss') ?>">hair loss</a> is always the first step, and surgery can be planned later when the pattern is clearer.
         </p>
 
       </div>
@@ -209,7 +215,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">How Many Grafts Will You Need?</h2>
+    <h2 class="results-title">What happens on the day of your procedure</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -221,49 +227,9 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Graft numbers depend on your stage of hair loss, the area to be covered, your hair characteristics and the strength of your donor area. The ranges below are commonly used totals for a complete restoration; larger totals are often planned across two sessions.
+          A hair transplant at IHT's Bangalore clinic is a day procedure under local anaesthesia, and you go home the same day.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Estimated grafts by Norwood stage" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Norwood stage</th><th>Typical area treated</th><th>Estimated total grafts</th></tr></thead>
-            <tbody>
-                <tr><td>Stage 2A to 3</td><td>Hairline and temples</td><td>1,400 to 2,400</td></tr>
-                <tr><td>Stage 3 vertex</td><td>Hairline and crown</td><td>1,800 to 3,200</td></tr>
-                <tr><td>Stage 4</td><td>Front, mid-scalp and crown</td><td>2,200 to 3,800</td></tr>
-                <tr><td>Stage 5</td><td>Front, mid-scalp and crown</td><td>2,600 to 4,500</td></tr>
-                <tr><td>Stage 6</td><td>Most of the top of the scalp</td><td>3,000 to 5,600</td></tr>
-                <tr><td>Stage 7</td><td>Most of the top of the scalp</td><td>4,500 to 6,000</td></tr>
-            </tbody>
-          </table>
-        </div>
-        <p class="cs-text">
-          For a quick personal estimate, try the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">hair transplant cost calculator</a>.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What Happens on the Day of Your Procedure</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          A hair transplant at IHT's Bangalore clinic is a day procedure under local anaesthesia, and you go home the same day. Knowing what to expect makes the day easier.
-        </p>
-        <div class="iht-table-wrap" role="region" aria-label="Your procedure day, step by step" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Step, What happens" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Step</th><th>What happens</th></tr></thead>
             <tbody>
@@ -286,10 +252,10 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Fitting a Hair Transplant Around a Bangalore Work Schedule</h2>
+    <h2 class="results-title">Fitting a hair transplant around a Bangalore work schedule</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -303,7 +269,7 @@
         <p class="cs-text">
           IHT's Bangalore clinic is open Monday to Sunday, 10:30 am to 6:30 pm, so your consultation or procedure can fall on a weekend. Many working patients choose a Friday or Saturday procedure and use the following days to rest before returning to work.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="How a hair transplant can fit into a working week" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Step, How it usually fits" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Step</th><th>How it usually fits</th></tr></thead>
             <tbody>
@@ -324,34 +290,10 @@
   </div>
 </section>
 
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">What the Cost Includes and No-Cost EMI</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Checks and Red Flags When Choosing a Clinic</h2>
+    <h2 class="results-title">Recovery timeline</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -362,38 +304,7 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
-        <ul class="feature-list">
-          <li>Ask who plans your hairline and performs the key surgical steps</li>
-          <li>Ask for your graft count and per-graft rate in writing</li>
-          <li>Be wary of a price quoted over the phone without any scalp or donor assessment</li>
-          <li>Be wary of very high graft numbers promised in one session, or guarantees of full density</li>
-          <li>Avoid pressure to book on the same day with a time-limited discount</li>
-        </ul>
-        <p class="cs-text">
-          A good clinic also confirms what is causing your <a href="<?= base_url('hair-loss') ?>">hair loss</a> before recommending surgery.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Recovery Timeline</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <div class="iht-table-wrap" role="region" aria-label="Hair transplant recovery timeline" tabindex="0">
+        <div class="iht-table-wrap" role="region" aria-label="Time after surgery, What to expect" tabindex="0">
           <table class="iht-cost-table">
             <thead><tr><th>Time after surgery</th><th>What to expect</th></tr></thead>
             <tbody>
@@ -406,7 +317,31 @@
           </table>
         </div>
         <p class="cs-text">
-          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+          Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment-in-bangalore') ?>">PRP hair treatment</a> to support your existing hair during recovery.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">How much does a hair transplant cost in Bangalore?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts you need and the technique, and is confirmed in writing after a scalp and donor assessment. No-cost EMI is available. Per-graft rates, cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">hair transplant cost in Bangalore</a>.
         </p>
 
       </div>
@@ -432,14 +367,6 @@
         <p class="cs-text">
           IHT's Bangalore clinic is at 149, 10th Cross Road, Indiranagar, and is open Monday to Sunday, 10:30 am to 6:30 pm. Patients from other parts of Karnataka can start with a video consultation and visit for the procedure.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="IHT clinic in Bangalore" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Clinic</th><th>Address</th></tr></thead>
-            <tbody>
-                <tr><td>IHT Clinic, Bangalore (Indiranagar)</td><td>149, 10th Cross Road, Indiranagar, Bengaluru</td></tr>
-            </tbody>
-          </table>
-        </div>
 
       </div>
     </div>
@@ -450,7 +377,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Your Surgical Team</h2>
+    <h2 class="results-title">Your surgical team</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -464,30 +391,20 @@
         <p class="cs-text">
           Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies.
         </p>
-        <ul class="iht-steps iht-steps--plain">
-          <li>
-            <h3>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon</h3>
-            <p>ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of the Association of Hair Restoration Surgeons of India (AHRS India); Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</p>
-          </li>
-          <li>
-            <h3>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon</h3>
-            <p>MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025. Brings a dermatologist's approach to diagnosing the cause of hair loss and planning medical care alongside surgery.</p>
-          </li>
+        <ul class="feature-list">
+          <li><strong>Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon:</strong> ABHRS Diplomate; Past President of the International Society of Hair Restoration Surgery (ISHRS), 2022 to 2023; Past President of the Asian Association of Hair Restoration Surgeons (AAHRS); Past President of AHRS India; Fellow of ISHRS (FISHRS). Learn more about <a href="<?= base_url('dr-kapil-dua') ?>">Dr Kapil Dua</a>.</li>
+          <li><strong>Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon:</strong> MBBS, MD Dermatology; Fellow of ISHRS (FISHRS); Past President of AHRS India, 2023 to 2025.</li>
         </ul>
         <p class="cs-text">
           Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
+        </p>
+        <p class="cs-text">
+          Planning your hair transplant in Bangalore? Book a consultation at the clinic or by video for a personalised graft plan. Call +91 97809 83427.
         </p>
 
       </div>
     </div>
 
-  </div>
-</section>
-
-<section class="iht-cta-strip">
-  <div class="container iht-cta-wrap">
-    <p class="iht-cta-text">Planning your hair transplant in Bangalore? Book a consultation at the clinic or by video for a personalised graft plan and cost estimate.</p>
-    <a href="tel:+919780983427" class="iht-cta-btn">Call +91 97809 83427</a>
   </div>
 </section>
 
@@ -499,16 +416,6 @@
     </div>
 
     <div class="faq-list" id="faqList">
-
-      <article class="faq-item">
-        <button class="faq-q" aria-expanded="false">
-          <span>How much does a hair transplant cost in Bangalore?</span>
-          <i class="faq-ico" aria-hidden="true"></i>
-        </button>
-        <div class="faq-a" hidden="">
-          For Bangalore patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120.
-        </div>
-      </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
@@ -552,21 +459,21 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>How much do 2,000 grafts cost?</span>
+          <span>Which hair transplant techniques are available in Bangalore?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently.
+          FUE, Bio-FUE™ and unshaven FUE. The surgeon recommends the technique after examining your scalp and donor area.
         </div>
       </article>
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is EMI available for a hair transplant?</span>
+          <span>Can I start with a video consultation?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers.
+          Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting.
         </div>
       </article>
 
@@ -576,7 +483,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
+          Yes, where suitable. Your doctor may recommend PRP or <a href="<?= base_url('gfc-hair-treatment-in-bangalore') ?>">GFC therapy</a> to support existing hair alongside your transplant plan. This is decided after your scalp assessment.
         </div>
       </article>
 
@@ -594,19 +501,28 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
+
+    <h2 class="results-title">Medical references</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
     <div class="cs-wrap">
       <div class="cs-content">
-        <p class="cs-text"><strong>Medical references</strong></p>
+
         <ul class="feature-list">
-          <li><a href="https://ishrs.org/patients/consumer-alert/" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. Consumer alert: unlicensed personnel performing hair restoration surgery</a></li>
-          <li><a href="https://www.ishrs.org/wp-content/uploads/2019/08/July-15-2019-FUE-Guidelines.pdf" target="_blank" rel="noopener">International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</a></li>
-          <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8719975" target="_blank" rel="noopener">True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</a></li>
-          <li><a href="https://www.bernsteinmedical.com/hair-transplant/basics/graft-numbers/" target="_blank" rel="noopener">Bernstein Medical. Graft Numbers by Norwood Class (general guideline)</a></li>
+          <li>International Society of Hair Restoration Surgery. FUE Clinical Practice Guidelines, 2019</li>
+          <li>True RH. Is Every Patient of Hair Loss a Candidate for Hair Transplant? Indian J Plast Surg. 2021;54(4):435-440</li>
         </ul>
+
       </div>
     </div>
+
   </div>
 </section>
 
@@ -614,9 +530,8 @@
     <aside class="faq-author faq-author--ak">
       <img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua-icon.png') ?>" alt="Dr. Kapil Dua" width="84" height="84">
       <div class="fa-meta">
-        <p class="fa-row"><strong>Written by:</strong> IHT Medical Team</p>
         <p class="fa-row"><strong>Reviewed by:</strong> <a href="<?= base_url('dr-kapil-dua') ?>">Dr. Kapil Dua</a>, ABHRS Diplomate, ISHRS Past President</p>
-        <p class="fa-row"><strong>Updated on:</strong> December 15, 2026</p>
+        <p class="fa-row"><strong>Updated on:</strong> December 30, 2026</p>
       </div>
     </aside>
 </section>
@@ -631,26 +546,20 @@
       "@type": "MedicalWebPage",
       "@id": "https://indiahairtransplant.com/hair-transplant-in-bangalore#webpage",
       "url": "https://indiahairtransplant.com/hair-transplant-in-bangalore",
-      "name": "Hair Transplant Cost in Bangalore: Per-Graft Price | IHT",
-      "description": "Hair transplant cost in Bangalore: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Bangalore.",
+      "name": "Hair Transplant in Bangalore | IHT Indiranagar",
+      "description": "Hair transplant in Bangalore at IHT Indiranagar: FUE and Bio-FUE, crown, beard and female treatment, led by Dr Kapil Dua. Open seven days a week.",
       "inLanguage": "en-IN",
       "isPartOf": {
         "@type": "WebSite",
         "url": "https://indiahairtransplant.com/",
         "name": "India Hair Transplant (IHT)"
       },
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-30",
       "reviewedBy": {
         "@type": "Person",
         "name": "Dr. Kapil Dua",
         "jobTitle": "Chairman and Chief Hair Transplant Surgeon",
         "url": "https://indiahairtransplant.com/dr-kapil-dua"
-      },
-      "about": {
-        "@type": "MedicalProcedure",
-        "name": "Hair transplant",
-        "procedureType": "https://schema.org/SurgicalProcedure",
-        "bodyLocation": "Scalp"
       }
     },
     {
@@ -671,7 +580,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Hair Transplant Cost in Bangalore",
+          "name": "Hair Transplant in Bangalore",
           "item": "https://indiahairtransplant.com/hair-transplant-in-bangalore"
         }
       ]
@@ -679,14 +588,6 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How much does a hair transplant cost in Bangalore?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For Bangalore patients treated at IHT, indicative costs range from about ₹50,000 for 1,000 to 1,500 grafts to ₹4,50,000 for 4,500 to 5,500 grafts, depending on the number of grafts and the technique. Per-graft rates are about ₹40 to ₹120."
-          }
-        },
         {
           "@type": "Question",
           "name": "Where is IHT's clinic in Bangalore?",
@@ -721,18 +622,18 @@
         },
         {
           "@type": "Question",
-          "name": "How much do 2,000 grafts cost?",
+          "name": "Which hair transplant techniques are available in Bangalore?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "With FUE at ₹40 to ₹70 per graft, 2,000 grafts cost roughly ₹80,000 to ₹1,40,000. Bio-FUE and unshaven FUE are priced differently."
+            "text": "FUE, Bio-FUE™ and unshaven FUE. The surgeon recommends the technique after examining your scalp and donor area."
           }
         },
         {
           "@type": "Question",
-          "name": "Is EMI available for a hair transplant?",
+          "name": "Can I start with a video consultation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers."
+            "text": "Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting."
           }
         },
         {
@@ -752,40 +653,6 @@
           }
         }
       ]
-    },
-    {
-      "@type": "MedicalClinic",
-      "name": "IHT Clinic, Bangalore (Indiranagar)",
-      "url": "https://indiahairtransplant.com/hair-transplant-in-bangalore",
-      "telephone": "+91-9780983427",
-      "medicalSpecialty": "Dermatology",
-      "currenciesAccepted": "INR",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "149, 10th Cross Road, Indiranagar",
-        "addressLocality": "Bengaluru",
-        "addressRegion": "Karnataka",
-        "addressCountry": "IN"
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": [
-          "Monday",
-          "Tuesday",
-          "Wednesday",
-          "Thursday",
-          "Friday",
-          "Saturday",
-          "Sunday"
-        ],
-        "opens": "10:30",
-        "closes": "18:30"
-      },
-      "parentOrganization": {
-        "@type": "Organization",
-        "name": "India Hair Transplant (IHT)",
-        "url": "https://indiahairtransplant.com/"
-      }
     }
   ]
 }

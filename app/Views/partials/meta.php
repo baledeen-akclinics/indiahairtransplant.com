@@ -123,20 +123,20 @@ switch ($url) {
         $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/fut-hair-transplant" />';
         break;
         case 'hair-transplant-in-bangalore':
-            $metaHtml  = '<title>Hair Transplant Cost in Bangalore: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Bangalore: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Bangalore.">';
+            $metaHtml  = '<title>Hair Transplant in Bangalore | IHT Indiranagar</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant in Bangalore at IHT Indiranagar: FUE and Bio-FUE, crown, beard and female treatment, led by Dr Kapil Dua. Open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-bangalore" />';
             break;
         
         case 'hair-transplant-in-delhi':
-            $metaHtml  = '<title>Hair Transplant Cost in Delhi: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Delhi: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Delhi.">';
+            $metaHtml  = '<title>Hair Transplant in Delhi | IHT Greater Kailash-I</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant in Delhi at IHT Greater Kailash-I: FUE and Bio-FUE, crown, beard and female treatment, led by Dr Kapil Dua. Open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-delhi" />';
             break;
         
         case 'hair-transplant-in-ludhiana':
-            $metaHtml  = '<title>Hair Transplant Cost in Ludhiana: Per-Graft Price | IHT</title>';
-            $metaHtml .= '<meta name="description" content="Hair transplant cost in Ludhiana: ₹40 to ₹120 per graft, cost by graft count, no-cost EMI and expert care at IHT Ludhiana.">';
+            $metaHtml  = '<title>Hair Transplant in Ludhiana | Two IHT Clinics</title>';
+            $metaHtml .= '<meta name="description" content="Hair transplant in Ludhiana at IHT\'s two clinics: FUE and Bio-FUE, crown, beard and female treatment, led by Dr Kapil Dua. Open seven days a week.">';
             $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/hair-transplant-in-ludhiana" />';
             break;
         
@@ -512,6 +512,16 @@ switch ($url) {
             break;
 
     default:
+        // Pages added in the site expansion keep their title and description in
+        // pages/_meta.php, with a self-referencing canonical.
+        $ihtNewMeta = (static fn () => require APPPATH . 'Views/pages/_meta.php')();
+        if ($url !== null && isset($ihtNewMeta[$url])) {
+            $e = static fn ($s) => htmlspecialchars($s, ENT_QUOTES, 'UTF-8');
+            $metaHtml  = '<title>' . $e($ihtNewMeta[$url][0]) . '</title>';
+            $metaHtml .= '<meta name="description" content="' . $e($ihtNewMeta[$url][1]) . '">';
+            $metaHtml .= '<link rel="canonical" href="https://indiahairtransplant.com/' . $e($url) . '" />';
+            break;
+        }
         // Blog posts without their own case above take title, description and
         // canonical from the post list in blog/_data.php, so a new post never
         // falls back to the homepage meta.

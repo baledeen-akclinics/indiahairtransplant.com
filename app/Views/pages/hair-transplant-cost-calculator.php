@@ -582,7 +582,7 @@
         <div class="hcc2-factor">
           <div class="hcc2-factor-ico">&#128205;</div>
           <h3 class="hcc2-factor-title">City of treatment</h3>
-          <p class="hcc2-factor-text"><a href="<?= base_url('hair-transplant-in-delhi') ?>">Delhi</a> and <a href="<?= base_url('hair-transplant-in-bangalore') ?>">Bangalore</a> typically have higher per-graft rates than <a href="<?= base_url('hair-transplant-in-ludhiana') ?>">Ludhiana</a>. Clinical quality at IHT is consistent across all three.</p>
+          <p class="hcc2-factor-text"><a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">Delhi</a> and <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">Bangalore</a> typically have higher per-graft rates than <a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">Ludhiana</a>. Clinical quality at IHT is consistent across all three.</p>
         </div>
         <div class="hcc2-factor">
           <div class="hcc2-factor-ico">&#128138;</div>
