@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Hair Transplant Cost in Indore</h1>
-    <p class="page-sub">Hair transplant for Indore patients at IHT Delhi: graft-based cost from ₹50,000, no-cost EMI, video consultation and travel planning from Indore.</p>
+    <p class="page-sub">Cost, techniques, results and recovery explained for patients from Indore, with doctor-led planning at IHT.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -30,9 +30,42 @@
   <div class="container">
     <div class="cs-wrap">
       <div class="cs-content">
-        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>Patients from Indore and western Madhya Pradesh have their hair transplant at IHT's Delhi clinic in Greater Kailash-I. You consult a doctor by video from Indore, make one trip for the procedure and recover at home, with follow-ups by video. Treatment typically costs ₹50,000 to ₹4,50,000, depending on the number of grafts and the technique, and no-cost EMI is available.</p></div>
+        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>A hair transplant for patients in Indore typically costs ₹50,000 to ₹4,50,000, depending on the number of grafts and the technique. The choices that matter most are who performs the surgery, which technique suits your hair and whether your hair loss is ready for a transplant. IHT treats Indore patients at its Delhi clinic in Greater Kailash-I, with a video consultation first and follow-ups by video, and no-cost EMI is available.</p></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Hair transplant in Indore: what you need to know</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          If you are searching for a hair transplant in Indore, you probably want clear answers to a few questions: what it will cost, whether the result will look natural, who will actually perform the surgery and how much time you will need off. This page answers each of them for patients from Indore and western Madhya Pradesh, so you can compare options and decide with confidence.
+        </p>
+        <p class="cs-text">
+          Indore is the commercial capital of Madhya Pradesh, known for its street food at Sarafa Bazaar and for repeatedly being ranked India's cleanest city. As in most cities, patients in Indore often find it hard to compare clinics on price alone, because two quotes for the same number of grafts can describe very different procedures. The sections below explain what to look for.
+        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>What will it cost?</h3><p>Treatment starts from ₹50,000 and depends on your graft count and technique. See the cost tables below for Indore patients.</p></div>
+          <div class="iht-card"><h3>Will it look natural?</h3><p>Natural results depend on hairline design, graft angle and density planning by the surgeon, not just graft numbers.</p></div>
+          <div class="iht-card"><h3>Who performs it?</h3><p>At IHT, planning is doctor-led, under the clinical leadership of Dr Kapil Dua, Past President of the ISHRS.</p></div>
+          <div class="iht-card"><h3>How much time off?</h3><p>It is a day procedure. Many people with office jobs return within about one to two weeks.</p></div>
+        </div>
+
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -85,10 +118,10 @@
     <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
   </div>
 </section>
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair transplant for patients from Indore</h2>
+    <h2 class="results-title">Is a hair transplant right for you?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -100,11 +133,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Indore is the commercial capital of Madhya Pradesh, known for its street food at Sarafa Bazaar and for repeatedly being ranked India's cleanest city.
+          Not everyone who searches for a hair transplant needs one now. A transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp and a good donor area at the back and sides of the head. Early or still-active hair loss often responds to medicines or PRP first, and surgery is planned once the pattern is clearer. That is why every Indore enquiry starts with a doctor looking at your hair loss, not with a graft count.
         </p>
-        <p class="cs-text">
-          Indore has direct flights to Delhi, so patients usually fly in and plan a short stay around the procedure. Your procedure is planned and performed by IHT's hair transplant surgeons under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS).
-        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Usually a good fit</h3><p>Patterned hair loss at the hairline, temples, mid-scalp or crown; a dense donor area; hair loss that has slowed or is being treated; age 25 or over.</p></div>
+          <div class="iht-card"><h3>Usually better to wait</h3><p>Diffuse thinning across the whole scalp, a weak donor area, rapid hair loss that has not been assessed, or scalp conditions that need treatment first.</p></div>
+        </div>
 
       </div>
     </div>
@@ -112,10 +146,10 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Which treatments do Indore patients plan at IHT?</h2>
+    <h2 class="results-title">Hair transplant options for Indore patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -144,63 +178,10 @@
   </div>
 </section>
 
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Do you need a hair transplant yet?</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Not everyone who asks about a transplant needs one now. Early or still-active hair loss often responds to medicines or PRP first, and surgery is planned once the pattern is clearer. That is why every Indore enquiry starts with a doctor looking at your hair loss, not with a graft count.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Consult from Indore, one trip to Delhi, recover at home</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <ul class="feature-list">
-          <li><strong>Step 1, consult from Indore:</strong> share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and written quote.</li>
-          <li><strong>Step 2, the procedure in Delhi:</strong> a hair transplant is a day procedure, done under local anaesthesia at IHT Delhi.</li>
-          <li><strong>Step 3, recover at home:</strong> aftercare instructions are explained before you leave, and check-ups during recovery are done by video, so you do not need to travel again unless the doctor advises it.</li>
-        </ul>
-        <p class="cs-text">
-          Because Indore is a flight away, the video consultation does most of the planning: the doctor reviews your photos and history and gives a graft estimate and written quote before you book. You then fly in for the procedure, usually staying one or two nights, and follow-up is done by video once you are home.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Getting from Indore to IHT Delhi</h2>
+    <h2 class="results-title">Hair transplant cost in Indore</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -212,62 +193,8 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Flights from Indore to Delhi take about an hour and a half. Overnight trains take around twelve to fourteen hours. The clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm.
+          The cost for Indore patients is the same as at the clinic itself: it depends on the number of grafts you need and the technique, not on the city you travel from. Every quote is confirmed in writing after a scalp and donor assessment.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Option, Approximate time, Good to know" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
-            <tbody>
-                <tr><td>Flight to Delhi</td><td>About 1.5 hours</td><td>Then about 45 minutes to 1 hour by road to Greater Kailash-I</td></tr>
-                <tr><td>Overnight train</td><td>About 12 to 14 hours</td><td>Arrive in the morning</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Where to stay</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          There are hotels and serviced apartments across south Delhi, many within a short drive of Greater Kailash-I. Indira Gandhi International Airport is roughly 45 minutes to an hour by road from the clinic, depending on traffic.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Hair transplant cost for Indore patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
         <p class="cs-text">
           Your cost depends on the number of grafts you need and the technique your surgeon recommends.
         </p>
@@ -288,7 +215,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Hair transplant cost by number of grafts</h2>
@@ -325,7 +252,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">How many grafts will you need?</h2>
@@ -365,6 +292,36 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What affects the cost of a hair transplant in Indore?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Number of grafts</h3><p>The biggest factor. More extensive hair loss needs more grafts and sometimes two sessions.</p></div>
+          <div class="iht-card"><h3>Technique</h3><p>FUE, Bio-FUE™ and unshaven FUE are priced differently per graft.</p></div>
+          <div class="iht-card"><h3>Surgeon involvement</h3><p>Experienced surgeons focus on hairline design, safe extraction and donor protection, which reduces the risk of corrective procedures later.</p></div>
+          <div class="iht-card"><h3>Donor quality and hair type</h3><p>Donor density and hair characteristics affect how many grafts can be taken and how the plan is built.</p></div>
+        </div>
+        <p class="cs-text">
+          A very low rate per graft is not always better value. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="internal-grey">
   <div class="container">
 
@@ -390,6 +347,34 @@
 </section>
 
 <section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What happens on the day of the procedure?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <ol class="iht-steps">
+          <li><h3>Arrival and checks</h3><p>Consent, photographs and a final review of your plan.</p></li>
+          <li><h3>Hairline design</h3><p>Your surgeon marks the hairline and the areas to be treated.</p></li>
+          <li><h3>Local anaesthesia</h3><p>A numbing gel, then local anaesthetic. After a few minutes of stinging, you feel pressure rather than pain.</p></li>
+          <li><h3>Extraction and implantation</h3><p>Grafts are taken from the back and sides of the head and placed at planned angles and density. This usually takes 4 to 8 hours.</p></li>
+          <li><h3>Aftercare briefing</h3><p>Washing, sleeping and medication instructions before you go home the same day.</p></li>
+        </ol>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Recovery timeline</h2>
@@ -418,50 +403,6 @@
         <p class="cs-text">
           Where suitable, your doctor may also recommend <a href="<?= base_url('prp-hair-treatment') ?>">PRP hair treatment</a> to support your existing hair during recovery.
         </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Your surgical team</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
-        </p>
-        <div class="iht-docs">
-          <article class="iht-doc">
-            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
-            <div class="iht-doc-body">
-              <h3>Dr Kapil Dua</h3>
-              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
-              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
-              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
-            </div>
-          </article>
-          <article class="iht-doc">
-            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
-            <div class="iht-doc-body">
-              <h3>Dr Aman Dua</h3>
-              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
-              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
-              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
-            </div>
-          </article>
-        </div>
 
       </div>
     </div>
@@ -536,7 +477,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">How to choose a hair transplant clinic</h2>
+    <h2 class="results-title">How to choose a hair transplant surgeon for Indore patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -557,6 +498,115 @@
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
         </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Your hair transplant is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of two doctors who have each served as president of leading hair restoration bodies. Together, Dr Kapil Dua and Dr Aman Dua developed Bio-FUE™, IHT's trademarked hair transplant technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Planning your hair transplant from Indore</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Because Indore is a flight away, the video consultation does most of the planning: the doctor reviews your photos and history and gives a graft estimate and written quote before you book. You then fly in for the procedure, usually staying one or two nights, and follow-up is done by video once you are home.
+        </p>
+        <ol class="iht-steps">
+          <li><h3>Consult from Indore</h3><p>Share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and written quote.</p></li>
+          <li><h3>The procedure in Delhi</h3><p>A day procedure under local anaesthesia at IHT Delhi.</p></li>
+          <li><h3>Recover at home</h3><p>Aftercare is explained before you leave, and check-ups are done by video, so you do not need to travel again unless the doctor advises it.</p></li>
+        </ol>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Getting from Indore to IHT Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Flights from Indore to Delhi take about an hour and a half. Overnight trains take around twelve to fourteen hours. The clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi and is open Monday to Sunday, 10:30 am to 6:30 pm.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Option, Approximate time, Good to know" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>Flight to Delhi</td><td>About 1.5 hours</td><td>Then about 45 minutes to 1 hour by road to Greater Kailash-I</td></tr>
+                <tr><td>Overnight train</td><td>About 12 to 14 hours</td><td>Arrive in the morning</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Where to stay: there are hotels and serviced apartments across south Delhi, many within a short drive of Greater Kailash-I. Indira Gandhi International Airport is roughly 45 minutes to an hour by road from the clinic, depending on traffic.
+        </p>
 
       </div>
     </div>

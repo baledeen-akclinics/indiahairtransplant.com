@@ -21,7 +21,7 @@
     </nav>
 
     <h1 class="page-title">Hair Transplant Cost in Ghaziabad</h1>
-    <p class="page-sub">Hair transplant for Ghaziabad patients at IHT Delhi: graft-based cost from ₹50,000, no-cost EMI, video consultation and travel planning from Ghaziabad.</p>
+    <p class="page-sub">Cost, techniques, results and recovery explained for patients from Ghaziabad, with doctor-led planning at IHT.</p>
     <?= $this->include('partials/hero-consult-cta') ?>
   </div>
 </section>
@@ -30,9 +30,42 @@
   <div class="container">
     <div class="cs-wrap">
       <div class="cs-content">
-        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>Patients from Ghaziabad, Indirapuram, Vaishali and Raj Nagar Extension have their hair transplant at IHT's Delhi clinic in Greater Kailash-I. You consult a doctor by video from Ghaziabad, make a short trip for the procedure and recover at home, with follow-ups by video. Treatment typically costs ₹50,000 to ₹4,50,000, depending on the number of grafts and the technique, and no-cost EMI is available.</p></div>
+        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>A hair transplant for patients in Ghaziabad typically costs ₹50,000 to ₹4,50,000, depending on the number of grafts and the technique. The choices that matter most are who performs the surgery, which technique suits your hair and whether your hair loss is ready for a transplant. IHT treats Ghaziabad patients at its Delhi clinic in Greater Kailash-I, with a video consultation first and follow-ups by video, and no-cost EMI is available.</p></div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Hair transplant in Ghaziabad: what you need to know</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          If you are searching for a hair transplant in Ghaziabad, you probably want clear answers to a few questions: what it will cost, whether the result will look natural, who will actually perform the surgery and how much time you will need off. This page answers each of them for patients from Ghaziabad, Indirapuram, Vaishali and Raj Nagar Extension, so you can compare options and decide with confidence.
+        </p>
+        <p class="cs-text">
+          Ghaziabad sits on Delhi's eastern edge and is one of the largest cities in the National Capital Region, with neighbourhoods such as Indirapuram, Vaishali and Raj Nagar Extension growing quickly alongside its long-established industrial areas. As in most cities, patients in Ghaziabad often find it hard to compare clinics on price alone, because two quotes for the same number of grafts can describe very different procedures. The sections below explain what to look for.
+        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>What will it cost?</h3><p>Treatment starts from ₹50,000 and depends on your graft count and technique. See the cost tables below for Ghaziabad patients.</p></div>
+          <div class="iht-card"><h3>Will it look natural?</h3><p>Natural results depend on hairline design, graft angle and density planning by the surgeon, not just graft numbers.</p></div>
+          <div class="iht-card"><h3>Who performs it?</h3><p>At IHT, planning is doctor-led, under the clinical leadership of Dr Kapil Dua, Past President of the ISHRS.</p></div>
+          <div class="iht-card"><h3>How much time off?</h3><p>It is a day procedure. Many people with office jobs return within about one to two weeks.</p></div>
+        </div>
+
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -85,10 +118,10 @@
     <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
   </div>
 </section>
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Hair transplant for patients from Ghaziabad</h2>
+    <h2 class="results-title">Is a hair transplant right for you?</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -100,11 +133,12 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Ghaziabad sits on Delhi's eastern edge and is one of the largest cities in the National Capital Region, with neighbourhoods such as Indirapuram, Vaishali and Raj Nagar Extension growing quickly alongside its long-established industrial areas.
+          Not everyone who searches for a hair transplant needs one now. A transplant works best for people with a clear, stable pattern of hair loss, a healthy scalp and a good donor area at the back and sides of the head. Early or still-active hair loss often responds to medicines or PRP first, and surgery is planned once the pattern is clearer. That is why every Ghaziabad enquiry starts with a doctor looking at your hair loss, not with a graft count.
         </p>
-        <p class="cs-text">
-          Because Ghaziabad is effectively part of Delhi NCR, most patients can attend the consultation, the procedure and early check-ups without arranging a stay. Your procedure is planned and performed by IHT's hair transplant surgeons under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS).
-        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Usually a good fit</h3><p>Patterned hair loss at the hairline, temples, mid-scalp or crown; a dense donor area; hair loss that has slowed or is being treated; age 25 or over.</p></div>
+          <div class="iht-card"><h3>Usually better to wait</h3><p>Diffuse thinning across the whole scalp, a weak donor area, rapid hair loss that has not been assessed, or scalp conditions that need treatment first.</p></div>
+        </div>
 
       </div>
     </div>
@@ -112,10 +146,10 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Which treatments do Ghaziabad patients plan at IHT?</h2>
+    <h2 class="results-title">Hair transplant options for Ghaziabad patients</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -144,63 +178,10 @@
   </div>
 </section>
 
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Do you need a hair transplant yet?</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Not everyone who asks about a transplant needs one now. Early or still-active hair loss often responds to medicines or PRP first, and surgery is planned once the pattern is clearer. That is why every Ghaziabad enquiry starts with a doctor looking at your hair loss, not with a graft count.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">Consult from Ghaziabad, a short trip to Delhi, recover at home</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <ul class="feature-list">
-          <li><strong>Step 1, consult from Ghaziabad:</strong> share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and written quote.</li>
-          <li><strong>Step 2, the procedure in Delhi:</strong> a hair transplant is a day procedure, done under local anaesthesia at IHT Delhi.</li>
-          <li><strong>Step 3, recover at home:</strong> aftercare instructions are explained before you leave, and check-ups during recovery are done by video, so you do not need to travel again unless the doctor advises it.</li>
-        </ul>
-        <p class="cs-text">
-          Most Ghaziabad patients come for a consultation first, then return on the day of the procedure and go home the same evening. Early check-ups can be in person or by video.
-        </p>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-white">
-  <div class="container">
-
-    <h2 class="results-title">Getting from Ghaziabad to IHT Delhi</h2>
+    <h2 class="results-title">Hair transplant cost in Ghaziabad</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -212,39 +193,8 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The clinic is about 30 to 35 km from central Ghaziabad. By car or taxi the journey usually takes one to one and a half hours, depending on traffic. Delhi Metro connects Ghaziabad (Red Line and Blue Line) to the city network, and the Namo Bharat rapid rail runs from Ghaziabad to Sarai Kale Khan, a short drive from Greater Kailash-I. The clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi. It is open Monday to Sunday, 10:30 am to 6:30 pm.
+          The cost for Ghaziabad patients is the same as at the clinic itself: it depends on the number of grafts you need and the technique, not on the city you travel from. Every quote is confirmed in writing after a scalp and donor assessment.
         </p>
-        <div class="iht-table-wrap" role="region" aria-label="Option, Approximate time, Good to know" tabindex="0">
-          <table class="iht-cost-table">
-            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
-            <tbody>
-                <tr><td>Car or taxi</td><td>About 1 to 1.5 hours</td><td>Easiest on procedure day, as you should not drive yourself home</td></tr>
-                <tr><td>Namo Bharat rapid rail</td><td>Under 30 minutes to Sarai Kale Khan</td><td>Then a short drive to Greater Kailash-I</td></tr>
-                <tr><td>Delhi Metro</td><td>About 1 to 1.5 hours</td><td>Greater Kailash station is on the Magenta Line</td></tr>
-            </tbody>
-          </table>
-        </div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Hair transplant cost for Ghaziabad patients</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
         <p class="cs-text">
           Your cost depends on the number of grafts you need and the technique your surgeon recommends.
         </p>
@@ -345,6 +295,36 @@
 <section class="internal-white">
   <div class="container">
 
+    <h2 class="results-title">What affects the cost of a hair transplant in Ghaziabad?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Number of grafts</h3><p>The biggest factor. More extensive hair loss needs more grafts and sometimes two sessions.</p></div>
+          <div class="iht-card"><h3>Technique</h3><p>FUE, Bio-FUE™ and unshaven FUE are priced differently per graft.</p></div>
+          <div class="iht-card"><h3>Surgeon involvement</h3><p>Experienced surgeons focus on hairline design, safe extraction and donor protection, which reduces the risk of corrective procedures later.</p></div>
+          <div class="iht-card"><h3>Donor quality and hair type</h3><p>Donor density and hair characteristics affect how many grafts can be taken and how the plan is built.</p></div>
+        </div>
+        <p class="cs-text">
+          A very low rate per graft is not always better value. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
     <h2 class="results-title">What the cost includes and no-cost EMI</h2>
 
     <div class="results-divider" aria-hidden="true">
@@ -359,6 +339,34 @@
         <p class="cs-text">
           The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">What happens on the day of the procedure?</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <ol class="iht-steps">
+          <li><h3>Arrival and checks</h3><p>Consent, photographs and a final review of your plan.</p></li>
+          <li><h3>Hairline design</h3><p>Your surgeon marks the hairline and the areas to be treated.</p></li>
+          <li><h3>Local anaesthesia</h3><p>A numbing gel, then local anaesthetic. After a few minutes of stinging, you feel pressure rather than pain.</p></li>
+          <li><h3>Extraction and implantation</h3><p>Grafts are taken from the back and sides of the head and placed at planned angles and density. This usually takes 4 to 8 hours.</p></li>
+          <li><h3>Aftercare briefing</h3><p>Washing, sleeping and medication instructions before you go home the same day.</p></li>
+        </ol>
 
       </div>
     </div>
@@ -405,6 +413,101 @@
 <section class="internal-white">
   <div class="container">
 
+    <h2 class="results-title">Risks and side effects of a hair transplant</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Like any surgical procedure, a hair transplant comes with expected healing responses and a small number of uncommon complications. Most side effects are mild, temporary and settle on their own within the first few weeks. Knowing what is normal in advance makes recovery far less worrying.
+        </p>
+        <div class="iht-cards iht-cards--3">
+          <div class="iht-card"><h3>Swelling</h3><p>Caused by the anaesthetic fluid. It usually builds over the first two days, can move down to the forehead, and clears within seven to ten days.</p></div>
+          <div class="iht-card"><h3>Redness and tenderness</h3><p>The donor and recipient areas look red and feel tender at first. Redness in the recipient area usually fades within two to four weeks.</p></div>
+          <div class="iht-card"><h3>Itching and scabs</h3><p>Itching is common in the first week as tiny wounds close. Do not scratch; the prescribed saline spray helps. Small scabs usually shed within ten to fourteen days.</p></div>
+          <div class="iht-card"><h3>Temporary numbness</h3><p>Reduced sensation at the donor or recipient area usually returns within a few weeks to three months as small nerves recover.</p></div>
+          <div class="iht-card"><h3>Shock loss</h3><p>Temporary shedding of transplanted or nearby hair two to six weeks after surgery. The follicles stay in place, and new hair grows back over the following months.</p></div>
+          <div class="iht-card"><h3>Folliculitis</h3><p>Small pimple-like bumps can appear as new hairs push through, usually four to eight weeks after surgery. Most settle on their own; persistent cases are treated by the doctor.</p></div>
+        </div>
+        <div class="iht-callout">Infection, visible donor scarring and poor graft growth are uncommon when a transplant is properly planned, done in a sterile setting and led by a qualified surgeon. Visible donor thinning is usually the result of over-harvesting, which is why IHT plans grafts over your lifetime rather than one session.</div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Aftercare: what to do and what to avoid</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The first week after surgery is the most important for graft stability. You will receive written instructions before you leave, and the team is available for questions during recovery.
+        </p>
+        <div class="iht-cards">
+          <div class="iht-card"><h3>Do</h3><p>Follow the prescribed wash routine and saline spray; sleep with your head slightly elevated for the first nights; take medicines as prescribed; eat a balanced diet rich in protein, fruit and vegetables, and drink plenty of water.</p></div>
+          <div class="iht-card"><h3>Avoid</h3><p>Touching, scratching or rubbing the grafts; exercise, heavy sweating, smoking and alcohol in the first week; tight caps; direct sun on the scalp; and gym or swimming for about three weeks, as advised.</p></div>
+        </div>
+        <p class="cs-text">
+          If you travel back to Ghaziabad soon after the procedure, carry a soft, loose cap, avoid pressing the grafts against a headrest, and keep follow-up appointments by video.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">How to choose a hair transplant surgeon for Ghaziabad patients</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The person who plans and performs your surgery affects your result more than any single technique. Before you book anywhere, ask:
+        </p>
+        <ul class="feature-list">
+          <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
+          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
+          <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
+          <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
     <h2 class="results-title">Your surgical team</h2>
 
     <div class="results-divider" aria-hidden="true">
@@ -446,43 +549,10 @@
   </div>
 </section>
 
-<section class="internal-grey">
-  <div class="container">
-
-    <h2 class="results-title">Risks and side effects of a hair transplant</h2>
-
-    <div class="results-divider" aria-hidden="true">
-      <span class="line"></span>
-      <span class="cross">✚</span>
-      <span class="line"></span>
-    </div>
-
-    <div class="cs-wrap">
-      <div class="cs-content">
-
-        <p class="cs-text">
-          Like any surgical procedure, a hair transplant comes with expected healing responses and a small number of uncommon complications. Most side effects are mild, temporary and settle on their own within the first few weeks. Knowing what is normal in advance makes recovery far less worrying.
-        </p>
-        <div class="iht-cards iht-cards--3">
-          <div class="iht-card"><h3>Swelling</h3><p>Caused by the anaesthetic fluid. It usually builds over the first two days, can move down to the forehead, and clears within seven to ten days.</p></div>
-          <div class="iht-card"><h3>Redness and tenderness</h3><p>The donor and recipient areas look red and feel tender at first. Redness in the recipient area usually fades within two to four weeks.</p></div>
-          <div class="iht-card"><h3>Itching and scabs</h3><p>Itching is common in the first week as tiny wounds close. Do not scratch; the prescribed saline spray helps. Small scabs usually shed within ten to fourteen days.</p></div>
-          <div class="iht-card"><h3>Temporary numbness</h3><p>Reduced sensation at the donor or recipient area usually returns within a few weeks to three months as small nerves recover.</p></div>
-          <div class="iht-card"><h3>Shock loss</h3><p>Temporary shedding of transplanted or nearby hair two to six weeks after surgery. The follicles stay in place, and new hair grows back over the following months.</p></div>
-          <div class="iht-card"><h3>Folliculitis</h3><p>Small pimple-like bumps can appear as new hairs push through, usually four to eight weeks after surgery. Most settle on their own; persistent cases are treated by the doctor.</p></div>
-        </div>
-        <div class="iht-callout">Infection, visible donor scarring and poor graft growth are uncommon when a transplant is properly planned, done in a sterile setting and led by a qualified surgeon. Visible donor thinning is usually the result of over-harvesting, which is why IHT plans grafts over your lifetime rather than one session.</div>
-
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Aftercare: what to do and what to avoid</h2>
+    <h2 class="results-title">Planning your hair transplant from Ghaziabad</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -494,15 +564,13 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The first week after surgery is the most important for graft stability. You will receive written instructions before you leave, and the team is available for questions during recovery.
+          Most Ghaziabad patients come for a consultation first, then return on the day of the procedure and go home the same evening. Early check-ups can be in person or by video.
         </p>
-        <div class="iht-cards">
-          <div class="iht-card"><h3>Do</h3><p>Follow the prescribed wash routine and saline spray; sleep with your head slightly elevated for the first nights; take medicines as prescribed; eat a balanced diet rich in protein, fruit and vegetables, and drink plenty of water.</p></div>
-          <div class="iht-card"><h3>Avoid</h3><p>Touching, scratching or rubbing the grafts; exercise, heavy sweating, smoking and alcohol in the first week; tight caps; direct sun on the scalp; and gym or swimming for about three weeks, as advised.</p></div>
-        </div>
-        <p class="cs-text">
-          If you travel back to Ghaziabad soon after the procedure, carry a soft, loose cap, avoid pressing the grafts against a headrest, and keep follow-up appointments by video.
-        </p>
+        <ol class="iht-steps">
+          <li><h3>Consult from Ghaziabad</h3><p>Share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and written quote.</p></li>
+          <li><h3>The procedure in Delhi</h3><p>A day procedure under local anaesthesia at IHT Delhi.</p></li>
+          <li><h3>Recover at home</h3><p>Aftercare is explained before you leave, and check-ups are done by video, so you do not need to travel again unless the doctor advises it.</p></li>
+        </ol>
 
       </div>
     </div>
@@ -513,7 +581,7 @@
 <section class="internal-grey">
   <div class="container">
 
-    <h2 class="results-title">How to choose a hair transplant clinic</h2>
+    <h2 class="results-title">Getting from Ghaziabad to IHT Delhi</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
@@ -525,15 +593,18 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The person who plans and performs your surgery affects your result more than any single technique. Before you book anywhere, ask:
+          The clinic is about 30 to 35 km from central Ghaziabad. By car or taxi the journey usually takes one to one and a half hours, depending on traffic. Delhi Metro connects Ghaziabad (Red Line and Blue Line) to the city network, and the Namo Bharat rapid rail runs from Ghaziabad to Sarai Kale Khan, a short drive from Greater Kailash-I. The clinic is at M-20, Greater Kailash-I, near M Block Market, New Delhi and is open Monday to Sunday, 10:30 am to 6:30 pm.
         </p>
-        <ul class="feature-list">
-          <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
-          <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
-          <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
-          <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
-        </ul>
+        <div class="iht-table-wrap" role="region" aria-label="Option, Approximate time, Good to know" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Option</th><th>Approximate time</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>Car or taxi</td><td>About 1 to 1.5 hours</td><td>Easiest on procedure day, as you should not drive yourself home</td></tr>
+                <tr><td>Namo Bharat rapid rail</td><td>Under 30 minutes to Sarai Kale Khan</td><td>Then a short drive to Greater Kailash-I</td></tr>
+                <tr><td>Delhi Metro</td><td>About 1 to 1.5 hours</td><td>Greater Kailash station is on the Magenta Line</td></tr>
+            </tbody>
+          </table>
+        </div>
 
       </div>
     </div>
