@@ -32,7 +32,7 @@
       <div class="cs-content">
         <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>Dutasteride is a prescription medicine that lowers DHT, the hormone behind male pattern hair loss. It blocks both types of the enzyme that make DHT, so it lowers DHT more than finasteride. It is approved for male pattern hair loss in Japan and South Korea and is used off-label in many other countries. It should only be taken under a doctor's supervision.</p></div>
         <p class="cs-text">
-          Dutasteride was first approved to treat an enlarged prostate. Because it acts on the same hormone pathway as finasteride, dermatologists also use it for male pattern hair loss, usually when finasteride has not worked well enough. It is a stronger medicine, and it is not a first step for most patients. This page explains how it works, how it compares with finasteride and what to know before starting.
+          Dutasteride was first approved to treat an enlarged prostate. Because it acts on the same hormone pathway as finasteride, dermatologists also use it for male pattern hair loss, usually when finasteride has not worked well enough. It is a stronger medicine, and it is not a first step for most patients, so it should only be started after a dermatologist has confirmed male pattern hair loss and weighed the benefits against the possible side effects.
         </p>
       </div>
     </div>

@@ -30,7 +30,7 @@
       <div class="cs-content">
         <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>International patients can plan a hair transplant at IHT Clinic® without a long stay in India. You start with a video consultation, receive a graft estimate and quote, then travel for the procedure, which is done as a day procedure. Most patients need only one or two clinic visits, and follow-up during recovery is done by video once you are home.</p></div>
         <p class="cs-text">
-          Many of IHT's patients live outside India, including NRIs visiting family and people who travel specifically for treatment from countries such as the USA, Canada, Australia, New Zealand and the Gulf. A transplant abroad raises practical questions: how to judge a clinic from a distance, how long to stay, when it is safe to fly and what happens if you have a question after returning home. This page answers each of them.
+          Many of IHT's patients live outside India, including NRIs visiting family and people who travel specifically for treatment from countries such as the USA, Canada, Australia, New Zealand and the Gulf. A transplant abroad raises practical questions: how to judge a clinic from a distance, how long to stay, when it is safe to fly and what happens if you have a question after returning home. IHT plans each of these with you before you travel, so the trip is short and the follow-up continues once you are home.
         </p>
       </div>
     </div>

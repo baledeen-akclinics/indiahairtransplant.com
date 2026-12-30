@@ -30,7 +30,7 @@
       <div class="cs-content">
         <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>IHT Clinic® offers surgical hair restoration for the scalp, beard, moustache, eyebrows and body, using FUE, Bio-FUE™ and unshaven FUE, alongside non-surgical treatments such as PRP, GFC, low-level laser therapy and medicines. A doctor examines your scalp first and recommends the option, or combination, that suits your stage of hair loss.</p></div>
         <p class="cs-text">
-          Hair loss has many causes, and the right treatment depends on which one you have. Some people need a transplant, some need medical treatment to protect the hair they still have, and many benefit from both. This page brings every IHT service together, explains what each one is for and shows how the doctor decides which path suits you.
+          Hair loss has many causes, and the right treatment depends on which one you have. Some people need a transplant, some need medical treatment to protect the hair they still have, and many benefit from both. At IHT, every plan starts with a doctor's diagnosis, and treatment ranges from FUE and Bio-FUE™ hair transplants to PRP, GFC and prescribed medicines, often combined for a longer-lasting result.
         </p>
       </div>
     </div>

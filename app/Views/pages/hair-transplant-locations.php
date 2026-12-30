@@ -30,7 +30,7 @@
       <div class="cs-content">
         <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>IHT has four clinics: one in Greater Kailash-I, Delhi, two in Ludhiana (Sarabha Nagar and South City) and one in Indiranagar, Bangalore. All are open Monday to Sunday, 10:30 am to 6:30 pm. Patients from other cities start with a video consultation and usually need only one or two visits, because a hair transplant is a day procedure.</p></div>
         <p class="cs-text">
-          IHT treats patients from across India and around the world. Most patients visit the IHT clinic nearest to them, while those travelling from further away plan their treatment around a video consultation and a single visit for the procedure. This page lists every IHT hair transplant location, the cities each clinic serves and how a visit is planned.
+          IHT treats patients from across India and around the world. Most patients visit the IHT hair transplant location nearest to them, in Delhi, Ludhiana or Bangalore, while those travelling from further away plan their treatment around a video consultation and a single visit for the procedure. Each clinic is doctor-led, open seven days a week and offers the same techniques, from FUE and Bio-FUE™ to non-surgical hair loss treatment.
         </p>
       </div>
     </div>

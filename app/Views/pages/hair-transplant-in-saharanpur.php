@@ -51,10 +51,10 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          If you are searching for a hair transplant in Saharanpur, you probably want clear answers to a few questions: what it will cost, whether the result will look natural, who will actually perform the surgery and how much time you will need off. This page answers each of them for patients from Saharanpur, Deoband and nearby towns, so you can compare options and decide with confidence.
+          Patients looking for a hair transplant in Saharanpur have a wide choice, from local clinics to specialist hair restoration centres in other cities. Finding the best hair transplant clinic for you usually comes down to a few things: an experienced, qualified hair transplant surgeon who plans and leads the procedure, a technique suited to your hair such as FUE or Bio-FUE™, honest advice on whether you are ready for surgery, and a clear per-graft quote. Price matters, but two quotes for the same number of grafts can describe very different procedures, so the surgeon's experience, the hairline design and the care taken with your donor area matter more than the headline figure. A well-planned transplant uses your own follicles, looks natural as you age and protects donor hair for the future.
         </p>
         <p class="cs-text">
-          Saharanpur, in western Uttar Pradesh, is famous for its wood carving industry and is an important railway junction for the region. As in most cities, patients in Saharanpur often find it hard to compare clinics on price alone, because two quotes for the same number of grafts can describe very different procedures. The sections below explain what to look for.
+          Saharanpur, in western Uttar Pradesh, is famous for its wood carving industry and is an important railway junction for the region. IHT Clinic® treats patients from Saharanpur, Deoband and nearby towns at its Delhi clinic in Greater Kailash-I, where every plan is doctor-led under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS), and Dr Aman Dua, Past President of AHRS India. As a rail junction, Saharanpur has regular trains to Delhi, so most patients can plan the procedure as one long day or with a single night in Delhi.
         </p>
         <div class="iht-cards">
           <div class="iht-card"><h3>What will it cost?</h3><p>Treatment starts from ₹50,000 and depends on your graft count and technique. See the cost tables below for Saharanpur patients.</p></div>
@@ -349,6 +349,36 @@
 <section class="internal-white">
   <div class="container">
 
+    <h2 class="results-title">How your hair transplant is planned at IHT</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          A good result is decided long before the procedure day. At IHT, planning starts with a doctor's diagnosis of your hair loss, followed by a hair analysis test, a check of your donor area and a discussion of what is realistic for your age and stage of hair loss. Patients from Saharanpur usually complete this first step by video consultation, and the surgeon then designs a temporary hairline, works out how many grafts your donor area can safely provide over your lifetime and confirms the technique in a written quote.
+        </p>
+        <ul class="feature-list">
+          <li><strong>Medical review:</strong> conditions such as diabetes, blood pressure or thyroid disorders are checked, because they can affect healing.</li>
+          <li><strong>Medicines:</strong> blood thinners, supplements and topical minoxidil are reviewed, and paused before surgery where advised.</li>
+          <li><strong>Before the day:</strong> avoid alcohol and smoking, wash your hair the day before and eat a normal meal on the morning of the procedure.</li>
+          <li><strong>What to wear:</strong> a loose, button-up top, so nothing needs to be pulled over your head afterwards.</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
     <h2 class="results-title">What happens on the day of the procedure?</h2>
 
     <div class="results-divider" aria-hidden="true">
@@ -360,6 +390,9 @@
     <div class="cs-wrap">
       <div class="cs-content">
 
+        <p class="cs-text">
+          A hair transplant at IHT is a day procedure under local anaesthesia, so you are awake, can take breaks and go home the same day. The length of the day depends on the number of grafts planned, and your team will tell you what to expect when your plan is confirmed.
+        </p>
         <ol class="iht-steps">
           <li><h3>Arrival and checks</h3><p>Consent, photographs and a final review of your plan.</p></li>
           <li><h3>Hairline design</h3><p>Your surgeon marks the hairline and the areas to be treated.</p></li>
@@ -374,7 +407,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Recovery timeline</h2>
@@ -410,7 +443,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Risks and side effects of a hair transplant</h2>
@@ -443,7 +476,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Aftercare: what to do and what to avoid</h2>
@@ -474,7 +507,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">How to choose a hair transplant surgeon for Saharanpur patients</h2>
@@ -505,7 +538,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Your surgical team</h2>
@@ -549,7 +582,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Planning your hair transplant from Saharanpur</h2>
@@ -578,7 +611,7 @@
   </div>
 </section>
 
-<section class="internal-grey">
+<section class="internal-white">
   <div class="container">
 
     <h2 class="results-title">Getting from Saharanpur to IHT Delhi</h2>
