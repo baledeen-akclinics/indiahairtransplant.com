@@ -243,7 +243,7 @@
 <section class="internal-white">
   <div class="container">
 
-    <h2 class="results-title">Bio-FUE compared with FUE and FUT</h2>
+    <h2 class="results-title">Bio-FUE vs FUE vs FUT: how they compare</h2>
 
     <div class="results-divider" aria-hidden="true">
       <span class="line"></span>
