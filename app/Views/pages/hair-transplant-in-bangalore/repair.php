@@ -185,7 +185,7 @@
         <div class="iht-cards iht-cards--3">
           <div class="iht-card"><h3>Doctor-led planning</h3><p>Every plan starts with a doctor's diagnosis, and your hairline and graft plan are made by the surgeon.</p></div>
           <div class="iht-card"><h3>Bio-FUE™ available</h3><p>IHT's trademarked technique, developed by Dr Kapil Dua and Dr Aman Dua, is planned where it suits you.</p></div>
-          <div class="iht-card"><h3>Written, per-graft quotes</h3><p>You know the graft count, technique and what is included before you decide.</p></div>
+          <div class="iht-card"><h3>Clear cost guidance</h3><p>You know the graft count, technique and what is included before you decide.</p></div>
           <div class="iht-card"><h3>Donor area protected</h3><p>Grafts are planned over your lifetime, not just for one session, to avoid over-harvesting.</p></div>
           <div class="iht-card"><h3>Open seven days</h3><p>The Bangalore clinic is open Monday to Sunday, so consultations and procedures fit around work.</p></div>
           <div class="iht-card"><h3>Follow-up by video</h3><p>Progress reviews over the following year can be done by video if you live far away.</p></div>

@@ -192,7 +192,7 @@
           <li><h3>Medical history</h3><p>The doctor asks about your hair loss, family history, health and any medicines you take.</p></li>
           <li><h3>Scalp and donor examination</h3><p>A hair analysis test checks the scalp, the pattern of hair loss and the strength of your donor area.</p></li>
           <li><h3>Your options explained</h3><p>You hear which options suit you, whether medicines, PRP or GFC, a hair transplant or a combination, and what each can realistically achieve.</p></li>
-          <li><h3>Plan and written quote</h3><p>If a transplant suits you, you receive a graft estimate and written quote, with no-cost EMI options if you want them.</p></li>
+          <li><h3>Plan and cost</h3><p>If a transplant suits you, you receive a graft estimate and an idea of the cost, with no-cost EMI options if you want them.</p></li>
         </ol>
         <div class="iht-callout">Bring a list of your current medicines and any recent blood test reports. If you cannot visit first, a video consultation is also available.</div>
 

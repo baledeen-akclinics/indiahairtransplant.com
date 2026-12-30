@@ -190,7 +190,7 @@
         <div class="iht-cards iht-cards--3">
           <div class="iht-card"><h3>Doctor-led planning</h3><p>Every plan starts with a doctor's diagnosis, and your hairline and graft plan are made by the surgeon.</p></div>
           <div class="iht-card"><h3>Bio-FUE™ available</h3><p>IHT's trademarked technique, developed by Dr Kapil Dua and Dr Aman Dua, is planned where it suits you.</p></div>
-          <div class="iht-card"><h3>Written, per-graft quotes</h3><p>You know the graft count, technique and what is included before you decide.</p></div>
+          <div class="iht-card"><h3>Clear cost guidance</h3><p>You know the graft count, technique and what is included before you decide.</p></div>
           <div class="iht-card"><h3>Donor area protected</h3><p>Grafts are planned over your lifetime, not just for one session, to avoid over-harvesting.</p></div>
           <div class="iht-card"><h3>Open seven days</h3><p>The Delhi clinic is open Monday to Sunday, so consultations and procedures fit around work.</p></div>
           <div class="iht-card"><h3>Follow-up by video</h3><p>Progress reviews over the following year can be done by video if you live far away.</p></div>
@@ -288,7 +288,7 @@
         </p>
         <ul class="feature-list">
           <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
           <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>

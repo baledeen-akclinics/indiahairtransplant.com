@@ -336,7 +336,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts you need and the technique, and is confirmed in writing after a scalp and donor assessment. No-cost EMI is available. Per-graft rates, cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">hair transplant cost in Bangalore</a>.
+          At IHT, a hair transplant starts from ₹50,000. Your cost depends on the number of grafts you need and the technique, and the final figure is shared after a consultation, once the doctor understands your requirements and expectations. No-cost EMI is available. Per-graft rates, cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">hair transplant cost in Bangalore</a>.
         </p>
 
       </div>

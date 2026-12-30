@@ -57,7 +57,7 @@
         <div class="iht-cards">
           <div class="iht-card"><h3>Doctor-led care</h3><p>Treatment is planned by surgeons under the clinical leadership of Dr Kapil Dua, Past President of the International Society of Hair Restoration Surgery (ISHRS).</p></div>
           <div class="iht-card"><h3>A short stay</h3><p>A hair transplant is a day procedure, and most patients need only one or two clinic visits in total.</p></div>
-          <div class="iht-card"><h3>Clear, written quotes</h3><p>You receive a per-graft quote in writing before you book flights, so there are no surprises on arrival.</p></div>
+          <div class="iht-card"><h3>Clear cost guidance</h3><p>The doctor explains the expected cost after understanding your requirements, so you can plan before you book flights.</p></div>
           <div class="iht-card"><h3>Care after you fly home</h3><p>Follow-up reviews during the first year are done by video, wherever you live.</p></div>
         </div>
 
@@ -86,7 +86,7 @@
 
         <ol class="iht-steps">
           <li><h3>Video consultation</h3><p>Share clear photos of your scalp from the front, top, crown and back, along with your medical history. The doctor assesses your hair loss, donor area and suitability.</p></li>
-          <li><h3>Plan and written quote</h3><p>You receive an estimate of the grafts you need, the technique and a written quote, so you can confirm the plan before you book flights.</p></li>
+          <li><h3>Plan and cost</h3><p>You receive an estimate of the grafts you need, the technique and the expected cost, so you can confirm the plan before you book flights.</p></li>
           <li><h3>Procedure in India</h3><p>The transplant is done at your chosen clinic as a day procedure under local anaesthesia. Most patients need only one or two visits in total.</p></li>
           <li><h3>Recovery at home</h3><p>Aftercare instructions are explained before you leave, and follow-up check-ups during the first year are done by video.</p></li>
         </ol>
@@ -146,7 +146,7 @@
         </p>
         <ul class="feature-list">
           <li>The quoted cost includes the surgery, the surgeon's fees, operation theatre charges and the medication involved.</li>
-          <li>Your quote is confirmed in writing after the doctor reviews your photos and examines your scalp.</li>
+          <li>The final cost is shared after the doctor reviews your photos, examines your scalp and understands your requirements and expectations.</li>
           <li>No-cost EMI options are available through Indian finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.</li>
         </ul>
         <p class="cs-text">
@@ -331,7 +331,7 @@
         </p>
         <ul class="feature-list">
           <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
           <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
@@ -375,7 +375,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Yes. The video consultation and written quote come first, so you can confirm the plan before you book travel.
+          Yes. The video consultation and cost discussion come first, so you can confirm the plan before you book travel.
         </div>
       </article>
 
@@ -502,7 +502,7 @@
           "name": "Can I get a quote before I book flights?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The video consultation and written quote come first, so you can confirm the plan before you book travel."
+            "text": "Yes. The video consultation and cost discussion come first, so you can confirm the plan before you book travel."
           }
         },
         {

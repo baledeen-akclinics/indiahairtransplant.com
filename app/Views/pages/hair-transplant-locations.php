@@ -135,7 +135,7 @@
         </p>
         <ol class="iht-steps">
           <li><h3>Video consultation from home</h3><p>Share clear scalp photos and your medical history. The doctor assesses your hair loss and donor area and tells you whether you need a transplant, medicines or both.</p></li>
-          <li><h3>Plan and quote</h3><p>You receive a graft estimate and written quote, so you can plan travel dates and budget with confidence.</p></li>
+          <li><h3>Plan and quote</h3><p>You receive a graft estimate and an idea of the cost, so you can plan travel dates and budget with confidence.</p></li>
           <li><h3>Procedure day</h3><p>A hair transplant is a day procedure under local anaesthesia. Many outstation patients return home the same day; those travelling further usually stay one or two nights.</p></li>
           <li><h3>Follow-up by video</h3><p>Check-ups during recovery are done by video, so you do not need to travel again unless the doctor advises it.</p></li>
         </ol>
@@ -226,7 +226,7 @@
         </p>
         <ul class="feature-list">
           <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
           <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
@@ -290,7 +290,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. Your quote is confirmed in writing after the doctor examines your scalp.
+          Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. The final cost is shared after the doctor examines your scalp and understands your requirements and expectations.
         </div>
       </article>
 
@@ -387,7 +387,7 @@
           "name": "Is the cost different in each city?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. Your quote is confirmed in writing after the doctor examines your scalp."
+            "text": "Hair transplant at IHT starts from ₹50,000, and the final cost depends on the number of grafts and the technique. The final cost is shared after the doctor examines your scalp and understands your requirements and expectations."
           }
         },
         {

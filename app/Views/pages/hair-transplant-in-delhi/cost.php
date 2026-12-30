@@ -30,7 +30,7 @@
   <div class="container">
     <div class="cs-wrap">
       <div class="cs-content">
-        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>In Delhi, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. No-cost EMI options are available, and every quote is confirmed in writing after a scalp and donor assessment.</p></div>
+        <div class="iht-quick"><span class="iht-quick-label">Quick answer</span><p>In Delhi, a hair transplant at IHT typically costs between ₹50,000 and ₹4,50,000. The cost depends mainly on the number of grafts (usually 1,000 to 5,500) and the technique, with indicative rates of about ₹40 to ₹120 per graft. No-cost EMI options are available, and the final cost is shared after a consultation, once the doctor understands your requirements and expectations.</p></div>
       </div>
     </div>
   </div>
@@ -200,7 +200,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
         </p>
 
       </div>
@@ -274,7 +274,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. Your own figure is confirmed in writing after the surgeon examines your scalp and donor area.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. Your own figure is shared after the surgeon examines your scalp and donor area and understands your requirements and expectations.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Typical situation, Likely grafts, FUE (₹40 to ₹70), Bio-FUE™ (₹40 to ₹90), Sessions" tabindex="0">
           <table class="iht-cost-table">
@@ -358,7 +358,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          The surgeon's fees, operation theatre charges and the medication involved, with a written plan of your graft count, technique and follow-up schedule.
+          The surgeon's fees, operation theatre charges and the medication involved, and the team explains your graft count, technique and follow-up schedule.
         </div>
       </article>
 
@@ -378,7 +378,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          An initial estimate is possible after a video consultation, but the final quote is confirmed in writing after the surgeon examines your scalp and donor area.
+          An initial estimate is possible after a video consultation, but the final cost is shared after the surgeon examines your scalp and donor area and understands your requirements and expectations.
         </div>
       </article>
 
@@ -494,7 +494,7 @@
           "name": "What is included in the quoted cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The surgeon's fees, operation theatre charges and the medication involved, with a written plan of your graft count, technique and follow-up schedule."
+            "text": "The surgeon's fees, operation theatre charges and the medication involved, and the team explains your graft count, technique and follow-up schedule."
           }
         },
         {
@@ -510,7 +510,7 @@
           "name": "Can I get a final price over the phone?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An initial estimate is possible after a video consultation, but the final quote is confirmed in writing after the surgeon examines your scalp and donor area."
+            "text": "An initial estimate is possible after a video consultation, but the final cost is shared after the surgeon examines your scalp and donor area and understands your requirements and expectations."
           }
         }
       ]

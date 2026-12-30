@@ -165,7 +165,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges. Your own figure is confirmed in writing after your surgeon examines your scalp and donor area.
+          The fairest way to estimate your cost is to start from your stage of hair loss, convert it into a graft range and then apply the per-graft rate for the technique. The examples below use IHT's published rates and commonly used graft ranges. Your own figure is shared after your surgeon examines your scalp and donor area and understands your requirements.
         </p>
         <div class="iht-table-wrap" role="region" aria-label="Worked hair transplant cost examples for Morinda patients" tabindex="0">
           <table class="iht-cost-table">
@@ -370,7 +370,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>

@@ -193,7 +193,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The cost for Dehradun patients is the same as at the clinic itself: it depends on the number of grafts you need and the technique, not on the city you travel from. Every quote is confirmed in writing after a scalp and donor assessment.
+          The cost for Dehradun patients is the same as at the clinic itself: it depends on the number of grafts you need and the technique, not on the city you travel from. The final cost is shared after a consultation, once the doctor understands your requirements and expectations.
         </p>
         <p class="cs-text">
           Your cost depends on the number of grafts you need and the technique your surgeon recommends.
@@ -337,7 +337,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers; see <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
         </p>
 
       </div>
@@ -361,7 +361,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          A good result is decided long before the procedure day. At IHT, planning starts with a doctor's diagnosis of your hair loss, followed by a hair analysis test, a check of your donor area and a discussion of what is realistic for your age and stage of hair loss. Patients from Dehradun usually complete this first step by video consultation, and the surgeon then designs a temporary hairline, works out how many grafts your donor area can safely provide over your lifetime and confirms the technique in a written quote.
+          A good result is decided long before the procedure day. At IHT, planning starts with a doctor's diagnosis of your hair loss, followed by a hair analysis test, a check of your donor area and a discussion of what is realistic for your age and stage of hair loss. Patients from Dehradun usually complete this first step by video consultation, and the surgeon then designs a temporary hairline, works out how many grafts your donor area can safely provide over your lifetime and confirms the technique and expected cost.
         </p>
         <ul class="feature-list">
           <li><strong>Medical review:</strong> conditions such as diabetes, blood pressure or thyroid disorders are checked, because they can affect healing.</li>
@@ -526,7 +526,7 @@
         </p>
         <ul class="feature-list">
           <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
           <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
@@ -600,7 +600,7 @@
           Patients from Dehradun usually start with a video consultation, then travel to Delhi for the procedure. Some return home the same evening; many prefer one night in Delhi so they can rest before the journey. Most need only one or two visits in total.
         </p>
         <ol class="iht-steps">
-          <li><h3>Consult from Dehradun</h3><p>Share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and written quote.</p></li>
+          <li><h3>Consult from Dehradun</h3><p>Share photos and your medical history on a video consultation. The doctor tells you whether you need a transplant, medicines or both, and gives a graft estimate and an idea of the cost.</p></li>
           <li><h3>The procedure in Delhi</h3><p>A day procedure under local anaesthesia at IHT Delhi.</p></li>
           <li><h3>Recover at home</h3><p>Aftercare is explained before you leave, and check-ups are done by video, so you do not need to travel again unless the doctor advises it.</p></li>
         </ol>
@@ -670,7 +670,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Treatment at IHT typically costs ₹50,000 to ₹4,50,000. The cost depends on the number of grafts and the technique, not on the city you travel from, and is confirmed in writing after the surgeon examines your scalp.
+          Treatment at IHT typically costs ₹50,000 to ₹4,50,000. The cost depends on the number of grafts and the technique, not on the city you travel from, and the final figure is shared after the surgeon examines your scalp and understands your requirements.
         </div>
       </article>
 
@@ -805,7 +805,7 @@
           "name": "How much does a hair transplant cost for patients from Dehradun?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Treatment at IHT typically costs ₹50,000 to ₹4,50,000. The cost depends on the number of grafts and the technique, not on the city you travel from, and is confirmed in writing after the surgeon examines your scalp."
+            "text": "Treatment at IHT typically costs ₹50,000 to ₹4,50,000. The cost depends on the number of grafts and the technique, not on the city you travel from, and the final figure is shared after the surgeon examines your scalp and understands your requirements."
           }
         },
         {

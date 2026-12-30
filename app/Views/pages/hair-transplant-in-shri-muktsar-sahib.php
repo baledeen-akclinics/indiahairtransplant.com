@@ -165,7 +165,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Your cost depends on the number of grafts you need and the technique your surgeon recommends. Every quote is confirmed in writing after a scalp and donor assessment, so you know exactly what you are paying before treatment.
+          Your cost depends on the number of grafts you need and the technique your surgeon recommends. The final cost depends on your requirements and is shared after a consultation, once the doctor understands your needs and expectations.
         </p>
         <ul class="iht-steps iht-steps--plain">
           <li>
@@ -265,7 +265,7 @@
           <table class="iht-cost-table">
             <thead><tr><th>A complete quote states</th><th>Why it matters</th></tr></thead>
             <tbody>
-                <tr><td>The planned graft count, in writing</td><td>A package price without a graft count cannot be compared with anything</td></tr>
+                <tr><td>The planned graft count</td><td>A package price without a graft count cannot be compared with anything</td></tr>
                 <tr><td>The rate per graft and the technique</td><td>FUE, Bio-FUE™ and unshaven FUE are priced differently</td></tr>
                 <tr><td>Surgeon's fees, operation theatre charges and medication</td><td>A low headline figure can leave these out</td></tr>
                 <tr><td>Who performs each surgical step</td><td>The person extracting and placing grafts affects how many survive</td></tr>
@@ -305,7 +305,7 @@
             <thead><tr><th>Stage</th><th>What happens</th><th>Where</th></tr></thead>
             <tbody>
                 <tr><td>Assessment</td><td>Video consultation, scalp photographs and an initial graft estimate</td><td>From home</td></tr>
-                <tr><td>Written plan</td><td>Graft count, technique and cost confirmed before you travel</td><td>From home</td></tr>
+                <tr><td>Treatment plan</td><td>Graft count, technique and expected cost discussed before you travel</td><td>From home</td></tr>
                 <tr><td>Procedure day</td><td>A day procedure under local anaesthesia</td><td>At the clinic</td></tr>
                 <tr><td>Journey home</td><td>The same evening, or after resting overnight if you prefer</td><td>Your choice</td></tr>
                 <tr><td>Follow-up</td><td>Reviews at month 3, month 6 and months 9 to 12</td><td>By video where suitable</td></tr>
@@ -337,7 +337,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. You receive a written plan with your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
+          The quoted cost covers your surgery, including the surgeon's fees, operation theatre charges and the medication involved. The team explains your graft count, technique and follow-up schedule. No-cost EMI options are available through Bajaj Finance and other finance providers, and our team explains eligibility during your consultation.
         </p>
 
       </div>
@@ -494,7 +494,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare written quotes for the same graft count and technique.
+          Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare quotes for the same graft count and technique.
         </div>
       </article>
 
@@ -504,7 +504,7 @@
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video.
+          Most patients need only one or two visits. The assessment, planning and follow-ups can be done by video.
         </div>
       </article>
 
@@ -668,7 +668,7 @@
           "name": "Is a very low per-graft price good value?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare written quotes for the same graft count and technique."
+            "text": "Not always. If fewer grafts survive or the donor area is over-harvested, the real cost per growing hair rises. Compare quotes for the same graft count and technique."
           }
         },
         {
@@ -676,7 +676,7 @@
           "name": "How many visits will I need?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Most patients need only one or two visits. The assessment, written plan and follow-ups can be done by video."
+            "text": "Most patients need only one or two visits. The assessment, planning and follow-ups can be done by video."
           }
         },
         {

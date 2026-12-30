@@ -240,7 +240,7 @@
       <div class="cs-content">
 
         <p class="cs-text">
-          Temple work usually needs fewer grafts than a full hairline. Hair transplant at IHT starts from ₹50,000, and the cost depends on the number of grafts and the technique. No-cost EMI is available, and the figure is confirmed in writing after your consultation.
+          Temple work usually needs fewer grafts than a full hairline. Hair transplant at IHT starts from ₹50,000, and the cost depends on the number of grafts and the technique. No-cost EMI is available, and the figure is shared after your consultation.
         </p>
 
       </div>
@@ -362,7 +362,7 @@
         </p>
         <ul class="feature-list">
           <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
-          <li><strong>Is my quote per graft and in writing?</strong> A per-graft quote lets you compare clinics fairly.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
           <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
           <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
           <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>

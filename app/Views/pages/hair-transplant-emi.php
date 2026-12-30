@@ -60,7 +60,7 @@
           With no-cost EMI, the treatment cost is divided into equal monthly instalments over a set number of months. The process is simple and handled at the clinic:
         </p>
         <ol class="iht-steps">
-          <li><h3>Consultation and quote</h3><p>The doctor confirms the number of grafts and the technique, and you receive your final written quote.</p></li>
+          <li><h3>Consultation and quote</h3><p>The doctor confirms the number of grafts and the technique, and you the team explains the expected cost.</p></li>
           <li><h3>Choose EMI</h3><p>Tell the team you would like to pay in instalments. They explain the plans available through the finance provider.</p></li>
           <li><h3>Application</h3><p>The finance provider checks your eligibility and documents, usually with the clinic team helping you through the form.</p></li>
           <li><h3>Approval and procedure</h3><p>Once approved, your procedure date is confirmed, and you pay monthly instalments directly to the finance provider.</p></li>
@@ -93,7 +93,7 @@
           <div class="iht-card"><h3>Surgery and surgeon's fees</h3><p>The procedure itself, planned and performed by IHT's surgical team.</p></div>
           <div class="iht-card"><h3>Operation theatre charges</h3><p>Use of the operation theatre and equipment on the day.</p></div>
           <div class="iht-card"><h3>Medication</h3><p>The medication involved in your procedure, as set out in your quote.</p></div>
-          <div class="iht-card"><h3>Written plan</h3><p>Your graft count, technique and follow-up schedule in writing.</p></div>
+          <div class="iht-card"><h3>Your plan explained</h3><p>The team explains your graft count, technique and follow-up schedule.</p></div>
         </div>
         <p class="cs-text">
           How the number of grafts affects the price is explained on <a href="<?= base_url('hair-transplant-cost') ?>">hair transplant cost in India</a>, and you can get an estimate by stage of hair loss with the <a href="<?= base_url('hair-transplant-cost-calculator') ?>">graft calculator</a>.
@@ -191,7 +191,7 @@
       <div class="cs-content">
 
         <ul class="feature-list">
-          <li><strong>Ask for a per-graft quote in writing:</strong> it lets you compare clinics fairly and see exactly what you are paying for.</li>
+          <li><strong>Ask how the cost is worked out:</strong> a per-graft explanation lets you compare clinics fairly and see what you are paying for.</li>
           <li><strong>Check what is included:</strong> surgeon's fees, operation theatre charges and medication should all be in the quote.</li>
           <li><strong>Avoid phone quotes without an assessment:</strong> a final price needs a doctor to examine your scalp and donor area.</li>
           <li><strong>Plan for medical treatment too:</strong> medicines to protect native hair may be advised alongside a transplant.</li>
