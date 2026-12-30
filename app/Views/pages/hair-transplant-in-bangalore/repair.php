@@ -98,7 +98,7 @@
   </div>
 </section>
 
-<section class="internal-white">
+<section class="celeb-story-white">
   <div class="container">
 
     <h2 class="results-title">Hair transplant repair options in Bangalore</h2>
@@ -110,6 +110,9 @@
     </div>
 
     <div class="cs-wrap">
+      <div class="cs-img">
+        <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-repair-options.webp') ?>" alt="Repair options">
+      </div>
       <div class="cs-content">
 
         <ul class="feature-list">

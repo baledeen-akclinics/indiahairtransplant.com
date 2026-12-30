@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>hair-transplant-emi-steps.webp</span><span>800 × 600 px</span><em>4 steps: consultation and quote, choose EMI, application, approval and monthly instalments</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-emi-steps.webp') ?>" alt="4 steps: consultation and quote, choose EMI, application, approval and monthly instalments">
       </div>
       <div class="cs-content">
 

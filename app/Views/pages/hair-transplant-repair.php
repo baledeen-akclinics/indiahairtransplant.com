@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>hair-transplant-repair-problems.webp</span><span>800 × 600 px</span><em>Common problems: pluggy hairline, wrong angle, over-harvested donor area</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-repair-problems.webp') ?>" alt="Common problems: pluggy hairline, wrong angle, over-harvested donor area">
       </div>
       <div class="cs-content">
 
@@ -114,7 +114,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>hair-transplant-repair-options.webp</span><span>800 × 600 px</span><em>Repair options: adding grafts, removing or relocating grafts, grafting into a scar</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/hair-transplant-repair-options.webp') ?>" alt="Repair options: adding grafts, removing or relocating grafts, grafting into a scar">
       </div>
       <div class="cs-content">
 

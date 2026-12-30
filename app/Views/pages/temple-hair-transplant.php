@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>temple-recession-vs-temple-points.webp</span><span>800 × 600 px</span><em>Diagram labelling temple recession (M shape) and temple points (beside the eyes)</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/temple-recession-vs-temple-points.webp') ?>" alt="Diagram labelling temple recession (M shape) and temple points (beside the eyes)">
       </div>
       <div class="cs-content">
 
@@ -87,7 +87,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>temple-hair-transplant-candidate.webp</span><span>800 × 600 px</span><em>Who is suitable for a temple transplant</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/temple-hair-transplant-candidate.webp') ?>" alt="Who is suitable for a temple transplant">
       </div>
       <div class="cs-content">
 

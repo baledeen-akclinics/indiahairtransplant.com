@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>crown-swirl-graft-direction.webp</span><span>800 × 600 px</span><em>Top view of the crown showing the natural swirl and graft direction</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/crown-swirl-graft-direction.webp') ?>" alt="Top view of the crown showing the natural swirl and graft direction">
       </div>
       <div class="cs-content">
 
@@ -88,7 +88,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>crown-hair-transplant-candidate.webp</span><span>800 × 600 px</span><em>Who is suitable for a crown transplant: stable loss, healthy donor area, realistic expectations</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/crown-hair-transplant-candidate.webp') ?>" alt="Who is suitable for a crown transplant: stable loss, healthy donor area, realistic expectations">
       </div>
       <div class="cs-content">
 

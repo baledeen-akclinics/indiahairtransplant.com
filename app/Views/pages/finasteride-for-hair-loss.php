@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>how-finasteride-works.webp</span><span>800 × 600 px</span><em>Testosterone to DHT via 5-alpha-reductase; finasteride blocks that step</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/how-finasteride-works.webp') ?>" alt="Testosterone to DHT via 5-alpha-reductase; finasteride blocks that step">
       </div>
       <div class="cs-content">
 
@@ -180,7 +180,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>finasteride-vs-minoxidil.webp</span><span>800 × 600 px</span><em>Finasteride vs minoxidil comparison</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/finasteride-vs-minoxidil.webp') ?>" alt="Finasteride vs minoxidil comparison">
       </div>
       <div class="cs-content">
 

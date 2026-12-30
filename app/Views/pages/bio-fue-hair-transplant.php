@@ -99,7 +99,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>bio-fue-vs-fue.webp</span><span>800 × 600 px</span><em>Comparison: standard FUE vs Bio-FUE (same extraction, plus customised tools and growth factor support)</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/bio-fue-vs-fue.webp') ?>" alt="Comparison: standard FUE vs Bio-FUE (same extraction, plus customised tools and growth factor support)">
       </div>
       <div class="cs-content">
 

@@ -80,7 +80,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>international-patient-journey.webp</span><span>800 × 600 px</span><em>4 steps: video consultation, plan and quote, procedure in India, video follow-up at home</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/international-patient-journey.webp') ?>" alt="4 steps: video consultation, plan and quote, procedure in India, video follow-up at home">
       </div>
       <div class="cs-content">
 

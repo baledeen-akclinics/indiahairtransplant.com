@@ -52,7 +52,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>how-dutasteride-works.webp</span><span>800 × 600 px</span><em>Dutasteride blocks both type I and type II 5-alpha-reductase</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/how-dutasteride-works.webp') ?>" alt="Dutasteride blocks both type I and type II 5-alpha-reductase">
       </div>
       <div class="cs-content">
 
@@ -86,7 +86,7 @@
 
     <div class="cs-wrap">
       <div class="cs-img">
-        <div class="iht-img-ph" style="aspect-ratio:800/600"><strong>Image needed (Lovepreet)</strong><span>dutasteride-vs-finasteride.webp</span><span>800 × 600 px</span><em>Dutasteride vs finasteride comparison</em></div>
+        <img loading="lazy" src="<?= base_url('assets/images/dutasteride-vs-finasteride.webp') ?>" alt="Dutasteride vs finasteride comparison">
       </div>
       <div class="cs-content">
 
