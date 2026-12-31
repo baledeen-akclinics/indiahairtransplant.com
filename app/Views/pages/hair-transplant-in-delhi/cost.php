@@ -318,6 +318,50 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Every IHT plan is made and led by experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua, who have each served as president of leading hair restoration bodies and together developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="results-section faq-sec faq--light">
   <div class="container">
     <h2 class="results-title">Frequently Asked Questions</h2>
@@ -377,11 +421,61 @@
         </div>
       </article>
 
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is Bio-FUE more expensive than FUE?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Bio-FUE™ is quoted at about ₹40 to ₹90 per graft, compared with ₹40 to ₹70 for FUE, because it adds growth factor support. Your surgeon explains which technique suits you.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Why does unshaven FUE cost more?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Unshaven FUE is quoted at about ₹80 to ₹120 per graft, because grafts are extracted and implanted without shaving the head, which takes longer and needs more precision.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a cheaper rate per graft better value?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Not always. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many sessions will I need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Up to about 2,800 grafts is usually done in one session. Larger totals of 3,500 grafts or more are often planned across two sessions, as the table above shows.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Does the cost depend on which city I travel from?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          No. The cost depends on your graft count and technique, not on the city you travel from.
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
 
-<section class="internal-white">
+<section class="internal-grey">
   <div class="container">
 
     <h2 class="results-title">Medical references</h2>
@@ -506,6 +600,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "An initial estimate is possible after a video consultation, but the final cost is shared after the surgeon examines your scalp and donor area and understands your requirements and expectations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Bio-FUE more expensive than FUE?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bio-FUE™ is quoted at about ₹40 to ₹90 per graft, compared with ₹40 to ₹70 for FUE, because it adds growth factor support. Your surgeon explains which technique suits you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does unshaven FUE cost more?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unshaven FUE is quoted at about ₹80 to ₹120 per graft, because grafts are extracted and implanted without shaving the head, which takes longer and needs more precision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a cheaper rate per graft better value?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always. If fewer grafts survive, or the donor area is over-harvested, the real cost per growing hair rises and a second procedure may be needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many sessions will I need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Up to about 2,800 grafts is usually done in one session. Larger totals of 3,500 grafts or more are often planned across two sessions, as the table above shows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the cost depend on which city I travel from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The cost depends on your graft count and technique, not on the city you travel from."
           }
         }
       ]

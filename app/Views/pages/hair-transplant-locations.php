@@ -86,6 +86,55 @@
   </div>
 </section>
 
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results at IHT</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 <section class="internal-grey">
   <div class="container">
 
@@ -238,6 +287,50 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Every IHT plan is made and led by experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua, who have each served as president of leading hair restoration bodies and together developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">To plan your visit, <a href="<?= base_url('contact-us') ?>">book a consultation</a> and tell the team which city you are travelling from.</p>
@@ -311,6 +404,36 @@
         </button>
         <div class="faq-a" hidden="">
           Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards.
         </div>
       </article>
 
@@ -404,6 +527,30 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. You can share scalp photographs and your medical history on a video consultation and receive an initial graft estimate before you visit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See hair transplant on EMI."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards."
           }
         }
       ]

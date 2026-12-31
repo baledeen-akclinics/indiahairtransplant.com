@@ -91,6 +91,55 @@
   </div>
 </section>
 
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Hair Transplant Results for Ludhiana Patients</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 <section class="internal-grey">
   <div class="container">
 
@@ -311,6 +360,43 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">How your hair transplant cost is worked out</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          At IHT, a hair transplant starts from ₹50,000. The cost depends mainly on the number of grafts you need and the technique, and the final figure is shared after a consultation, once the doctor understands your requirements and expectations. No-cost EMI is available.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Technique, Per graft, Good to know" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>Per graft</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>₹40 to ₹70</td><td>Follicles taken individually from the donor area, leaving no linear scar</td></tr>
+                <tr><td>Bio-FUE™</td><td>₹40 to ₹90</td><td>IHT's trademarked approach, adding growth factor support to FUE</td></tr>
+                <tr><td>Unshaven FUE</td><td>₹80 to ₹120</td><td>Extracted and implanted without shaving the head, for a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-ludhiana/cost') ?>">hair transplant cost in Ludhiana</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">To book at IHT Ludhiana, <a href="<?= base_url('contact-us') ?>">book a consultation</a>.</p>
@@ -359,11 +445,11 @@
 
       <article class="faq-item">
         <button class="faq-q" aria-expanded="false">
-          <span>Is the consultation free?</span>
+          <span>Is there a fee for the consultation?</span>
           <i class="faq-ico" aria-hidden="true"></i>
         </button>
         <div class="faq-a" hidden="">
-          No. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book.
+          Yes. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book.
         </div>
       </article>
 
@@ -374,6 +460,46 @@
         </button>
         <div class="faq-a" hidden="">
           Either. Sarabha Nagar and South City both offer consultations, so you can pick the one closer to home. Ask the team which clinic your procedure will be done at.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How do I book a consultation with the doctors?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Call +91 97809 83427 or book online. You can see the doctor at the clinic or start with a video consultation.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Do the doctors also treat hair loss without surgery?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. Diagnosis and medical treatment, such as minoxidil, finasteride, PRP and GFC, are part of the same consultation, and surgery is advised only when it suits you.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is a hair transplant painful?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>When will I see the final result?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
         </div>
       </article>
 
@@ -469,10 +595,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is the consultation free?",
+          "name": "Is there a fee for the consultation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book."
+            "text": "Yes. Consultations at IHT are paid, because they include a doctor's assessment of your hair loss and donor area. The team will confirm the fee when you book."
           }
         },
         {
@@ -481,6 +607,38 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Either. Sarabha Nagar and South City both offer consultations, so you can pick the one closer to home. Ask the team which clinic your procedure will be done at."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I book a consultation with the doctors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Call +91 97809 83427 or book online. You can see the doctor at the clinic or start with a video consultation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the doctors also treat hair loss without surgery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Diagnosis and medical treatment, such as minoxidil, finasteride, PRP and GFC, are part of the same consultation, and surgery is advised only when it suits you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a hair transplant painful?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain, and most people have mild soreness for a few days afterwards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see the final result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
           }
         }
       ]

@@ -75,6 +75,55 @@
   </div>
 </section>
 
+<section class="results-section" id="results" aria-labelledby="resultsHeading">
+  <div class="container">
+    <h2 id="resultsHeading" class="results-title">Crown and Hair Transplant Results for Delhi Patients</h2>
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="results-carousel" id="resultsCarousel" role="region" aria-roledescription="carousel" aria-label="Before and after hair transplant results at IHT">
+      <button class="rc-arrow rc-prev" aria-label="Previous results" type="button">‹</button>
+      <div class="rc-track" id="rcTrack" aria-live="polite">
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-1.webp') ?>" alt="Hair transplant before and after result at IHT, patient 1">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-2.webp') ?>" alt="Hair transplant before and after result at IHT, patient 2">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-3.webp') ?>" alt="Hair transplant before and after result at IHT, patient 3">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-4.webp') ?>" alt="Hair transplant before and after result at IHT, patient 4">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-5.webp') ?>" alt="Hair transplant before and after result at IHT, patient 5">
+          </div>
+        </figure>
+        <figure class="rc-slide">
+          <div class="rc-card">
+            <img loading="lazy" src="<?= base_url('assets/images/iht-result-6.webp') ?>" alt="Hair transplant before and after result at IHT, patient 6">
+          </div>
+        </figure>
+      </div>
+      <button class="rc-arrow rc-next" aria-label="Next results" type="button">›</button>
+    </div>
+
+    <p class="results-text">Every result shown here was planned around the patient's own hair loss pattern, donor strength and long-term goals. Your consultation includes a personalised graft plan, so you can see what a similar approach could achieve for you.</p>
+  </div>
+</section>
 <section class="internal-grey">
   <div class="container">
 
@@ -117,6 +166,14 @@
         <p class="cs-text">
           Hair loss at the hairline and crown together (Norwood stage 3 vertex) is commonly planned at 1,800 to 3,200 grafts in total, and larger areas need more. The surgeon measures your crown and gives a personal estimate. Hair transplant at IHT starts from ₹50,000; costs by graft count are on <a href="<?= base_url('hair-transplant-in-delhi/cost') ?>">hair transplant cost in Delhi</a>.
         </p>
+        <div class="iht-norwood">
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-3.webp') ?>" alt="Norwood stage 2A to 3 hair loss pattern" width="143" height="196"><h3>Norwood 2A to 3</h3><p>Hairline and temples</p><span>1,400 to 2,400 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-4.webp') ?>" alt="Norwood stage 3 vertex hair loss pattern" width="143" height="196"><h3>Norwood 3 vertex</h3><p>Hairline and crown</p><span>1,800 to 3,200 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-5.webp') ?>" alt="Norwood stage 4 hair loss pattern" width="143" height="196"><h3>Norwood 4</h3><p>Front, mid-scalp and crown</p><span>2,200 to 3,800 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-6.webp') ?>" alt="Norwood stage 5 hair loss pattern" width="143" height="196"><h3>Norwood 5</h3><p>Front, mid-scalp and crown</p><span>2,600 to 4,500 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-7.webp') ?>" alt="Norwood stage 6 hair loss pattern" width="143" height="196"><h3>Norwood 6</h3><p>Most of the top of the scalp</p><span>3,000 to 5,600 grafts</span></div>
+          <div class="iht-nw"><img loading="lazy" src="<?= base_url('assets/images/norwood-8.webp') ?>" alt="Norwood stage 7 hair loss pattern" width="143" height="196"><h3>Norwood 7</h3><p>Most of the top of the scalp</p><span>4,500 to 6,000 grafts</span></div>
+        </div>
 
       </div>
     </div>
@@ -330,6 +387,81 @@
         <p class="cs-text">
           A transplant restores hair where it has been lost, but pattern hair loss can continue in the native hair around it. Medical treatment helps protect that hair, so the result stays natural as you age. Your doctor may recommend:
         </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">How to choose a crown hair transplant surgeon in Delhi</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          The person who plans and performs your surgery affects your result more than any single technique. Before you book anywhere, ask:
+        </p>
+        <ul class="feature-list">
+          <li><strong>Who examines me, designs my hairline and extracts the grafts?</strong> The International Society of Hair Restoration Surgery (ISHRS) states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician.</li>
+          <li><strong>How is my cost worked out?</strong> A per-graft explanation lets you compare clinics fairly.</li>
+          <li><strong>How many grafts can my donor area give over my lifetime?</strong> Over-harvesting in one session can leave visible thinning at the back of the head.</li>
+          <li><strong>How will my long-term hair loss be managed?</strong> A plan for native hair protects your result.</li>
+          <li><strong>Be cautious of</strong> scarless claims, guaranteed density, a final price over the phone or pressure to book the same day.</li>
+        </ul>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Every IHT plan is made and led by experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua, who have each served as president of leading hair restoration bodies and together developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
         <div class="iht-cards">
           <div class="iht-card"><h3><a href="<?= base_url('minoxidil-for-hair-loss') ?>">Minoxidil</a></h3><p>Helps prolong the growth phase of hair and is used by men and women.</p></div>
           <div class="iht-card"><h3><a href="<?= base_url('finasteride-for-hair-loss') ?>">Finasteride</a></h3><p>A prescription tablet for men that lowers DHT and slows pattern hair loss.</p></div>
@@ -416,6 +548,56 @@
         </button>
         <div class="faq-a" hidden="">
           Yes. Greater Kailash station on the Magenta Line is the nearest, and the clinic is near M Block Market.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How many grafts does the crown need?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          It depends on how large the thinning area is and whether the front is being treated too. The Norwood ranges above show commonly used totals, and your own number is worked out at your consultation.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Are the results permanent?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Transplanted follicles come from the back and sides of the head, where hair is usually resistant to pattern hair loss, so they tend to keep growing long term. The hair around them can keep thinning, which is why medical treatment is often advised alongside a transplant.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Will the donor area look thin afterwards?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          When grafts are planned around your lifetime donor supply and taken evenly, the donor area usually looks natural once healed. Visible thinning at the back of the head is usually the result of over-harvesting in one session.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
         </div>
       </article>
 
@@ -531,6 +713,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Greater Kailash station on the Magenta Line is the nearest, and the clinic is near M Block Market."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many grafts does the crown need?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on how large the thinning area is and whether the front is being treated too. The Norwood ranges above show commonly used totals, and your own number is worked out at your consultation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the results permanent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Transplanted follicles come from the back and sides of the head, where hair is usually resistant to pattern hair loss, so they tend to keep growing long term. The hair around them can keep thinning, which is why medical treatment is often advised alongside a transplant."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the donor area look thin afterwards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When grafts are planned around your lifetime donor supply and taken evenly, the donor area usually looks natural once healed. Visible thinning at the back of the head is usually the result of over-harvesting in one session."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See hair transplant on EMI."
           }
         }
       ]

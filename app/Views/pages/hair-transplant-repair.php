@@ -345,6 +345,96 @@
   </div>
 </section>
 
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Your surgical team</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Every IHT plan is made and led by experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua, who have each served as president of leading hair restoration bodies and together developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Where you can have hair transplant repair</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          IHT treats patients from its clinics in Delhi, Ludhiana and Bangalore, all open Monday to Sunday, 10:30 am to 6:30 pm. You can start with a video consultation and visit the clinic that suits you for the procedure.
+        </p>
+        <div class="iht-clinics-row">
+          <article class="iht-clinic-mini">
+            <h3>Delhi <span>Greater Kailash-I</span></h3>
+            <p>M-20, Greater Kailash-I, near M Block Market, New Delhi 110048</p>
+            <a class="iht-clinic-btn" href="https://www.google.com/maps/dir//AK+Clinics+-+Hair+Transplant+Delhi+-+Best+Hair+Transplant+Clinic+In+Delhi+NCR+M+20,+Hansraj+Gupta+Rd,+near+M+Block+Market,+Greater+Kailash-1,+M+Block,+Greater+Kailash+I,+Greater+Kailash+New+Delhi,+Delhi+110048/@28.5493619,77.2347296,14z/data=!4m5!4m4!1m0!1m2!1m1!1s0x391a83c5cd3f06e9:0x86a558e406078cfd" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic-mini">
+            <h3>Ludhiana <span>Sarabha Nagar</span></h3>
+            <p>51-E, Sarabha Nagar, opposite Kipps Market, Ludhiana 141001</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/YVDA7hQoYqQEeLEt7" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic-mini">
+            <h3>Ludhiana <span>South City</span></h3>
+            <p>60, Canal Road, South End, Aggar Nagar, Ludhiana</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/dm1sDLoYsLvfBfKB8" target="_blank" rel="noopener">Get directions</a>
+          </article>
+          <article class="iht-clinic-mini">
+            <h3>Bangalore <span>Indiranagar</span></h3>
+            <p>149, 10th Cross Road, Indiranagar, Bangalore</p>
+            <a class="iht-clinic-btn" href="https://maps.app.goo.gl/qgX83P9UfZ3YUXfo9" target="_blank" rel="noopener">Get directions</a>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">To have a previous transplant assessed, <a href="<?= base_url('contact-us') ?>">book a consultation</a> with IHT Clinic®.</p>
@@ -418,6 +508,46 @@
         </button>
         <div class="faq-a" hidden="">
           The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can every earlier transplant be repaired?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Not always fully. What can be achieved depends on how much donor hair is left and what was done before. The surgeon explains realistic options after examining your scalp.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can beard or body hair be used if my donor area is thin?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Sometimes. Where scalp donor hair is limited, beard or body hair can be considered as part of a repair plan.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I start with a video consultation?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting.
         </div>
       </article>
 
@@ -533,6 +663,38 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The part most people feel is the first few minutes of local anaesthetic injections, which sting briefly. Once the scalp is numb, you feel pressure and movement rather than pain. Afterwards, most people have mild soreness for a few days, managed with the painkillers the clinic prescribes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can every earlier transplant be repaired?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not always fully. What can be achieved depends on how much donor hair is left and what was done before. The surgeon explains realistic options after examining your scalp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can beard or body hair be used if my donor area is thin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sometimes. Where scalp donor hair is limited, beard or body hair can be considered as part of a repair plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start with a video consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting."
           }
         }
       ]

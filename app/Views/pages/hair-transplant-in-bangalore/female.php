@@ -320,6 +320,87 @@
   </div>
 </section>
 
+<section class="internal-grey">
+  <div class="container">
+
+    <h2 class="results-title">Female hair transplant cost in Bangalore</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          At IHT, a hair transplant starts from ₹50,000. The cost depends mainly on the number of grafts you need and the technique, and the final figure is shared after a consultation, once the doctor understands your requirements and expectations. No-cost EMI is available.
+        </p>
+        <div class="iht-table-wrap" role="region" aria-label="Technique, Per graft, Good to know" tabindex="0">
+          <table class="iht-cost-table">
+            <thead><tr><th>Technique</th><th>Per graft</th><th>Good to know</th></tr></thead>
+            <tbody>
+                <tr><td>FUE</td><td>₹40 to ₹70</td><td>Follicles taken individually from the donor area, leaving no linear scar</td></tr>
+                <tr><td>Bio-FUE™</td><td>₹40 to ₹90</td><td>IHT's trademarked approach, adding growth factor support to FUE</td></tr>
+                <tr><td>Unshaven FUE</td><td>₹80 to ₹120</td><td>Extracted and implanted without shaving the head, for a discreet recovery</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="cs-text">
+          Cost by graft count and worked examples are on <a href="<?= base_url('hair-transplant-in-bangalore/cost') ?>">hair transplant cost in Bangalore</a>.
+        </p>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="internal-white">
+  <div class="container">
+
+    <h2 class="results-title">Your doctors</h2>
+
+    <div class="results-divider" aria-hidden="true">
+      <span class="line"></span>
+      <span class="cross">✚</span>
+      <span class="line"></span>
+    </div>
+
+    <div class="cs-wrap">
+      <div class="cs-content">
+
+        <p class="cs-text">
+          Female hair loss at IHT is diagnosed and planned under Dr Aman Dua, Chief Dermatologist and Past President of AHRS India, with Dr Kapil Dua, Past President of the ISHRS. Together they developed IHT's trademarked Bio-FUE™ technique.
+        </p>
+        <div class="iht-docs">
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-aman-dua.webp') ?>" alt="Dr Aman Dua, Chief Dermatologist and Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Aman Dua</h3>
+              <p class="iht-doc-role">Chief Dermatologist and Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MD Dermatology</li><li>Fellow of ISHRS (FISHRS)</li><li>Past President, AHRS India (2023 to 2025)</li><li>Leads hair loss diagnosis, including female hair loss</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-aman-dua') ?>">View full profile</a>
+            </div>
+          </article>
+          <article class="iht-doc">
+            <div class="iht-doc-img"><img loading="lazy" src="<?= base_url('assets/images/dr-kapil-dua.webp') ?>" alt="Dr Kapil Dua, Chairman and Chief Hair Transplant Surgeon, IHT"></div>
+            <div class="iht-doc-body">
+              <h3>Dr Kapil Dua</h3>
+              <p class="iht-doc-role">Chairman and Chief Hair Transplant Surgeon</p>
+              <ul><li>MBBS, MS; ABHRS Diplomate</li><li>Past President, ISHRS (2022 to 2023)</li><li>Past President, AAHRS and AHRS India</li><li>Fellow of ISHRS (FISHRS)</li></ul>
+              <a class="iht-doc-link" href="<?= base_url('dr-kapil-dua') ?>">View full profile</a>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
 <section class="iht-cta-strip">
   <div class="container iht-cta-wrap">
     <p class="iht-cta-text">To book at IHT Bangalore, <a href="<?= base_url('contact-us') ?>">book a consultation</a>.</p>
@@ -393,6 +474,56 @@
         </button>
         <div class="faq-a" hidden="">
           Many patients plan it before a weekend. Those with office jobs often return within about one to two weeks; your surgeon advises on timing.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can a hair transplant help a widening parting?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          It can, where thinning along the parting is stable and the donor area is healthy. Grafts add density along the parting and the top of the scalp, once the cause of thinning has been diagnosed.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Will I need treatment after the transplant?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Often, yes. Female hair loss can continue in the hair around the transplant, so your doctor may advise medical treatment to protect it.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I start with a video consultation?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
         </div>
       </article>
 
@@ -508,6 +639,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Many patients plan it before a weekend. Those with office jobs often return within about one to two weeks; your surgeon advises on timing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a hair transplant help a widening parting?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can, where thinning along the parting is stable and the donor area is healthy. Grafts add density along the parting and the top of the scalp, once the cause of thinning has been diagnosed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will I need treatment after the transplant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often, yes. Female hair loss can continue in the hair around the transplant, so your doctor may advise medical treatment to protect it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start with a video consultation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can begin with a video consultation, share scalp photographs and receive an initial graft estimate before visiting."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See hair transplant on EMI."
           }
         }
       ]

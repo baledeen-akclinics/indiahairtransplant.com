@@ -728,6 +728,56 @@
         </div>
       </article>
 
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How do I choose the best hair transplant clinic for patients from Patna?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Ask who examines you, designs your hairline and performs the key surgical steps, how your graft count and cost are worked out, how much donor hair you have over your lifetime and how your long-term hair loss will be managed. Be cautious of guaranteed density, scarless claims or a final price over the phone.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Who will perform my procedure?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Will the transplanted hair fall out?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Shedding of transplanted hairs between weeks 2 and 6 is common and expected. The follicles stay in place, and new hair starts growing around months 3 to 4.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>When will I see the final result?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months.
+        </div>
+      </article>
+
+      <article class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Is EMI available?</span>
+          <i class="faq-ico" aria-hidden="true"></i>
+        </button>
+        <div class="faq-a" hidden="">
+          Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See <a href="<?= base_url('hair-transplant-emi') ?>">hair transplant on EMI</a>.
+        </div>
+      </article>
+
     </div>
   </div>
 </section>
@@ -848,6 +898,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Usually not. Check-ups during recovery can be done by video, so you do not need to travel again unless the doctor advises it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I choose the best hair transplant clinic for patients from Patna?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ask who examines you, designs your hairline and performs the key surgical steps, how your graft count and cost are worked out, how much donor hair you have over your lifetime and how your long-term hair loss will be managed. Be cautious of guaranteed density, scarless claims or a final price over the phone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who will perform my procedure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your procedure is planned and performed by IHT's experienced hair transplant surgeons, under the clinical leadership of Dr Kapil Dua and Dr Aman Dua. The ISHRS states that diagnosis, surgical planning, donor harvesting and recipient incisions should be performed by a licensed physician, so it is worth asking any clinic who performs each step."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the transplanted hair fall out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Shedding of transplanted hairs between weeks 2 and 6 is common and expected. The follicles stay in place, and new hair starts growing around months 3 to 4."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When will I see the final result?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "New growth usually begins around three to four months after surgery. The hairline and mid-scalp mature in 9 to 12 months, and the crown can take up to 12 months."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is EMI available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. No-cost EMI options are available through Bajaj Finance and other finance providers. See hair transplant on EMI."
           }
         }
       ]
