@@ -3,27 +3,14 @@
 
 <?php
 /**
- * html-sitemap.php
- * Automatically fetches from XML and categorizes pages based on medical keywords.
+ * HTML sitemap: built from Config\SitePages (the same list that drives
+ * /sitemap.xml), then grouped by medical keywords.
  */
 
-$LOCAL_SITEMAP_PATH = __DIR__ . '/sitemap.xml';
-$LIVE_SITEMAP_URL   = 'https://indiahairtransplant.com/sitemap.xml';
-
-$xml = null;
-if (file_exists($LOCAL_SITEMAP_PATH)) {
-    $xml = @simplexml_load_file($LOCAL_SITEMAP_PATH);
-}
-if (!$xml) {
-    $xml = @simplexml_load_file($LIVE_SITEMAP_URL);
-}
-
-$urls = [];
-if ($xml && isset($xml->url)) {
-    foreach ($xml->url as $u) {
-        $loc = trim((string)$u->loc);
-        if (!$loc || $loc === '#' || stripos($loc, 'http') !== 0) continue;
-        $urls[] = rtrim($loc, '/');
+$urls = ['https://indiahairtransplant.com'];
+foreach (\Config\SitePages::sitemapSlugs() as $slug) {
+    if (is_file(APPPATH . 'Views/pages/' . $slug . '.php')) {
+        $urls[] = 'https://indiahairtransplant.com/' . $slug;
     }
 }
 
@@ -39,8 +26,21 @@ function label_from_url($url) {
     if ($path === '') return 'Home';
 
     if (strpos($path, 'hair-transplant-in-') === 0) {
-        $city = str_replace('hair-transplant-in-', '', $path);
-        $city = ucwords(str_replace('-', ' ', $city));
+        $parts = explode('/', str_replace('hair-transplant-in-', '', $path), 2);
+        $city  = ucwords(str_replace('-', ' ', $parts[0]));
+        if (isset($parts[1])) {
+            $subLabels = [
+                'cost'             => 'Hair Transplant Cost in %s',
+                'fue'              => 'FUE Hair Transplant in %s',
+                'crown'            => 'Crown Hair Transplant in %s',
+                'female'           => 'Female Hair Transplant in %s',
+                'repair'           => 'Hair Transplant Repair in %s',
+                'beard-transplant' => 'Beard Transplant in %s',
+                'doctors'          => 'Hair Transplant Surgeons in %s',
+            ];
+            $pattern = $subLabels[$parts[1]] ?? ucwords(str_replace('-', ' ', $parts[1])) . ' in %s';
+            return sprintf($pattern, $city);
+        }
         return "Hair Transplant in {$city}";
     }
 
@@ -153,7 +153,7 @@ sort($cityPages);
 
     <?php if (!empty($cityPages)): ?>
     <div class="city-section">
-        <h2 class="city-section-title">Our Clinic Locations</h2>
+        <h2 class="city-section-title">Hair Transplant by City</h2>
         <ul class="city-grid">
             <?php foreach ($cityPages as $u): ?>
                 <li>
