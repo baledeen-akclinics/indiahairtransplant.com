@@ -217,6 +217,7 @@ document.addEventListener("DOMContentLoaded", function () {
             })
             .then(function (response) {
                 if (response.status) {
+                    if (window.ihtTrackLead) window.ihtTrackLead('cost_calculator');
                     Swal.fire({
                         icon: "success",
                         title: "Success",
