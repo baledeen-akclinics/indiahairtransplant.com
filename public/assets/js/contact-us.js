@@ -382,6 +382,7 @@ $procedureSelect.select2({
             })
          .then(function (response) {
     if (response.status) {
+        if (window.ihtTrackLead) window.ihtTrackLead('contact_page');
 
         Swal.fire({
             icon: "success",

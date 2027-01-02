@@ -159,6 +159,19 @@ $iht_categories = [
 $iht_posts = [
 
   [
+    'slug'          => '/blog/why-crown-hair-transplant-is-harder',
+    'meta_title'    => 'Crown Hair Transplant: Why the Crown Is Harder to Restore',
+    'category_slug' => 'hair-transplant',
+    'title'         => 'Crown Hair Transplant: Why the Crown Is Harder to Restore',
+    'desc'          => 'Thinking of a crown hair transplant? Learn why the crown is harder to restore than the hairline, how many grafts it needs and when results show.',
+    'img'           => '/assets/images/blog/why-crown-hair-transplant-is-harder.webp',
+    'alt'           => "Back of a man's head with the crown swirl marked, showing why the crown is harder to restore",
+    'tag'           => 'Hair Transplant',
+    'date'          => 'Jan 2, 2027',
+    'read_time'     => '8 min read',
+  ],
+
+  [
     'slug'          => '/blog/is-hair-transplant-painful',
     'meta_title'    => 'Is a Hair Transplant Painful? During and After Surgery',
     'category_slug' => 'hair-transplant',

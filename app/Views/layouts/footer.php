@@ -203,6 +203,7 @@
 <script>
   window.CONTACT_SUBMIT_URL = "<?= base_url('contact-submit') ?>";
 </script>
+<script src="<?= base_url('assets/js/ga4-lead-events.js') ?>?v=<?= @filemtime(FCPATH . 'assets/js/ga4-lead-events.js') ?: time() ?>"></script>
 <script src="<?= base_url('assets/js/utm-lead-attribution.js') ?>?v=<?= @filemtime(FCPATH . 'assets/js/utm-lead-attribution.js') ?: time() ?>"></script>
 <script src="<?= base_url('assets/main.js?=9'); ?>"></script>
 <script src="<?= base_url('assets/popup-form.js') ?>?v=<?= @filemtime(FCPATH . 'assets/popup-form.js') ?: time() ?>"></script>

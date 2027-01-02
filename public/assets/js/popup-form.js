@@ -268,6 +268,7 @@
       .then(function (res) {
         if (res && res.status) {
           saved = true;
+          if (window.ihtTrackLead) window.ihtTrackLead('consultation_popup');
           if (btn)  btn.disabled = false;
           if (txt)  txt.hidden   = false;
           if (spin) spin.hidden  = true;
